@@ -304,6 +304,11 @@
     <string name="settings_about">About</string>
     <string name="about_version">Version %1$s</string>
     <string name="about_handwriting">Handwriting models</string>
+    <string name="about_website">Website</string>
+    <string name="about_developer">Developer</string>
+    <string name="about_contact">Contact</string>
+    <string name="about_business_number">Business registration no. %1$s</string>
+    <string name="about_mail_order_number">Mail-order business report no. %1$s</string>
 
     <!-- AI (docs/product-spec.md, sections 6 and 7) -->
     <string name="tab_ai">AI</string>
@@ -459,6 +464,9 @@
     <string name="privacy_policy">Privacy policy</string>
     <string name="site_language_path" translatable="false">en/</string>
     <string name="paywall_restore">Check purchases again</string>
+    <string name="review_code_enter">Enter code</string>
+    <string name="review_code_label">Code</string>
+    <string name="review_code_wrong">That is not the code.</string>
     <string name="paywall_unavailable">Google Play cannot be reached on this device.</string>
     <string name="settings_subscription">Subscription</string>
     <string name="subscription_manage">Manage subscription</string>

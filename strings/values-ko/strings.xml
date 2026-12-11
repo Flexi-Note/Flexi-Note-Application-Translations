@@ -289,6 +289,11 @@
     <string name="settings_about">앱 정보</string>
     <string name="about_version">버전 %1$s</string>
     <string name="about_handwriting">손글씨 모델</string>
+    <string name="about_website">웹사이트</string>
+    <string name="about_developer">개발자</string>
+    <string name="about_contact">문의</string>
+    <string name="about_business_number">사업자등록번호 %1$s</string>
+    <string name="about_mail_order_number">통신판매업 신고번호 %1$s</string>
 
     <!-- AI (docs/product-spec.md, sections 6 and 7) -->
     <string name="tab_ai">AI</string>
@@ -440,8 +445,11 @@
     <string name="view_only_on">구독이 끝났습니다. 노트는 보고 내보낼 수만 있습니다.</string>
     <string name="terms_of_service">이용약관</string>
     <string name="privacy_policy">개인정보처리방침</string>
-    <string name="site_language_path" translatable="false"></string>
+    <string name="site_language_path" translatable="false">kr/</string>
     <string name="paywall_restore">구매 다시 확인</string>
+    <string name="review_code_enter">코드 입력</string>
+    <string name="review_code_label">코드</string>
+    <string name="review_code_wrong">코드가 맞지 않습니다.</string>
     <string name="paywall_unavailable">이 기기에서 Google Play에 연결할 수 없습니다.</string>
     <string name="settings_subscription">구독</string>
     <string name="subscription_manage">구독 관리</string>
