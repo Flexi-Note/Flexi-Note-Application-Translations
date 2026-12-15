@@ -265,7 +265,7 @@
     <string name="insert_graph">Graph…</string>
     <string name="graph_title">New graph</string>
     <string name="graph_edit_title">Edit graph</string>
-    <string name="graph_formula_hint">x^2 - 4x + 3</string>
+    <string name="graph_formula_hint">y = x^2 - 4x + 3</string>
     <string name="graph_formula_unread">A formula in x or an equation in x and y is needed, such as 2x + 1, sin(x) or x^2 + y^2 = 1.</string>
     <string name="graph_add_line">Add a formula</string>
     <string name="graph_remove_line">Remove this formula</string>
@@ -482,6 +482,7 @@
     <string name="ai_provider">AI company</string>
     <string name="provider_claude">Claude (Anthropic)</string>
     <string name="provider_openai">OpenAI</string>
+    <string name="provider_gemini">Gemini (Google)</string>
     <string name="ai_key">API key</string>
     <string name="ai_key_kept">A key is kept on this device.</string>
     <string name="ai_key_clear">Delete key</string>
@@ -611,4 +612,20 @@
     <string name="sync_notice_channel">Sync</string>
     <string name="sync_notice_working">Syncing notes</string>
     <string name="sync_just_now">Synced just now</string>
+    <string name="about_tour">Tour of the app</string>
+    <string name="about_updates">Update history</string>
+    <string name="tour_skip">Skip</string>
+    <string name="tour_next">Next</string>
+    <string name="tour_write_title">Write with the pen</string>
+    <string name="tour_write_text">Move and zoom the page with your fingers.</string>
+    <string name="tour_shape_title">Hold to make a shape</string>
+    <string name="tour_shape_text">Draw a line and hold the pen still at its end: it becomes a tidy shape. Move the pen before you lift it to size it.</string>
+    <string name="tour_lasso_title">Lasso</string>
+    <string name="tour_lasso_text">Draw around writing to move it, resize it, turn it or copy it.</string>
+    <string name="tour_insert_title">Text, pictures and graphs</string>
+    <string name="tour_insert_text">Add them from the toolbar. A graph takes an equation, such as x^2 + y^2 = 4.</string>
+    <string name="tour_tabs_title">Tabs and windows</string>
+    <string name="tour_tabs_text">Keep several notes open as tabs, or open a second window beside the first.</string>
+    <string name="tour_ai_title">AI</string>
+    <string name="tour_ai_text">Add your own API key in Settings, then ask about a page or have it checked.</string>
 </resources>

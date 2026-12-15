@@ -250,7 +250,7 @@
     <string name="insert_graph">그래프…</string>
     <string name="graph_title">새 그래프</string>
     <string name="graph_edit_title">그래프 고치기</string>
-    <string name="graph_formula_hint">x^2 - 4x + 3</string>
+    <string name="graph_formula_hint">y = x^2 - 4x + 3</string>
     <string name="graph_formula_unread">x로 된 수식이나 x와 y로 된 식을 적어 주세요. 예: 2x + 1, sin(x), x^2 + y^2 = 1</string>
     <string name="graph_add_line">수식 더하기</string>
     <string name="graph_remove_line">이 수식 빼기</string>
@@ -465,6 +465,7 @@
     <string name="ai_provider">AI 회사</string>
     <string name="provider_claude">Claude (Anthropic)</string>
     <string name="provider_openai">OpenAI</string>
+    <string name="provider_gemini">Gemini (Google)</string>
     <string name="ai_key">API 키</string>
     <string name="ai_key_kept">키가 이 기기에 저장되어 있습니다.</string>
     <string name="ai_key_clear">키 지우기</string>
@@ -588,4 +589,20 @@
     <string name="sync_notice_channel">동기화</string>
     <string name="sync_notice_working">노트를 동기화하는 중</string>
     <string name="sync_just_now">방금 동기화했습니다</string>
+    <string name="about_tour">앱 둘러보기</string>
+    <string name="about_updates">업데이트 기록</string>
+    <string name="tour_skip">건너뛰기</string>
+    <string name="tour_next">다음</string>
+    <string name="tour_write_title">펜으로 쓰기</string>
+    <string name="tour_write_text">페이지는 손가락으로 옮기고 확대합니다.</string>
+    <string name="tour_shape_title">그리고 멈추면 도형</string>
+    <string name="tour_shape_text">선을 긋고 끝에서 펜을 멈추고 있으면 반듯한 도형이 됩니다. 떼기 전에 펜을 움직이면 크기가 바뀝니다.</string>
+    <string name="tour_lasso_title">올가미</string>
+    <string name="tour_lasso_text">글씨를 둘러 그려서 옮기고, 크기를 바꾸고, 돌리고, 복사합니다.</string>
+    <string name="tour_insert_title">글상자, 그림, 그래프</string>
+    <string name="tour_insert_text">도구 막대에서 넣습니다. 그래프에는 x^2 + y^2 = 4 같은 방정식을 넣을 수 있습니다.</string>
+    <string name="tour_tabs_title">탭과 창</string>
+    <string name="tour_tabs_text">여러 노트를 탭으로 열어 두거나, 창을 하나 더 열어 나란히 봅니다.</string>
+    <string name="tour_ai_title">AI</string>
+    <string name="tour_ai_text">설정에서 내 API 키를 넣으면 페이지에 대해 묻거나 채점을 받을 수 있습니다.</string>
 </resources>
