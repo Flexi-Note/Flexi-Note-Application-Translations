@@ -60,9 +60,10 @@
     <string name="place_unfiled">미분류</string>
     <string name="place_trash">휴지통</string>
     <string name="folders_label">폴더</string>
+    <string name="folders_and_notes_label">폴더와 노트</string>
     <string name="new_folder">새 폴더</string>
-    <string name="fold_folder">%1$s 안의 폴더 접기</string>
-    <string name="unfold_folder">%1$s 안의 폴더 펴기</string>
+    <string name="fold_folder">%1$s 접기</string>
+    <string name="unfold_folder">%1$s 펴기</string>
 
     <string name="quick_note">빠른 노트</string>
     <string name="new_note">새 노트</string>
@@ -275,6 +276,7 @@
     <string name="settings_pen_button">펜 버튼을 누르는 동안 지우개</string>
     <string name="settings_library_root">서재 표시 방식</string>
     <string name="settings_show_dates">서재에 날짜 보이기</string>
+    <string name="settings_side_notes">왼쪽 목록에 노트도 보이기</string>
     <string name="action_back">뒤로</string>
     <string name="settings_backup">백업</string>
     <string name="backup_export">모든 노트를 파일 하나로 내보내기</string>

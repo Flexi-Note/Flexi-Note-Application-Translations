@@ -67,9 +67,10 @@
     <string name="place_unfiled">Unfiled</string>
     <string name="place_trash">Trash</string>
     <string name="folders_label">Folders</string>
+    <string name="folders_and_notes_label">Folders and notes</string>
     <string name="new_folder">New folder</string>
-    <string name="fold_folder">Hide the folders in %1$s</string>
-    <string name="unfold_folder">Show the folders in %1$s</string>
+    <string name="fold_folder">Fold %1$s</string>
+    <string name="unfold_folder">Unfold %1$s</string>
 
     <string name="quick_note">Quick note</string>
     <string name="new_note">New note</string>
@@ -290,6 +291,7 @@
     <string name="settings_pen_button">Erase while the pen button is held</string>
     <string name="settings_library_root">Library layout</string>
     <string name="settings_show_dates">Show dates in the library</string>
+    <string name="settings_side_notes">Show notes in the side list</string>
     <string name="action_back">Back</string>
     <string name="settings_backup">Backup</string>
     <string name="backup_export">Save all notes to one file</string>
