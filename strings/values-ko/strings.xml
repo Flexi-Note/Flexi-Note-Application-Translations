@@ -277,6 +277,12 @@
     <string name="settings_library_root">서재 표시 방식</string>
     <string name="settings_show_dates">서재에 날짜 보이기</string>
     <string name="settings_side_notes">왼쪽 목록에 노트도 보이기</string>
+    <string name="settings_diagnostics">진단</string>
+    <string name="diagnostics_export">로그와 손글씨 샘플 내보내기</string>
+    <string name="diagnostics_export_failed">로그를 내보내지 못했습니다.</string>
+    <string name="diagnostics_measure">손글씨 인식 측정</string>
+    <string name="diagnostics_samples">샘플 %1$d개</string>
+    <string name="diagnostics_delete_samples">손글씨 샘플 지우기</string>
     <string name="action_back">뒤로</string>
     <string name="settings_backup">백업</string>
     <string name="backup_export">모든 노트를 파일 하나로 내보내기</string>

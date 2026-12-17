@@ -292,6 +292,12 @@
     <string name="settings_library_root">Library layout</string>
     <string name="settings_show_dates">Show dates in the library</string>
     <string name="settings_side_notes">Show notes in the side list</string>
+    <string name="settings_diagnostics">Diagnostics</string>
+    <string name="diagnostics_export">Export logs and handwriting samples</string>
+    <string name="diagnostics_export_failed">The logs could not be exported.</string>
+    <string name="diagnostics_measure">Measure handwriting reading</string>
+    <string name="diagnostics_samples">%1$d samples</string>
+    <string name="diagnostics_delete_samples">Delete handwriting samples</string>
     <string name="action_back">Back</string>
     <string name="settings_backup">Backup</string>
     <string name="backup_export">Save all notes to one file</string>
