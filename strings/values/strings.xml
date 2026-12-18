@@ -475,10 +475,24 @@
     <string name="ai_method_own_key">My API key</string>
     <string name="ai_method_provided">Provided by Flexi-Note</string>
     <string name="ai_method_soon">Not ready yet</string>
+    <string name="ai_method_ai_plan">AI plan only</string>
     <string name="ai_no_tokens">No AI tokens left.</string>
-    <string name="ai_not_subscribed">AI needs a subscription that is running.</string>
+    <string name="ai_not_subscribed">The AI starts with the Plus plan.</string>
     <string name="ai_busy">Two answers are already on the way. Wait for one to finish.</string>
-    <string name="paywall_title">Flexi-Note is used with a subscription.</string>
+    <string name="plan_title">Plans</string>
+    <string name="plan_intro">Notes are free. Sync and the AI start with Plus; the AI plan includes AI tokens.</string>
+    <string name="plan_free">Free</string>
+    <string name="plan_plus">Plus</string>
+    <string name="plan_ai">AI</string>
+    <string name="plan_free_includes">Every note feature, import, export and backup</string>
+    <string name="plan_plus_includes">Drive sync, and the AI with your own API key</string>
+    <string name="plan_ai_includes">Everything in Plus, and AI tokens provided by Flexi-Note</string>
+    <string name="plan_free_price">Free of charge</string>
+    <string name="plan_current">Current plan</string>
+    <string name="plan_view">See plans</string>
+    <string name="plan_change">Change plan</string>
+    <string name="plan_change_terms">Moving up, the time left on your current plan is credited at once. Moving down, the change takes effect when the current period ends.</string>
+    <string name="sync_needs_plus">Sync starts with the Plus plan.</string>
     <string name="paywall_monthly">%1$s a month</string>
     <string name="paywall_yearly">%1$s a year</string>
     <string name="paywall_monthly_tokens">%1$s AI tokens every month</string>
@@ -495,7 +509,6 @@
         <item quantity="one">Free for the first day</item>
         <item quantity="other">Free for the first %1$d days</item>
     </plurals>
-    <string name="view_only_on">Your subscription has ended. Notes can only be viewed and exported.</string>
     <string name="terms_of_service">Terms of service</string>
     <string name="privacy_policy">Privacy policy</string>
     <string name="site_language_path" translatable="false">en/</string>
@@ -504,7 +517,7 @@
     <string name="review_code_label">Code</string>
     <string name="review_code_wrong">That is not the code.</string>
     <string name="paywall_unavailable">Google Play cannot be reached on this device.</string>
-    <string name="settings_subscription">Subscription</string>
+    <string name="settings_subscription">Plan</string>
     <string name="subscription_manage">Manage subscription</string>
     <string name="tokens_title">AI tokens</string>
     <string name="tokens_left">%1$s left</string>

@@ -460,10 +460,24 @@
     <string name="ai_method_own_key">내 API 키</string>
     <string name="ai_method_provided">Flexi-Note 제공</string>
     <string name="ai_method_soon">준비 중</string>
+    <string name="ai_method_ai_plan">AI 플랜부터</string>
     <string name="ai_no_tokens">AI 토큰이 남아 있지 않습니다.</string>
-    <string name="ai_not_subscribed">AI는 구독 중일 때 쓸 수 있습니다.</string>
+    <string name="ai_not_subscribed">AI는 Plus 플랜부터 쓸 수 있습니다.</string>
     <string name="ai_busy">답변 두 개가 이미 오는 중입니다. 하나가 끝난 뒤 다시 해 주세요.</string>
-    <string name="paywall_title">Flexi-Note는 구독해서 씁니다.</string>
+    <string name="plan_title">플랜</string>
+    <string name="plan_intro">노트는 무료입니다. 동기화와 AI는 Plus부터이고, AI 플랜에는 AI 토큰이 들어 있습니다.</string>
+    <string name="plan_free">Free</string>
+    <string name="plan_plus">Plus</string>
+    <string name="plan_ai">AI</string>
+    <string name="plan_free_includes">노트 기능 전부, 가져오기·내보내기·백업</string>
+    <string name="plan_plus_includes">드라이브 동기화, 내 API 키로 AI</string>
+    <string name="plan_ai_includes">Plus 전부, 그리고 Flexi-Note가 제공하는 AI 토큰</string>
+    <string name="plan_free_price">무료</string>
+    <string name="plan_current">지금 플랜</string>
+    <string name="plan_view">플랜 보기</string>
+    <string name="plan_change">플랜 바꾸기</string>
+    <string name="plan_change_terms">올리면 지금 플랜의 남은 기간이 바로 정산됩니다. 내리면 지금 기간이 끝난 뒤에 바뀝니다.</string>
+    <string name="sync_needs_plus">동기화는 Plus 플랜부터 쓸 수 있습니다.</string>
     <string name="paywall_monthly">월 %1$s</string>
     <string name="paywall_yearly">연 %1$s</string>
     <string name="paywall_monthly_tokens">AI 토큰 매달 %1$s개</string>
@@ -478,7 +492,6 @@
     <plurals name="paywall_trial_days">
         <item quantity="other">처음 %1$d일 무료</item>
     </plurals>
-    <string name="view_only_on">구독이 끝났습니다. 노트는 보고 내보낼 수만 있습니다.</string>
     <string name="terms_of_service">이용약관</string>
     <string name="privacy_policy">개인정보처리방침</string>
     <string name="site_language_path" translatable="false">kr/</string>
@@ -487,7 +500,7 @@
     <string name="review_code_label">코드</string>
     <string name="review_code_wrong">코드가 맞지 않습니다.</string>
     <string name="paywall_unavailable">이 기기에서 Google Play에 연결할 수 없습니다.</string>
-    <string name="settings_subscription">구독</string>
+    <string name="settings_subscription">플랜</string>
     <string name="subscription_manage">구독 관리</string>
     <string name="tokens_title">AI 토큰</string>
     <string name="tokens_left">%1$s개 남음</string>
