@@ -346,6 +346,7 @@
     <string name="ai_waiting">답을 기다리는 중…</string>
     <string name="ai_waiting_long">오래 걸리고 있습니다.</string>
     <string name="ai_tokens">쓴 토큰: 입력 %1$d · 출력 %2$d</string>
+    <string name="ai_tokens_spent">쓴 토큰: 입력 %1$d · 출력 %2$d · 내 AI 토큰 %3$d개</string>
     <string name="ai_save_quick">빠른 요청으로 저장</string>
     <string name="ai_retry">다시 시도</string>
     <string name="ai_open_settings">설정 열기</string>

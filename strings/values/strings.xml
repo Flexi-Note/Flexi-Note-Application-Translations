@@ -361,6 +361,7 @@
     <string name="ai_waiting">Waiting for the answer…</string>
     <string name="ai_waiting_long">This is taking a while.</string>
     <string name="ai_tokens">Tokens used: %1$d in · %2$d out</string>
+    <string name="ai_tokens_spent">Tokens used: %1$d in · %2$d out · %3$d of your AI tokens</string>
     <string name="ai_save_quick">Save as quick request</string>
     <string name="ai_retry">Try again</string>
     <string name="ai_open_settings">Open settings</string>
