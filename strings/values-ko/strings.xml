@@ -466,12 +466,12 @@
     <string name="ai_not_subscribed">AI는 Plus 플랜부터 쓸 수 있습니다.</string>
     <string name="ai_busy">답변 두 개가 이미 오는 중입니다. 하나가 끝난 뒤 다시 해 주세요.</string>
     <string name="plan_title">플랜</string>
-    <string name="plan_intro">노트는 무료입니다. 동기화와 AI는 Plus부터이고, AI 플랜에는 AI 토큰이 들어 있습니다.</string>
+    <string name="plan_intro">노트는 %1$d개까지 무료입니다. Plus부터는 노트 개수 제한이 없고 동기화와 AI를 쓸 수 있으며, AI 플랜에는 AI 토큰이 들어 있습니다.</string>
     <string name="plan_free">Free</string>
     <string name="plan_plus">Plus</string>
     <string name="plan_ai">AI</string>
-    <string name="plan_free_includes">노트 기능 전부, 가져오기·내보내기·백업</string>
-    <string name="plan_plus_includes">드라이브 동기화, 내 API 키로 AI</string>
+    <string name="plan_free_includes">노트 %1$d개까지, 노트 기능 전부, 가져오기·내보내기·백업</string>
+    <string name="plan_plus_includes">노트 개수 제한 없음, 드라이브 동기화, 내 API 키로 AI</string>
     <string name="plan_ai_includes">Plus 전부, 그리고 Flexi-Note가 제공하는 AI 토큰</string>
     <string name="plan_free_price">무료</string>
     <string name="plan_current">지금 플랜</string>
@@ -479,6 +479,8 @@
     <string name="plan_change">플랜 바꾸기</string>
     <string name="plan_change_terms">올리면 지금 플랜의 남은 기간이 바로 정산됩니다. 내리면 지금 기간이 끝난 뒤에 바뀝니다.</string>
     <string name="sync_needs_plus">동기화는 Plus 플랜부터 쓸 수 있습니다.</string>
+    <string name="notes_full_title">Free 플랜은 노트 %1$d개까지입니다</string>
+    <string name="notes_full_message">노트를 휴지통에 넣거나 Plus 플랜으로 올리면 더 만들 수 있습니다.</string>
     <string name="paywall_monthly">월 %1$s</string>
     <string name="paywall_yearly">연 %1$s</string>
     <string name="paywall_monthly_tokens">AI 토큰 매달 %1$s개</string>

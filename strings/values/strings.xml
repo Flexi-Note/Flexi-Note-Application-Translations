@@ -481,12 +481,12 @@
     <string name="ai_not_subscribed">The AI starts with the Plus plan.</string>
     <string name="ai_busy">Two answers are already on the way. Wait for one to finish.</string>
     <string name="plan_title">Plans</string>
-    <string name="plan_intro">Notes are free. Sync and the AI start with Plus; the AI plan includes AI tokens.</string>
+    <string name="plan_intro">Up to %1$d notes are free. Unlimited notes, sync and the AI start with Plus; the AI plan includes AI tokens.</string>
     <string name="plan_free">Free</string>
     <string name="plan_plus">Plus</string>
     <string name="plan_ai">AI</string>
-    <string name="plan_free_includes">Every note feature, import, export and backup</string>
-    <string name="plan_plus_includes">Drive sync, and the AI with your own API key</string>
+    <string name="plan_free_includes">Up to %1$d notes, every note feature, import, export and backup</string>
+    <string name="plan_plus_includes">Unlimited notes, Drive sync, and the AI with your own API key</string>
     <string name="plan_ai_includes">Everything in Plus, and AI tokens provided by Flexi-Note</string>
     <string name="plan_free_price">Free of charge</string>
     <string name="plan_current">Current plan</string>
@@ -494,6 +494,8 @@
     <string name="plan_change">Change plan</string>
     <string name="plan_change_terms">Moving up, the time left on your current plan is credited at once. Moving down, the change takes effect when the current period ends.</string>
     <string name="sync_needs_plus">Sync starts with the Plus plan.</string>
+    <string name="notes_full_title">The Free plan holds up to %1$d notes</string>
+    <string name="notes_full_message">Put a note in the trash, or move up to the Plus plan, to make another.</string>
     <string name="paywall_monthly">%1$s a month</string>
     <string name="paywall_yearly">%1$s a year</string>
     <string name="paywall_monthly_tokens">%1$s AI tokens every month</string>
