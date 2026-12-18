@@ -507,6 +507,7 @@
     <string name="tokens_left_until">%1$s개 남음 · 구독 %2$s까지</string>
     <string name="tokens_unknown">확인하지 못했습니다.</string>
     <string name="tokens_buy">토큰 %1$s개 구매</string>
+    <string name="tokens_refund">구매한 토큰은 쓰기 시작하면 환불되지 않습니다. 쓰지 않았다면 7일 안에 환불받을 수 있습니다.</string>
     <string name="ai_pass">시험용 암호</string>
     <string name="ai_pass_kept">암호가 이 기기에 저장되어 있습니다.</string>
     <string name="ai_pass_clear">암호 지우기</string>

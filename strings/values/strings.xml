@@ -524,6 +524,7 @@
     <string name="tokens_left_until">%1$s left · subscription runs to %2$s</string>
     <string name="tokens_unknown">Could not be checked.</string>
     <string name="tokens_buy">Buy %1$s tokens</string>
+    <string name="tokens_refund">Tokens you buy are not refunded once you start using them. A purchase you have not used can be refunded within 7 days.</string>
     <string name="ai_pass">Test pass</string>
     <string name="ai_pass_kept">The pass is kept on this device.</string>
     <string name="ai_pass_clear">Remove pass</string>
