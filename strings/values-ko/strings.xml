@@ -170,6 +170,11 @@
     <!-- Step 5: the other tools, the toolbar, settings and backups -->
     <string name="tool_lasso">올가미</string>
     <string name="tool_shape">도형</string>
+    <string name="tool_ruler">자</string>
+    <string name="tool_laser">레이저 포인터</string>
+    <string name="option_laser_fades">바로 사라짐</string>
+    <string name="option_laser_stays">네온처럼 남음</string>
+    <string name="action_clear_laser">레이저 자국 지우기</string>
     <string name="tool_text">글상자</string>
     <string name="text_style">글자 모양</string>
     <string name="text_size">크기</string>

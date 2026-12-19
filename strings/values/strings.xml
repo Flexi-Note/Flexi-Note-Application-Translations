@@ -185,6 +185,11 @@
     <!-- Step 5: the other tools, the toolbar, settings and backups -->
     <string name="tool_lasso">Lasso</string>
     <string name="tool_shape">Shape</string>
+    <string name="tool_ruler">Ruler</string>
+    <string name="tool_laser">Laser pointer</string>
+    <string name="option_laser_fades">Fades right away</string>
+    <string name="option_laser_stays">Stays, like neon</string>
+    <string name="action_clear_laser">Clear the laser marks</string>
     <string name="tool_text">Text box</string>
     <string name="text_style">Text style</string>
     <string name="text_size">Size</string>
