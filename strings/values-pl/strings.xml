@@ -689,7 +689,7 @@
     <string name="tour_skip">Pomiń</string>
     <string name="tour_next">Dalej</string>
     <string name="tour_write_title">Pisz piórem</string>
-    <string name="tour_write_text">Przesuwaj i powiększaj stronę palcami.</string>
+    <string name="tour_write_text">Przesuwaj i powiększaj stronę palcami. Przytrzymaj narzędzie, aby otworzyć jego ustawienia; przytrzymaj kolor lub grubość, aby je zmienić.</string>
     <string name="tour_shape_title">Przytrzymaj, aby utworzyć kształt</string>
     <string name="tour_shape_text">Narysuj linię i przytrzymaj pióro nieruchomo na jej końcu: zamieni się w równy kształt. Przesuń pióro przed oderwaniem, aby zmienić jego rozmiar.</string>
     <string name="tour_lasso_title">Lasso</string>
@@ -699,5 +699,5 @@
     <string name="tour_tabs_title">Karty i okna</string>
     <string name="tour_tabs_text">Trzymaj kilka notatek otwartych jako karty albo otwórz drugie okno obok pierwszego.</string>
     <string name="tour_ai_title">AI</string>
-    <string name="tour_ai_text">Dodaj własny klucz API w Ustawieniach, a potem pytaj o stronę albo poproś o jej sprawdzenie.</string>
+    <string name="tour_ai_text">Połącz AI w ustawieniach: własnym kluczem API albo tokenami planu AI. Potem zapytaj o stronę albo oddaj rozwiązanie do sprawdzenia.</string>
 </resources>

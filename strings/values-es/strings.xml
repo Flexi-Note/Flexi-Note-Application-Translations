@@ -676,7 +676,7 @@
     <string name="tour_skip">Omitir</string>
     <string name="tour_next">Siguiente</string>
     <string name="tour_write_title">Escribe con el lápiz</string>
-    <string name="tour_write_text">Mueve y amplía la página con los dedos.</string>
+    <string name="tour_write_text">Mueve y amplía la página con los dedos. Mantén pulsada una herramienta para abrir sus ajustes; mantén pulsado un color o un grosor para cambiarlo.</string>
     <string name="tour_shape_title">Mantén para crear una forma</string>
     <string name="tour_shape_text">Traza una línea y mantén el lápiz quieto al final: se convierte en una forma limpia. Mueve el lápiz antes de levantarlo para ajustar su tamaño.</string>
     <string name="tour_lasso_title">Lazo</string>
@@ -686,5 +686,5 @@
     <string name="tour_tabs_title">Pestañas y ventanas</string>
     <string name="tour_tabs_text">Mantén varias notas abiertas como pestañas, o abre una segunda ventana junto a la primera.</string>
     <string name="tour_ai_title">IA</string>
-    <string name="tour_ai_text">Añade tu propia clave de API en Ajustes y luego pregunta sobre una página o pide que la califique.</string>
+    <string name="tour_ai_text">Conecta la IA en Ajustes: con tu propia clave de API o con los tokens del plan AI. Después, pregunta sobre una página o haz que revise tu solución.</string>
 </resources>

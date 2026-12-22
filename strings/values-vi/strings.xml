@@ -650,7 +650,7 @@
     <string name="tour_skip">Bỏ qua</string>
     <string name="tour_next">Tiếp</string>
     <string name="tour_write_title">Viết bằng bút</string>
-    <string name="tour_write_text">Di chuyển và thu phóng trang bằng ngón tay.</string>
+    <string name="tour_write_text">Di chuyển và phóng to trang bằng ngón tay. Nhấn giữ một công cụ để mở cài đặt của nó; nhấn giữ một màu hoặc độ dày để thay đổi.</string>
     <string name="tour_shape_title">Giữ bút để tạo hình</string>
     <string name="tour_shape_text">Vẽ một nét rồi giữ yên bút ở cuối nét: nét sẽ thành một hình ngay ngắn. Di chuyển bút trước khi nhấc lên để chỉnh cỡ.</string>
     <string name="tour_lasso_title">Lasso</string>
@@ -660,5 +660,5 @@
     <string name="tour_tabs_title">Thẻ và cửa sổ</string>
     <string name="tour_tabs_text">Mở nhiều ghi chú dưới dạng thẻ, hoặc mở cửa sổ thứ hai cạnh cửa sổ đầu.</string>
     <string name="tour_ai_title">AI</string>
-    <string name="tour_ai_text">Thêm khóa API của riêng bạn trong Cài đặt, rồi hỏi về một trang hoặc nhờ AI kiểm tra.</string>
+    <string name="tour_ai_text">Kết nối AI trong Cài đặt: bằng khóa API của riêng bạn hoặc bằng token của gói AI. Sau đó hỏi về một trang hoặc nhờ kiểm tra lời giải của bạn.</string>
 </resources>

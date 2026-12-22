@@ -650,7 +650,7 @@
     <string name="tour_skip">略過</string>
     <string name="tour_next">下一步</string>
     <string name="tour_write_title">用筆書寫</string>
-    <string name="tour_write_text">用手指移動和縮放頁面。</string>
+    <string name="tour_write_text">用手指移動和縮放頁面。長按工具可開啟該工具的設定；長按顏色或粗細格可更改其值。</string>
     <string name="tour_shape_title">停住即成形狀</string>
     <string name="tour_shape_text">畫一條線並在末端停住筆尖，就會變成工整的形狀。抬筆前移動筆尖可調整大小。</string>
     <string name="tour_lasso_title">套索</string>
@@ -660,5 +660,5 @@
     <string name="tour_tabs_title">分頁和視窗</string>
     <string name="tour_tabs_text">將多份筆記開在不同分頁，或在旁邊開啟第二個視窗。</string>
     <string name="tour_ai_title">AI</string>
-    <string name="tour_ai_text">在設定中加入你的 API 金鑰，就能詢問頁面內容或請 AI 批改。</string>
+    <string name="tour_ai_text">在設定中連接 AI：輸入自己的 API 金鑰，或使用 AI 方案的代幣。然後就可以詢問頁面內容，或讓它檢查你的解答。</string>
 </resources>

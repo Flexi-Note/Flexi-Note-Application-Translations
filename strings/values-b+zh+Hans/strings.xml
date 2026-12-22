@@ -650,7 +650,7 @@
     <string name="tour_skip">跳过</string>
     <string name="tour_next">下一步</string>
     <string name="tour_write_title">用笔书写</string>
-    <string name="tour_write_text">用手指移动和缩放页面。</string>
+    <string name="tour_write_text">用手指移动和缩放页面。长按工具可打开该工具的设置；长按颜色或粗细格可更改其值。</string>
     <string name="tour_shape_title">停顿即成形状</string>
     <string name="tour_shape_text">画一条线，并在末尾停住笔：它会变成工整的形状。抬笔前移动笔可调整大小。</string>
     <string name="tour_lasso_title">套索</string>
@@ -660,5 +660,5 @@
     <string name="tour_tabs_title">标签页和窗口</string>
     <string name="tour_tabs_text">将多篇笔记作为标签页保持打开，或在旁边打开第二个窗口。</string>
     <string name="tour_ai_title">AI</string>
-    <string name="tour_ai_text">在设置中添加你自己的 API 密钥，然后就可以针对某一页提问或让 AI 批改。</string>
+    <string name="tour_ai_text">在设置中连接 AI：输入自己的 API 密钥，或使用 AI 方案的代币。然后就可以询问页面内容，或让它检查你的解答。</string>
 </resources>

@@ -663,7 +663,7 @@
     <string name="tour_skip">Überspringen</string>
     <string name="tour_next">Weiter</string>
     <string name="tour_write_title">Mit dem Stift schreiben</string>
-    <string name="tour_write_text">Verschiebe und zoome die Seite mit den Fingern.</string>
+    <string name="tour_write_text">Verschiebe und zoome die Seite mit den Fingern. Halte ein Werkzeug gedrückt, um seine Einstellungen zu öffnen; halte eine Farbe oder eine Stärke gedrückt, um sie zu ändern.</string>
     <string name="tour_shape_title">Halten für eine Form</string>
     <string name="tour_shape_text">Zeichne eine Linie und halte den Stift am Ende still: Sie wird zu einer sauberen Form. Bewege den Stift vor dem Abheben, um die Größe zu ändern.</string>
     <string name="tour_lasso_title">Lasso</string>
@@ -673,5 +673,5 @@
     <string name="tour_tabs_title">Tabs und Fenster</string>
     <string name="tour_tabs_text">Halte mehrere Notizen als Tabs offen oder öffne ein zweites Fenster neben dem ersten.</string>
     <string name="tour_ai_title">KI</string>
-    <string name="tour_ai_text">Trag in den Einstellungen deinen API-Schlüssel ein, dann frag zu einer Seite oder lass sie prüfen.</string>
+    <string name="tour_ai_text">Verbinde die KI in den Einstellungen: mit deinem eigenen API-Schlüssel oder mit den Tokens des KI-Tarifs. Dann kannst du zu einer Seite fragen oder deine Lösung prüfen lassen.</string>
 </resources>

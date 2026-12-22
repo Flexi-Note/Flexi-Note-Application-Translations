@@ -650,7 +650,7 @@
     <string name="tour_skip">Lewati</string>
     <string name="tour_next">Berikutnya</string>
     <string name="tour_write_title">Menulis dengan pena</string>
-    <string name="tour_write_text">Geser dan perbesar halaman dengan jari Anda.</string>
+    <string name="tour_write_text">Geser dan perbesar halaman dengan jari. Tahan sebuah alat untuk membuka pengaturannya; tahan warna atau ketebalan untuk mengubahnya.</string>
     <string name="tour_shape_title">Tahan untuk membuat bentuk</string>
     <string name="tour_shape_text">Gambar garis lalu tahan pena diam di ujungnya: garis berubah menjadi bentuk yang rapi. Gerakkan pena sebelum diangkat untuk mengatur ukurannya.</string>
     <string name="tour_lasso_title">Laso</string>
@@ -660,5 +660,5 @@
     <string name="tour_tabs_title">Tab dan jendela</string>
     <string name="tour_tabs_text">Biarkan beberapa catatan terbuka sebagai tab, atau buka jendela kedua di samping yang pertama.</string>
     <string name="tour_ai_title">AI</string>
-    <string name="tour_ai_text">Masukkan kunci API Anda sendiri di Setelan, lalu tanyakan tentang suatu halaman atau minta halaman itu diperiksa.</string>
+    <string name="tour_ai_text">Hubungkan AI di Pengaturan: dengan kunci API sendiri atau dengan token paket AI. Lalu tanyakan tentang halaman atau minta jawabanmu diperiksa.</string>
 </resources>

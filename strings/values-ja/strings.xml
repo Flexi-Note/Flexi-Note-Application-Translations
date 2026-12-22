@@ -650,7 +650,7 @@
     <string name="tour_skip">スキップ</string>
     <string name="tour_next">次へ</string>
     <string name="tour_write_title">ペンで書く</string>
-    <string name="tour_write_text">ページの移動や拡大縮小は指で行います。</string>
+    <string name="tour_write_text">ページの移動や拡大縮小は指で行います。ツールを長押しするとそのツールの設定が開き、色や太さの枠を長押しするとその値を変えられます。</string>
     <string name="tour_shape_title">止めると図形に</string>
     <string name="tour_shape_text">線を引き、終点でペンを止めたままにすると、きれいな図形になります。離す前にペンを動かすとサイズを変えられます。</string>
     <string name="tour_lasso_title">なげなわ</string>
@@ -660,5 +660,5 @@
     <string name="tour_tabs_title">タブとウィンドウ</string>
     <string name="tour_tabs_text">複数のノートをタブで開いたままにしたり、2 つ目のウィンドウを横に開いたりできます。</string>
     <string name="tour_ai_title">AI</string>
-    <string name="tour_ai_text">設定で自分の API キーを追加すると、ページについて質問したり、採点してもらったりできます。</string>
+    <string name="tour_ai_text">設定で AI をつなぎます: 自分の API キーを入れるか、AI プランのトークンを使います。そのうえでページについて質問したり、解答を採点してもらったりできます。</string>
 </resources>

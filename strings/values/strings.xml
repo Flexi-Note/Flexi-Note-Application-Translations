@@ -679,7 +679,7 @@
     <string name="tour_skip">Skip</string>
     <string name="tour_next">Next</string>
     <string name="tour_write_title">Write with the pen</string>
-    <string name="tour_write_text">Move and zoom the page with your fingers.</string>
+    <string name="tour_write_text">Move and zoom the page with your fingers. Hold a tool to open its settings; hold a colour or a size to change it.</string>
     <string name="tour_shape_title">Hold to make a shape</string>
     <string name="tour_shape_text">Draw a line and hold the pen still at its end: it becomes a tidy shape. Move the pen before you lift it to size it.</string>
     <string name="tour_lasso_title">Lasso</string>
@@ -689,5 +689,5 @@
     <string name="tour_tabs_title">Tabs and windows</string>
     <string name="tour_tabs_text">Keep several notes open as tabs, or open a second window beside the first.</string>
     <string name="tour_ai_title">AI</string>
-    <string name="tour_ai_text">Add your own API key in Settings, then ask about a page or have it checked.</string>
+    <string name="tour_ai_text">Connect the AI in Settings: your own API key, or the tokens of the AI plan. Then ask about a page or have your solution checked.</string>
 </resources>

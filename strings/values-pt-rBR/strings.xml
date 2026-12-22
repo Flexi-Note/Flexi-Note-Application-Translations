@@ -676,7 +676,7 @@
     <string name="tour_skip">Pular</string>
     <string name="tour_next">Avançar</string>
     <string name="tour_write_title">Escreva com a caneta</string>
-    <string name="tour_write_text">Mova e amplie a página com os dedos.</string>
+    <string name="tour_write_text">Mova e amplie a página com os dedos. Segure uma ferramenta para abrir as configurações dela; segure uma cor ou uma espessura para alterá-la.</string>
     <string name="tour_shape_title">Segure para criar uma forma</string>
     <string name="tour_shape_text">Trace uma linha e segure a caneta parada no fim: ela vira uma forma certinha. Mova a caneta antes de levantá-la para ajustar o tamanho.</string>
     <string name="tour_lasso_title">Laço</string>
@@ -686,5 +686,5 @@
     <string name="tour_tabs_title">Guias e janelas</string>
     <string name="tour_tabs_text">Mantenha várias notas abertas como guias ou abra uma segunda janela ao lado da primeira.</string>
     <string name="tour_ai_title">IA</string>
-    <string name="tour_ai_text">Adicione sua própria chave de API nas Configurações, depois pergunte sobre uma página ou peça para corrigi-la.</string>
+    <string name="tour_ai_text">Conecte a IA em Configurações: com a sua própria chave de API ou com os tokens do plano AI. Depois, pergunte sobre uma página ou peça para conferir a sua solução.</string>
 </resources>

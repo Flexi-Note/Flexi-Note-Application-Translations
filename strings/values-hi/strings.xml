@@ -663,7 +663,7 @@
     <string name="tour_skip">स्किप करें</string>
     <string name="tour_next">आगे</string>
     <string name="tour_write_title">पेन से लिखें</string>
-    <string name="tour_write_text">पेज को उंगलियों से खिसकाएं और ज़ूम करें।</string>
+    <string name="tour_write_text">पेज को उँगलियों से खिसकाएँ और ज़ूम करें। किसी टूल को देर तक दबाने पर उसकी सेटिंग खुलती है; किसी रंग या मोटाई को देर तक दबाकर उसे बदलें।</string>
     <string name="tour_shape_title">रुकें, आकृति बनेगी</string>
     <string name="tour_shape_text">एक लाइन खींचें और उसके आखिर में पेन को रोके रखें: वह साफ़ आकृति बन जाती है। आकार बदलने के लिए पेन उठाने से पहले उसे हिलाएं।</string>
     <string name="tour_lasso_title">लैसो</string>
@@ -673,5 +673,5 @@
     <string name="tour_tabs_title">टैब और विंडो</string>
     <string name="tour_tabs_text">कई नोट टैब में खुले रखें, या पहली के बगल में दूसरी विंडो खोलें।</string>
     <string name="tour_ai_title">AI</string>
-    <string name="tour_ai_text">सेटिंग में अपनी API कुंजी डालें, फिर किसी पेज के बारे में पूछें या उसकी जांच करवाएं।</string>
+    <string name="tour_ai_text">सेटिंग में AI जोड़ें: अपनी API कुंजी से या AI प्लान के टोकन से। फिर किसी पेज के बारे में पूछें या अपना हल जँचवाएँ।</string>
 </resources>

@@ -676,7 +676,7 @@
     <string name="tour_skip">Salta</string>
     <string name="tour_next">Avanti</string>
     <string name="tour_write_title">Scrivi con la penna</string>
-    <string name="tour_write_text">Sposta e ingrandisci la pagina con le dita.</string>
+    <string name="tour_write_text">Sposta e ingrandisci la pagina con le dita. Tieni premuto uno strumento per aprirne le impostazioni; tieni premuto un colore o uno spessore per cambiarlo.</string>
     <string name="tour_shape_title">Tieni fermo per creare una forma</string>
     <string name="tour_shape_text">Traccia una linea e tieni la penna ferma alla fine: diventa una forma ordinata. Muovi la penna prima di sollevarla per regolarne la dimensione.</string>
     <string name="tour_lasso_title">Lazo</string>
@@ -686,5 +686,5 @@
     <string name="tour_tabs_title">Schede e finestre</string>
     <string name="tour_tabs_text">Tieni aperte più note come schede, oppure apri una seconda finestra accanto alla prima.</string>
     <string name="tour_ai_title">AI</string>
-    <string name="tour_ai_text">Aggiungi la tua chiave API nelle Impostazioni, poi fai domande su una pagina o falla correggere.</string>
+    <string name="tour_ai_text">Collega l\'AI nelle impostazioni: con la tua chiave API o con i token del piano AI. Poi fai una domanda su una pagina o fai controllare la tua soluzione.</string>
 </resources>

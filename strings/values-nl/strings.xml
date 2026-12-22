@@ -663,7 +663,7 @@
     <string name="tour_skip">Overslaan</string>
     <string name="tour_next">Volgende</string>
     <string name="tour_write_title">Schrijf met de pen</string>
-    <string name="tour_write_text">Verplaats en zoom de pagina met je vingers.</string>
+    <string name="tour_write_text">Verplaats en zoom de pagina met je vingers. Houd een gereedschap ingedrukt om de instellingen te openen; houd een kleur of dikte ingedrukt om die te wijzigen.</string>
     <string name="tour_shape_title">Houd stil voor een vorm</string>
     <string name="tour_shape_text">Teken een lijn en houd de pen aan het eind stil: het wordt een nette vorm. Beweeg de pen voordat je hem optilt om het formaat aan te passen.</string>
     <string name="tour_lasso_title">Lasso</string>
@@ -673,5 +673,5 @@
     <string name="tour_tabs_title">Tabbladen en vensters</string>
     <string name="tour_tabs_text">Houd meerdere notities open als tabbladen, of open een tweede venster naast het eerste.</string>
     <string name="tour_ai_title">AI</string>
-    <string name="tour_ai_text">Voeg je eigen API-sleutel toe in Instellingen en stel dan een vraag over een pagina of laat die nakijken.</string>
+    <string name="tour_ai_text">Verbind de AI in Instellingen: met je eigen API-sleutel of met de tokens van het AI-abonnement. Stel daarna een vraag over een pagina of laat je oplossing nakijken.</string>
 </resources>

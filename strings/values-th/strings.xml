@@ -650,7 +650,7 @@
     <string name="tour_skip">ข้าม</string>
     <string name="tour_next">ถัดไป</string>
     <string name="tour_write_title">เขียนด้วยปากกา</string>
-    <string name="tour_write_text">เลื่อนและซูมหน้าด้วยนิ้ว</string>
+    <string name="tour_write_text">เลื่อนและซูมหน้าด้วยนิ้ว กดเครื่องมือค้างไว้เพื่อเปิดการตั้งค่าของเครื่องมือนั้น กดสีหรือความหนาค้างไว้เพื่อเปลี่ยนค่า</string>
     <string name="tour_shape_title">ค้างไว้เพื่อสร้างรูปร่าง</string>
     <string name="tour_shape_text">วาดเส้นแล้วค้างปากกาไว้นิ่งที่ปลายเส้น เส้นจะกลายเป็นรูปร่างที่เรียบร้อย ขยับปากกาก่อนยกขึ้นเพื่อปรับขนาด</string>
     <string name="tour_lasso_title">ลาสโซ</string>
@@ -660,5 +660,5 @@
     <string name="tour_tabs_title">แท็บและหน้าต่าง</string>
     <string name="tour_tabs_text">เปิดโน้ตหลายรายการไว้เป็นแท็บ หรือเปิดหน้าต่างที่สองไว้ข้างหน้าต่างแรก</string>
     <string name="tour_ai_title">AI</string>
-    <string name="tour_ai_text">เพิ่มคีย์ API ของคุณในการตั้งค่า แล้วถามเกี่ยวกับหน้าหรือให้ตรวจได้</string>
+    <string name="tour_ai_text">เชื่อมต่อ AI ในการตั้งค่า: ด้วยคีย์ API ของคุณเอง หรือด้วยโทเค็นของแพ็กเกจ AI จากนั้นถามเกี่ยวกับหน้า หรือให้ตรวจคำตอบของคุณ</string>
 </resources>

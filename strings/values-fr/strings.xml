@@ -676,7 +676,7 @@
     <string name="tour_skip">Ignorer</string>
     <string name="tour_next">Suivant</string>
     <string name="tour_write_title">Écrivez avec le stylet</string>
-    <string name="tour_write_text">Déplacez et zoomez la page avec vos doigts.</string>
+    <string name="tour_write_text">Déplacez et zoomez la page avec les doigts. Maintenez un outil pour ouvrir ses réglages ; maintenez une couleur ou une épaisseur pour la modifier.</string>
     <string name="tour_shape_title">Maintenez pour créer une forme</string>
     <string name="tour_shape_text">Tracez une ligne et gardez le stylet immobile à la fin : elle devient une forme nette. Déplacez le stylet avant de le lever pour la dimensionner.</string>
     <string name="tour_lasso_title">Lasso</string>
@@ -686,5 +686,5 @@
     <string name="tour_tabs_title">Onglets et fenêtres</string>
     <string name="tour_tabs_text">Gardez plusieurs notes ouvertes dans des onglets, ou ouvrez une seconde fenêtre à côté de la première.</string>
     <string name="tour_ai_title">IA</string>
-    <string name="tour_ai_text">Ajoutez votre clé API dans les paramètres, puis posez une question sur une page ou faites-la corriger.</string>
+    <string name="tour_ai_text">Connectez l\'IA dans les réglages : avec votre propre clé API ou avec les jetons du forfait AI. Ensuite, posez une question sur une page ou faites vérifier votre solution.</string>
 </resources>

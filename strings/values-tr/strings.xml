@@ -663,7 +663,7 @@
     <string name="tour_skip">Atla</string>
     <string name="tour_next">İleri</string>
     <string name="tour_write_title">Kalemle yazın</string>
-    <string name="tour_write_text">Sayfayı parmaklarınızla kaydırın ve yakınlaştırın.</string>
+    <string name="tour_write_text">Sayfayı parmaklarınızla kaydırın ve yakınlaştırın. Bir araca basılı tutarak ayarlarını açın; bir renge veya kalınlığa basılı tutarak değiştirin.</string>
     <string name="tour_shape_title">Şekil için basılı tutun</string>
     <string name="tour_shape_text">Bir çizgi çizin ve sonunda kalemi sabit tutun: düzgün bir şekle dönüşür. Boyutlandırmak için kalemi kaldırmadan önce hareket ettirin.</string>
     <string name="tour_lasso_title">Kement</string>
@@ -673,5 +673,5 @@
     <string name="tour_tabs_title">Sekmeler ve pencereler</string>
     <string name="tour_tabs_text">Birden fazla notu sekme olarak açık tutun ya da ilkinin yanında ikinci bir pencere açın.</string>
     <string name="tour_ai_title">AI</string>
-    <string name="tour_ai_text">Ayarlardan kendi API anahtarınızı ekleyin, sonra bir sayfa hakkında soru sorun ya da kontrol ettirin.</string>
+    <string name="tour_ai_text">Yapay zekayı Ayarlar\'dan bağlayın: kendi API anahtarınızla veya AI planının jetonlarıyla. Sonra bir sayfa hakkında soru sorun ya da çözümünüzü kontrol ettirin.</string>
 </resources>
