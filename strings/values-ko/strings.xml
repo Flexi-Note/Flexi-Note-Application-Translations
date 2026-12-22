@@ -481,6 +481,7 @@
     <string name="plan_plus_includes">노트 개수 제한 없음, 드라이브 동기화, 내 API 키로 AI</string>
     <string name="plan_ai_includes">Plus 전부, 그리고 Flexi-Note가 제공하는 AI 토큰</string>
     <string name="plan_free_price">무료</string>
+    <string name="plan_keep_free">Free로 계속</string>
     <string name="plan_current">지금 플랜</string>
     <string name="plan_view">플랜 보기</string>
     <string name="plan_change">플랜 바꾸기</string>

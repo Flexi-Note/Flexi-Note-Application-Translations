@@ -478,6 +478,7 @@
     <string name="plan_plus_includes">Catatan tanpa batas, sinkronisasi Drive, dan AI dengan kunci API Anda sendiri</string>
     <string name="plan_ai_includes">Semua yang ada di Plus, dan token AI yang disediakan Flexi-Note</string>
     <string name="plan_free_price">Gratis</string>
+    <string name="plan_keep_free">Lanjutkan dengan Free</string>
     <string name="plan_current">Paket saat ini</string>
     <string name="plan_view">Lihat paket</string>
     <string name="plan_change">Ubah paket</string>

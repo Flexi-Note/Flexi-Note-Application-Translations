@@ -478,6 +478,7 @@
     <string name="plan_plus_includes">ノート数無制限、Drive 同期、自分の API キーで AI</string>
     <string name="plan_ai_includes">Plus のすべてに加え、Flexi-Note が提供する AI トークン</string>
     <string name="plan_free_price">無料</string>
+    <string name="plan_keep_free">Freeで続ける</string>
     <string name="plan_current">現在のプラン</string>
     <string name="plan_view">プランを見る</string>
     <string name="plan_change">プランを変更</string>

@@ -478,6 +478,7 @@
     <string name="plan_plus_includes">โน้ตไม่จำกัด ซิงค์กับไดรฟ์ และ AI ด้วยคีย์ API ของคุณเอง</string>
     <string name="plan_ai_includes">ทุกอย่างใน Plus และโทเค็น AI ที่ Flexi-Note จัดให้</string>
     <string name="plan_free_price">ไม่มีค่าใช้จ่าย</string>
+    <string name="plan_keep_free">ใช้ Free ต่อไป</string>
     <string name="plan_current">แพ็กเกจปัจจุบัน</string>
     <string name="plan_view">ดูแพ็กเกจ</string>
     <string name="plan_change">เปลี่ยนแพ็กเกจ</string>

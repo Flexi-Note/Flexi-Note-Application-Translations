@@ -493,6 +493,7 @@
     <string name="plan_plus_includes">Nieograniczona liczba notatek, synchronizacja z Google Drive i AI z własnym kluczem API</string>
     <string name="plan_ai_includes">Wszystko z planu Plus oraz tokeny AI zapewniane przez Flexi-Note</string>
     <string name="plan_free_price">Bezpłatnie</string>
+    <string name="plan_keep_free">Kontynuuj z Free</string>
     <string name="plan_current">Bieżący plan</string>
     <string name="plan_view">Zobacz plany</string>
     <string name="plan_change">Zmień plan</string>

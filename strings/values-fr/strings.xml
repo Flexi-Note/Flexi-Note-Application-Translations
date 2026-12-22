@@ -488,6 +488,7 @@
     <string name="plan_plus_includes">Notes illimitées, synchronisation Drive et l\'IA avec votre propre clé API</string>
     <string name="plan_ai_includes">Tout Plus, et des jetons IA fournis par Flexi-Note</string>
     <string name="plan_free_price">Gratuit</string>
+    <string name="plan_keep_free">Continuer avec Free</string>
     <string name="plan_current">Forfait actuel</string>
     <string name="plan_view">Voir les forfaits</string>
     <string name="plan_change">Changer de forfait</string>

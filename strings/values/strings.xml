@@ -497,6 +497,7 @@
     <string name="plan_plus_includes">Unlimited notes, Drive sync, and the AI with your own API key</string>
     <string name="plan_ai_includes">Everything in Plus, and AI tokens provided by Flexi-Note</string>
     <string name="plan_free_price">Free of charge</string>
+    <string name="plan_keep_free">Continue with Free</string>
     <string name="plan_current">Current plan</string>
     <string name="plan_view">See plans</string>
     <string name="plan_change">Change plan</string>

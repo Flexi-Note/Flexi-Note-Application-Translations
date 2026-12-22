@@ -493,6 +493,7 @@
     <string name="plan_plus_includes">Безлимитные заметки, синхронизация с Drive и AI с вашим ключом API</string>
     <string name="plan_ai_includes">Всё из Plus и AI-токены от Flexi-Note</string>
     <string name="plan_free_price">Бесплатно</string>
+    <string name="plan_keep_free">Продолжить с Free</string>
     <string name="plan_current">Текущий тариф</string>
     <string name="plan_view">Смотреть тарифы</string>
     <string name="plan_change">Сменить тариф</string>

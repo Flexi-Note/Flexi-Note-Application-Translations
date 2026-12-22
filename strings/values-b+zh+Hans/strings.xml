@@ -478,6 +478,7 @@
     <string name="plan_plus_includes">无限笔记、云端硬盘同步，以及使用自己 API 密钥的 AI</string>
     <string name="plan_ai_includes">Plus 的全部内容，以及 Flexi-Note 提供的 AI 令牌</string>
     <string name="plan_free_price">免费</string>
+    <string name="plan_keep_free">继续使用 Free</string>
     <string name="plan_current">当前方案</string>
     <string name="plan_view">查看方案</string>
     <string name="plan_change">更改方案</string>
