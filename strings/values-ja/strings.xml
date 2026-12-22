@@ -468,6 +468,7 @@
     <string name="ai_no_tokens">AI トークンが残っていません。</string>
     <string name="ai_not_subscribed">AI は Plus プランから使えます。</string>
     <string name="ai_busy">すでに 2 つの回答を待っています。1 つ終わるまでお待ちください。</string>
+    <string name="ai_unavailable">この AI は今のところ Flexi-Note 経由では使えません。別の会社を選ぶか、あとでもう一度お試しください。</string>
     <string name="plan_title">プラン</string>
     <string name="plan_intro">ノート %1$d 冊までは無料です。Plus からはノート数無制限、同期、AI が使え、AI プランには AI トークンが含まれます。</string>
     <string name="plan_free">Free</string>

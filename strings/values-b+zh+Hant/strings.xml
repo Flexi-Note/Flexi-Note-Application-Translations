@@ -468,6 +468,7 @@
     <string name="ai_no_tokens">AI Token 已用完。</string>
     <string name="ai_not_subscribed">AI 功能自 Plus 方案起提供。</string>
     <string name="ai_busy">已有兩個回答正在產生中。請等其中一個完成。</string>
+    <string name="ai_unavailable">目前無法透過 Flexi-Note 使用這個 AI。請選擇其他公司，或稍後再試。</string>
     <string name="plan_title">方案</string>
     <string name="plan_intro">最多 %1$d 份筆記免費。Plus 方案起可使用無限筆記、同步和 AI；AI 方案則包含 AI Token。</string>
     <string name="plan_free">Free</string>

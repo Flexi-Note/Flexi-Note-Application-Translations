@@ -473,6 +473,7 @@
     <string name="ai_no_tokens">Geen AI-tokens meer.</string>
     <string name="ai_not_subscribed">De AI is beschikbaar vanaf het Plus-abonnement.</string>
     <string name="ai_busy">Er zijn al twee antwoorden onderweg. Wacht tot er één klaar is.</string>
+    <string name="ai_unavailable">Deze AI is via Flexi-Note op dit moment niet beschikbaar. Kies een ander bedrijf of probeer het later opnieuw.</string>
     <string name="plan_title">Abonnementen</string>
     <string name="plan_intro">Tot %1$d notities zijn gratis. Onbeperkt notities, synchronisatie en de AI beginnen bij Plus; het AI-abonnement bevat AI-tokens.</string>
     <string name="plan_free">Free</string>

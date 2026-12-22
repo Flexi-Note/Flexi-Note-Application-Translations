@@ -468,6 +468,7 @@
     <string name="ai_no_tokens">โทเค็น AI หมดแล้ว</string>
     <string name="ai_not_subscribed">AI ใช้ได้ตั้งแต่แพ็กเกจ Plus</string>
     <string name="ai_busy">มีคำตอบสองรายการกำลังมา รอให้รายการหนึ่งเสร็จก่อน</string>
+    <string name="ai_unavailable">ตอนนี้ยังใช้ AI นี้ผ่าน Flexi-Note ไม่ได้ เลือกบริษัทอื่น หรือลองใหม่ภายหลัง</string>
     <string name="plan_title">แพ็กเกจ</string>
     <string name="plan_intro">ใช้ฟรีได้สูงสุด %1$d โน้ต โน้ตไม่จำกัด การซิงค์ และ AI เริ่มที่แพ็กเกจ Plus ส่วนแพ็กเกจ AI มีโทเค็น AI รวมอยู่ด้วย</string>
     <string name="plan_free">Free</string>

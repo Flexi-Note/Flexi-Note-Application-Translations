@@ -473,6 +473,7 @@
     <string name="ai_no_tokens">AI टोकन खत्म हो गए हैं।</string>
     <string name="ai_not_subscribed">AI Plus प्लान से शुरू होता है।</string>
     <string name="ai_busy">दो जवाब पहले से आ रहे हैं। एक के पूरा होने तक रुकें।</string>
+    <string name="ai_unavailable">यह AI अभी Flexi-Note के ज़रिए उपलब्ध नहीं है। कोई दूसरी कंपनी चुनें या बाद में फिर कोशिश करें।</string>
     <string name="plan_title">प्लान</string>
     <string name="plan_intro">%1$d नोट तक मुफ़्त हैं। असीमित नोट, सिंक और AI Plus से शुरू होते हैं; AI प्लान में AI टोकन शामिल हैं।</string>
     <string name="plan_free">Free</string>

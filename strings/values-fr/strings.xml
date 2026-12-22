@@ -478,6 +478,7 @@
     <string name="ai_no_tokens">Plus aucun jeton IA.</string>
     <string name="ai_not_subscribed">L\'IA est disponible à partir du forfait Plus.</string>
     <string name="ai_busy">Deux réponses sont déjà en cours. Attendez que l\'une d\'elles se termine.</string>
+    <string name="ai_unavailable">Cette IA n\'est pas disponible via Flexi-Note pour le moment. Choisissez une autre entreprise ou réessayez plus tard.</string>
     <string name="plan_title">Forfaits</string>
     <string name="plan_intro">Jusqu\'à %1$d notes gratuitement. Les notes illimitées, la synchronisation et l\'IA commencent avec Plus ; le forfait AI inclut des jetons IA.</string>
     <string name="plan_free">Free</string>

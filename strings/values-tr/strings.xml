@@ -473,6 +473,7 @@
     <string name="ai_no_tokens">AI jetonu kalmadı.</string>
     <string name="ai_not_subscribed">Yapay zeka Plus planıyla başlar.</string>
     <string name="ai_busy">Zaten iki yanıt yolda. Birinin bitmesini bekleyin.</string>
+    <string name="ai_unavailable">Bu yapay zeka şu anda Flexi-Note üzerinden kullanılamıyor. Başka bir şirket seçin veya daha sonra yeniden deneyin.</string>
     <string name="plan_title">Planlar</string>
     <string name="plan_intro">%1$d nota kadar ücretsizdir. Sınırsız not, senkronizasyon ve yapay zeka Plus ile başlar; AI planına AI jetonları dahildir.</string>
     <string name="plan_free">Free</string>

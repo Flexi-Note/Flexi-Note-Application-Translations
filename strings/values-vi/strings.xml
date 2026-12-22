@@ -468,6 +468,7 @@
     <string name="ai_no_tokens">Đã hết token AI.</string>
     <string name="ai_not_subscribed">AI có từ gói Plus trở lên.</string>
     <string name="ai_busy">Đã có hai câu trả lời đang được xử lý. Hãy chờ một câu hoàn tất.</string>
+    <string name="ai_unavailable">Hiện chưa dùng được AI này qua Flexi-Note. Hãy chọn công ty khác hoặc thử lại sau.</string>
     <string name="plan_title">Gói</string>
     <string name="plan_intro">Miễn phí tối đa %1$d ghi chú. Ghi chú không giới hạn, đồng bộ hóa và AI có từ gói Plus; gói AI bao gồm token AI.</string>
     <string name="plan_free">Free</string>

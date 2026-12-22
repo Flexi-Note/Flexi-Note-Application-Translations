@@ -478,6 +478,7 @@
     <string name="ai_no_tokens">Não restam tokens de IA.</string>
     <string name="ai_not_subscribed">A IA começa no plano Plus.</string>
     <string name="ai_busy">Duas respostas já estão a caminho. Espere uma terminar.</string>
+    <string name="ai_unavailable">Esta IA não está disponível pelo Flexi-Note no momento. Escolha outra empresa ou tente de novo mais tarde.</string>
     <string name="plan_title">Planos</string>
     <string name="plan_intro">Até %1$d notas são gratuitas. Notas ilimitadas, sincronização e a IA começam no Plus; o plano AI inclui tokens de IA.</string>
     <string name="plan_free">Free</string>

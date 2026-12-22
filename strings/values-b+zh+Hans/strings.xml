@@ -468,6 +468,7 @@
     <string name="ai_no_tokens">AI 令牌已用完。</string>
     <string name="ai_not_subscribed">AI 功能从 Plus 方案开始提供。</string>
     <string name="ai_busy">已有两个回答正在生成。请等其中一个完成。</string>
+    <string name="ai_unavailable">目前无法通过 Flexi-Note 使用这个 AI。请选择其他公司，或稍后再试。</string>
     <string name="plan_title">方案</string>
     <string name="plan_intro">最多 %1$d 篇笔记免费。Plus 方案起可使用无限笔记、同步和 AI；AI 方案包含 AI 令牌。</string>
     <string name="plan_free">Free</string>

@@ -473,6 +473,7 @@
     <string name="ai_no_tokens">Keine KI-Tokens mehr übrig.</string>
     <string name="ai_not_subscribed">Die KI gibt es ab dem Plus-Tarif.</string>
     <string name="ai_busy">Zwei Antworten sind schon unterwegs. Warte, bis eine fertig ist.</string>
+    <string name="ai_unavailable">Diese KI ist über Flexi-Note gerade nicht verfügbar. Wähle ein anderes Unternehmen oder versuche es später noch einmal.</string>
     <string name="plan_title">Tarife</string>
     <string name="plan_intro">Bis zu %1$d Notizen sind kostenlos. Unbegrenzte Notizen, Synchronisierung und die KI gibt es ab Plus; der AI-Tarif enthält KI-Tokens.</string>
     <string name="plan_free">Free</string>

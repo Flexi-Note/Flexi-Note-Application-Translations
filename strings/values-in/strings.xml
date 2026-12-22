@@ -468,6 +468,7 @@
     <string name="ai_no_tokens">Token AI habis.</string>
     <string name="ai_not_subscribed">AI tersedia mulai paket Plus.</string>
     <string name="ai_busy">Dua jawaban sudah dalam proses. Tunggu salah satunya selesai.</string>
+    <string name="ai_unavailable">AI ini saat ini belum tersedia melalui Flexi-Note. Pilih perusahaan lain, atau coba lagi nanti.</string>
     <string name="plan_title">Paket</string>
     <string name="plan_intro">Hingga %1$d catatan gratis. Catatan tanpa batas, sinkronisasi, dan AI tersedia mulai Plus; paket AI sudah termasuk token AI.</string>
     <string name="plan_free">Free</string>
