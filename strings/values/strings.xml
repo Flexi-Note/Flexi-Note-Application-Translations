@@ -222,9 +222,15 @@
     <string name="pen_ballpoint">Ballpoint pen</string>
     <string name="option_hold_to_shape">Hold at the end to make a shape</string>
     <string name="option_straight_highlights">Draw straight lines</string>
+    <!-- The two choices of the highlighter's panel, as short names under pictures: a line as the hand draws it, or a straight one. -->
+    <string name="highlight_free">By hand</string>
+    <string name="highlight_straight">Straight</string>
     <string name="option_erase_part">Erase only where the eraser passes</string>
     <string name="option_erase_highlights_only">Erase highlighter only</string>
     <string name="option_eraser_goes_back">Go back to the last tool after erasing</string>
+    <!-- The two choices of the eraser's panel, as short names under pictures: the whole stroke goes, or only what was under the eraser. -->
+    <string name="erase_whole">Whole stroke</string>
+    <string name="erase_part">Only under the eraser</string>
     <string name="action_clear_page">Clear page…</string>
     <string name="clear_page_title">Clear this page?</string>
     <string name="clear_page_text">Everything on this page is removed. Undo brings it back.</string>
@@ -316,9 +322,15 @@
     <string name="settings_translate">Help translate the app</string>
     <string name="settings_writing">Writing</string>
     <string name="settings_pen_button">Erase while the pen button is held</string>
+    <!-- The line under the pen-button switch in the settings. -->
+    <string name="settings_pen_button_desc">Any tool erases while the button on the pen is held.</string>
     <string name="settings_library_root">Library layout</string>
     <string name="settings_show_dates">Show dates in the library</string>
+    <!-- The line under the switch for dates in the library. -->
+    <string name="settings_show_dates_desc">When each note was last changed, under its name.</string>
     <string name="settings_side_notes">Show notes in the side list</string>
+    <!-- The line under the switch for notes in the side list. -->
+    <string name="settings_side_notes_desc">Notes are listed on the left under the folders, not only in the grid.</string>
     <string name="settings_diagnostics">Diagnostics</string>
     <string name="diagnostics_export">Export logs and handwriting samples</string>
     <string name="diagnostics_export_failed">The logs could not be exported.</string>
@@ -585,7 +597,11 @@
     <string name="action_note_info">Note info</string>
     <string name="action_writing_settings">Writing settings</string>
     <string name="settings_finger_writes">Write with a finger too</string>
+    <!-- The line under the finger-writing switch. -->
+    <string name="settings_finger_writes_desc">One finger writes as the pen does. Two fingers move the page.</string>
     <string name="settings_pressure">Follow how hard the pen is pressed</string>
+    <!-- The line under the pressure switch. -->
+    <string name="settings_pressure_desc">Pressing harder makes the line wider.</string>
     <string name="move_pages_title">Move to which note?</string>
     <string name="move_pages_none">There is no other note.</string>
     <string name="pages_moved">Moved to the end of “%1$s”.</string>
@@ -679,8 +695,11 @@
     <string name="about_updates">Update history</string>
     <string name="tour_skip">Skip</string>
     <string name="tour_next">Next</string>
+    <!-- The first page of the tour, shown when the app is first opened: a welcome, and a line on what comes. -->
+    <string name="tour_welcome_title">Welcome to Flexi-Note</string>
+    <string name="tour_welcome_text">A notebook for the pen. A few pages show what it does.</string>
     <string name="tour_write_title">Write with the pen</string>
-    <string name="tour_write_text">Move and zoom the page with your fingers. Hold a tool to open its settings; hold a colour or a size to change it.</string>
+    <string name="tour_write_text">Move and zoom the page with your fingers. Tap the tool in hand again to open its settings; hold a colour or a size to change it.</string>
     <string name="tour_shape_title">Hold to make a shape</string>
     <string name="tour_shape_text">Draw a line and hold the pen still at its end: it becomes a tidy shape. Move the pen before you lift it to size it.</string>
     <string name="tour_lasso_title">Lasso</string>
