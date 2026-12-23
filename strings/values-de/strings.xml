@@ -159,13 +159,13 @@
     <string name="importing">Wird importiert…</string>
     <string name="import_failed_title">Die Datei konnte nicht importiert werden</string>
     <string name="import_locked">„%1$s“ ist mit einem Passwort geschützt.</string>
-    <string name="import_damaged">„%1$s“ ist beschädigt oder weder eine PDF- noch eine Samsung-Notes-Datei.</string>
+    <string name="import_damaged">„%1$s“ ist beschädigt oder weder eine PDF-, eine Samsung-Notes- noch eine Noteshelf-Datei.</string>
     <string name="import_unreadable">„%1$s“ konnte nicht gelesen werden. Prüfe, ob auf dem Gerät noch Speicherplatz frei ist.</string>
     <string name="import_unnamed">Die Datei</string>
     <string name="import_files">Importieren</string>
     <string name="import_other_apps">Aus anderen Apps importieren…</string>
     <string name="import_other_apps_title">Aus anderen Apps importieren</string>
-    <string name="import_other_apps_text">Notizen aus Samsung Notes kommen so herüber, wie sie sind, mit ihrer Handschrift: Speichere die Notiz in Samsung Notes als Datei (.sdocx) und wähle sie hier aus. Aus GoodNotes, Noteshelf und anderen Apps exportiere die Notiz als PDF und wähle dieses PDF aus. Es können mehrere Dateien auf einmal gewählt werden; jede wird zu einer Notiz in diesem Ordner.</string>
+    <string name="import_other_apps_text">Notizen aus Samsung Notes und Noteshelf kommen so herüber, wie sie sind, mit ihrer Handschrift: Speichere die Notiz in Samsung Notes als Datei (.sdocx); teile das Notizbuch in Noteshelf als Noteshelf-Datei (.noteshelf); wähle die Datei dann hier aus. Aus GoodNotes und anderen Apps exportiere die Notiz als PDF und wähle dieses PDF aus. Es können mehrere Dateien auf einmal gewählt werden; jede wird zu einer Notiz in diesem Ordner.</string>
     <string name="import_choose_files">Dateien wählen</string>
 
     <string name="export_title">Exportieren</string>

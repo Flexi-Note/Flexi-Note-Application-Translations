@@ -153,13 +153,13 @@
     <string name="importing">กำลังนำเข้า…</string>
     <string name="import_failed_title">นำเข้าไฟล์ไม่ได้</string>
     <string name="import_locked">“%1$s” ถูกล็อกด้วยรหัสผ่าน</string>
-    <string name="import_damaged">“%1$s” เสียหาย หรือไม่ใช่ไฟล์ PDF หรือไฟล์ Samsung Notes</string>
+    <string name="import_damaged">“%1$s” เสียหาย หรือไม่ใช่ไฟล์ PDF ไฟล์ Samsung Notes หรือไฟล์ Noteshelf</string>
     <string name="import_unreadable">อ่าน “%1$s” ไม่ได้ โปรดตรวจสอบว่าอุปกรณ์มีพื้นที่เก็บข้อมูลเหลืออยู่</string>
     <string name="import_unnamed">ไฟล์นี้</string>
     <string name="import_files">นำเข้า</string>
     <string name="import_other_apps">นำเข้าจากแอปอื่น…</string>
     <string name="import_other_apps_title">นำเข้าจากแอปอื่น</string>
-    <string name="import_other_apps_text">โน้ตจาก Samsung Notes จะเข้ามาตามเดิมพร้อมลายมือ: ใน Samsung Notes ให้บันทึกโน้ตเป็นไฟล์ (.sdocx) แล้วเลือกไฟล์นั้นที่นี่ จาก GoodNotes, Noteshelf และแอปอื่น ให้ส่งออกโน้ตเป็น PDF แล้วเลือก PDF นั้น เลือกได้หลายไฟล์พร้อมกัน แต่ละไฟล์จะกลายเป็นโน้ตหนึ่งรายการในโฟลเดอร์นี้</string>
+    <string name="import_other_apps_text">โน้ตจาก Samsung Notes และ Noteshelf จะเข้ามาตามเดิมพร้อมลายมือ: ใน Samsung Notes ให้บันทึกโน้ตเป็นไฟล์ (.sdocx) ใน Noteshelf ให้แชร์สมุดโน้ตเป็นไฟล์ Noteshelf (.noteshelf) แล้วเลือกไฟล์นั้นที่นี่ จาก GoodNotes และแอปอื่น ให้ส่งออกโน้ตเป็น PDF แล้วเลือก PDF นั้น เลือกได้หลายไฟล์พร้อมกัน แต่ละไฟล์จะกลายเป็นโน้ตหนึ่งรายการในโฟลเดอร์นี้</string>
     <string name="import_choose_files">เลือกไฟล์</string>
 
     <string name="export_title">ส่งออก</string>

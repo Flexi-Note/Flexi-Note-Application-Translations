@@ -159,13 +159,13 @@
     <string name="importing">Importeren…</string>
     <string name="import_failed_title">Het bestand kon niet worden geïmporteerd</string>
     <string name="import_locked">“%1$s” is beveiligd met een wachtwoord.</string>
-    <string name="import_damaged">“%1$s” is beschadigd, of is geen pdf en geen Samsung Notes-bestand.</string>
+    <string name="import_damaged">“%1$s” is beschadigd, of is geen pdf, geen Samsung Notes-bestand en geen Noteshelf-bestand.</string>
     <string name="import_unreadable">“%1$s” kon niet worden gelezen. Controleer of het apparaat nog vrije opslagruimte heeft.</string>
     <string name="import_unnamed">Het bestand</string>
     <string name="import_files">Importeren</string>
     <string name="import_other_apps">Importeren uit andere apps…</string>
     <string name="import_other_apps_title">Importeren uit andere apps</string>
-    <string name="import_other_apps_text">Notities uit Samsung Notes komen over zoals ze zijn, met hun handschrift: sla de notitie in Samsung Notes op als bestand (.sdocx) en kies het hier. Exporteer uit GoodNotes, Noteshelf en andere apps de notitie als pdf en kies die pdf. Er kunnen meerdere bestanden tegelijk worden gekozen; elk wordt een notitie in deze map.</string>
+    <string name="import_other_apps_text">Notities uit Samsung Notes en Noteshelf komen over zoals ze zijn, met hun handschrift: sla de notitie in Samsung Notes op als bestand (.sdocx); deel het notitieboek in Noteshelf als Noteshelf-bestand (.noteshelf); kies het bestand daarna hier. Exporteer uit GoodNotes en andere apps de notitie als pdf en kies die pdf. Er kunnen meerdere bestanden tegelijk worden gekozen; elk wordt een notitie in deze map.</string>
     <string name="import_choose_files">Bestanden kiezen</string>
 
     <string name="export_title">Exporteren</string>

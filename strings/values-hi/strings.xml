@@ -159,13 +159,13 @@
     <string name="importing">इंपोर्ट हो रहा है…</string>
     <string name="import_failed_title">फ़ाइल आयात नहीं हो सकी</string>
     <string name="import_locked">“%1$s” पासवर्ड से लॉक है।</string>
-    <string name="import_damaged">“%1$s” क्षतिग्रस्त है, या PDF या Samsung Notes फ़ाइल नहीं है।</string>
+    <string name="import_damaged">“%1$s” क्षतिग्रस्त है, या PDF, Samsung Notes फ़ाइल या Noteshelf फ़ाइल नहीं है।</string>
     <string name="import_unreadable">“%1$s” पढ़ा नहीं जा सका। देखें कि डिवाइस में खाली जगह है या नहीं।</string>
     <string name="import_unnamed">यह फ़ाइल</string>
     <string name="import_files">आयात करें</string>
     <string name="import_other_apps">अन्य ऐप्स से आयात करें…</string>
     <string name="import_other_apps_title">अन्य ऐप्स से आयात करें</string>
-    <string name="import_other_apps_text">Samsung Notes के नोट अपनी हस्तलिपि के साथ वैसे ही आ जाते हैं: Samsung Notes में नोट को फ़ाइल (.sdocx) के रूप में सहेजें और उसे यहाँ चुनें। GoodNotes, Noteshelf और अन्य ऐप्स से नोट को PDF में निर्यात करें और वह PDF चुनें। एक साथ कई फ़ाइलें चुनी जा सकती हैं; हर फ़ाइल इस फ़ोल्डर में एक नोट बन जाती है।</string>
+    <string name="import_other_apps_text">Samsung Notes और Noteshelf के नोट अपनी हस्तलिपि के साथ वैसे ही आ जाते हैं: Samsung Notes में नोट को फ़ाइल (.sdocx) के रूप में सहेजें; Noteshelf में नोटबुक को Noteshelf फ़ाइल (.noteshelf) के रूप में साझा करें; फिर उस फ़ाइल को यहाँ चुनें। GoodNotes और अन्य ऐप्स से नोट को PDF में निर्यात करें और वह PDF चुनें। एक साथ कई फ़ाइलें चुनी जा सकती हैं; हर फ़ाइल इस फ़ोल्डर में एक नोट बन जाती है।</string>
     <string name="import_choose_files">फ़ाइलें चुनें</string>
 
     <string name="export_title">एक्सपोर्ट करें</string>

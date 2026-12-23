@@ -153,13 +153,13 @@
     <string name="importing">Đang nhập…</string>
     <string name="import_failed_title">Không thể nhập tệp</string>
     <string name="import_locked">“%1$s” được khóa bằng mật khẩu.</string>
-    <string name="import_damaged">“%1$s” bị hỏng, hoặc không phải tệp PDF hay tệp Samsung Notes.</string>
+    <string name="import_damaged">“%1$s” bị hỏng, hoặc không phải tệp PDF, tệp Samsung Notes hay tệp Noteshelf.</string>
     <string name="import_unreadable">Không đọc được “%1$s”. Hãy kiểm tra xem thiết bị còn dung lượng trống không.</string>
     <string name="import_unnamed">Tệp này</string>
     <string name="import_files">Nhập</string>
     <string name="import_other_apps">Nhập từ ứng dụng khác…</string>
     <string name="import_other_apps_title">Nhập từ ứng dụng khác</string>
-    <string name="import_other_apps_text">Ghi chú từ Samsung Notes được đưa vào nguyên vẹn cùng chữ viết tay: trong Samsung Notes, lưu ghi chú thành tệp (.sdocx) rồi chọn tệp đó ở đây. Từ GoodNotes, Noteshelf và các ứng dụng khác, hãy xuất ghi chú ra PDF rồi chọn PDF đó. Có thể chọn nhiều tệp cùng lúc; mỗi tệp sẽ thành một ghi chú trong thư mục này.</string>
+    <string name="import_other_apps_text">Ghi chú từ Samsung Notes và Noteshelf được đưa vào nguyên vẹn cùng chữ viết tay: trong Samsung Notes, lưu ghi chú thành tệp (.sdocx); trong Noteshelf, chia sẻ sổ tay dưới dạng tệp Noteshelf (.noteshelf); rồi chọn tệp đó ở đây. Từ GoodNotes và các ứng dụng khác, hãy xuất ghi chú ra PDF rồi chọn PDF đó. Có thể chọn nhiều tệp cùng lúc; mỗi tệp sẽ thành một ghi chú trong thư mục này.</string>
     <string name="import_choose_files">Chọn tệp</string>
 
     <string name="export_title">Xuất</string>

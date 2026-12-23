@@ -153,13 +153,13 @@
     <string name="importing">Mengimpor…</string>
     <string name="import_failed_title">File tidak dapat diimpor</string>
     <string name="import_locked">“%1$s” dikunci dengan sandi.</string>
-    <string name="import_damaged">“%1$s” rusak, atau bukan PDF maupun file Samsung Notes.</string>
+    <string name="import_damaged">“%1$s” rusak, atau bukan PDF, file Samsung Notes, maupun file Noteshelf.</string>
     <string name="import_unreadable">“%1$s” tidak dapat dibaca. Periksa apakah perangkat masih memiliki ruang penyimpanan.</string>
     <string name="import_unnamed">File ini</string>
     <string name="import_files">Impor</string>
     <string name="import_other_apps">Impor dari aplikasi lain…</string>
     <string name="import_other_apps_title">Impor dari aplikasi lain</string>
-    <string name="import_other_apps_text">Catatan dari Samsung Notes masuk apa adanya, lengkap dengan tulisan tangannya: di Samsung Notes, simpan catatan sebagai file (.sdocx) lalu pilih di sini. Dari GoodNotes, Noteshelf, dan aplikasi lain, ekspor catatan sebagai PDF lalu pilih PDF itu. Beberapa file dapat dipilih sekaligus; setiap file menjadi satu catatan di folder ini.</string>
+    <string name="import_other_apps_text">Catatan dari Samsung Notes dan Noteshelf masuk apa adanya, lengkap dengan tulisan tangannya: di Samsung Notes, simpan catatan sebagai file (.sdocx); di Noteshelf, bagikan buku catatan sebagai file Noteshelf (.noteshelf); lalu pilih file itu di sini. Dari GoodNotes dan aplikasi lain, ekspor catatan sebagai PDF lalu pilih PDF itu. Beberapa file dapat dipilih sekaligus; setiap file menjadi satu catatan di folder ini.</string>
     <string name="import_choose_files">Pilih file</string>
 
     <string name="export_title">Ekspor</string>

@@ -154,13 +154,13 @@
     <string name="importing">가져오는 중…</string>
     <string name="import_failed_title">파일을 가져오지 못했습니다</string>
     <string name="import_locked">“%1$s”에 암호가 걸려 있습니다.</string>
-    <string name="import_damaged">“%1$s”이(가) 손상되었거나 PDF도 Samsung Notes 파일도 아닙니다.</string>
+    <string name="import_damaged">“%1$s”이(가) 손상되었거나 PDF, Samsung Notes 파일, Noteshelf 파일 중 어느 것도 아닙니다.</string>
     <string name="import_unreadable">“%1$s”: 읽지 못했습니다. 기기에 남은 저장 공간을 확인하세요.</string>
     <string name="import_unnamed">이 파일</string>
     <string name="import_files">가져오기</string>
     <string name="import_other_apps">다른 앱에서 가져오기…</string>
     <string name="import_other_apps_title">다른 앱에서 가져오기</string>
-    <string name="import_other_apps_text">Samsung Notes의 노트는 손글씨 그대로 들어옵니다. Samsung Notes에서 노트를 파일(.sdocx)로 저장한 뒤 여기서 고르세요. GoodNotes, Noteshelf 등 다른 앱에서는 노트를 PDF로 내보낸 뒤 그 PDF를 고르세요. 여러 파일을 한 번에 고를 수 있고, 파일마다 이 폴더에 노트가 하나씩 생깁니다.</string>
+    <string name="import_other_apps_text">Samsung Notes와 Noteshelf의 노트는 손글씨 그대로 들어옵니다. Samsung Notes에서는 노트를 파일(.sdocx)로 저장하고, Noteshelf에서는 노트북을 Noteshelf 파일(.noteshelf)로 공유한 뒤 여기서 그 파일을 고르세요. GoodNotes 등 다른 앱에서는 노트를 PDF로 내보낸 뒤 그 PDF를 고르세요. 여러 파일을 한 번에 고를 수 있고, 파일마다 이 폴더에 노트가 하나씩 생깁니다.</string>
     <string name="import_choose_files">파일 고르기</string>
 
     <string name="export_title">내보내기</string>

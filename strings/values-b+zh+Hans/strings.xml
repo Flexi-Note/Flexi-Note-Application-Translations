@@ -153,13 +153,13 @@
     <string name="importing">正在导入…</string>
     <string name="import_failed_title">无法导入该文件</string>
     <string name="import_locked">“%1$s”已被密码锁定。</string>
-    <string name="import_damaged">“%1$s”已损坏，或者不是 PDF 或 Samsung Notes 文件。</string>
+    <string name="import_damaged">“%1$s”已损坏，或者不是 PDF、Samsung Notes 文件或 Noteshelf 文件。</string>
     <string name="import_unreadable">无法读取“%1$s”。请检查设备是否有可用存储空间。</string>
     <string name="import_unnamed">该文件</string>
     <string name="import_files">导入</string>
     <string name="import_other_apps">从其他应用导入…</string>
     <string name="import_other_apps_title">从其他应用导入</string>
-    <string name="import_other_apps_text">来自 Samsung Notes 的笔记会原样导入，保留手写内容：在 Samsung Notes 中将笔记另存为文件（.sdocx），然后在此选择。来自 GoodNotes、Noteshelf 等其他应用的笔记，请先导出为 PDF，再选择该 PDF。可一次选择多个文件，每个文件都会在此文件夹中成为一个笔记。</string>
+    <string name="import_other_apps_text">来自 Samsung Notes 和 Noteshelf 的笔记会原样导入，保留手写内容：在 Samsung Notes 中将笔记另存为文件（.sdocx）；在 Noteshelf 中将笔记本分享为 Noteshelf 文件（.noteshelf）；然后在此选择该文件。来自 GoodNotes 等其他应用的笔记，请先导出为 PDF，再选择该 PDF。可一次选择多个文件，每个文件都会在此文件夹中成为一个笔记。</string>
     <string name="import_choose_files">选择文件</string>
 
     <string name="export_title">导出</string>

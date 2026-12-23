@@ -171,13 +171,13 @@
     <string name="importing">Importowanie…</string>
     <string name="import_failed_title">Nie udało się zaimportować pliku</string>
     <string name="import_locked">„%1$s” jest zabezpieczony hasłem.</string>
-    <string name="import_damaged">„%1$s” jest uszkodzony albo nie jest ani plikiem PDF, ani plikiem Samsung Notes.</string>
+    <string name="import_damaged">„%1$s” jest uszkodzony albo nie jest plikiem PDF, plikiem Samsung Notes ani plikiem Noteshelf.</string>
     <string name="import_unreadable">Nie udało się odczytać „%1$s”. Sprawdź, czy na urządzeniu jest wolne miejsce.</string>
     <string name="import_unnamed">Ten plik</string>
     <string name="import_files">Importuj</string>
     <string name="import_other_apps">Importuj z innych aplikacji…</string>
     <string name="import_other_apps_title">Importuj z innych aplikacji</string>
-    <string name="import_other_apps_text">Notatki z Samsung Notes przychodzą takie, jakie są, wraz z pismem odręcznym: w Samsung Notes zapisz notatkę jako plik (.sdocx) i wybierz go tutaj. Z GoodNotes, Noteshelf i innych aplikacji wyeksportuj notatkę do PDF i wybierz ten PDF. Można wybrać kilka plików naraz; każdy staje się notatką w tym folderze.</string>
+    <string name="import_other_apps_text">Notatki z Samsung Notes i Noteshelf przychodzą takie, jakie są, wraz z pismem odręcznym: w Samsung Notes zapisz notatkę jako plik (.sdocx); w Noteshelf udostępnij notes jako plik Noteshelf (.noteshelf); potem wybierz plik tutaj. Z GoodNotes i innych aplikacji wyeksportuj notatkę do PDF i wybierz ten PDF. Można wybrać kilka plików naraz; każdy staje się notatką w tym folderze.</string>
     <string name="import_choose_files">Wybierz pliki</string>
 
     <string name="export_title">Eksportuj</string>

@@ -165,13 +165,13 @@
     <string name="importing">Importando…</string>
     <string name="import_failed_title">Não foi possível importar o arquivo</string>
     <string name="import_locked">“%1$s” está protegido por senha.</string>
-    <string name="import_damaged">“%1$s” está danificado ou não é um PDF nem um arquivo do Samsung Notes.</string>
+    <string name="import_damaged">“%1$s” está danificado ou não é um PDF, um arquivo do Samsung Notes nem um arquivo do Noteshelf.</string>
     <string name="import_unreadable">Não foi possível ler “%1$s”. Verifique se o dispositivo tem espaço livre.</string>
     <string name="import_unnamed">O arquivo</string>
     <string name="import_files">Importar</string>
     <string name="import_other_apps">Importar de outros apps…</string>
     <string name="import_other_apps_title">Importar de outros apps</string>
-    <string name="import_other_apps_text">As notas do Samsung Notes chegam como estão, com a escrita à mão: no Samsung Notes, salve a nota como arquivo (.sdocx) e escolha-o aqui. Do GoodNotes, Noteshelf e outros apps, exporte a nota como PDF e escolha esse PDF. Vários arquivos podem ser escolhidos de uma vez; cada um vira uma nota nesta pasta.</string>
+    <string name="import_other_apps_text">As notas do Samsung Notes e do Noteshelf chegam como estão, com a escrita à mão: no Samsung Notes, salve a nota como arquivo (.sdocx); no Noteshelf, compartilhe o caderno como arquivo do Noteshelf (.noteshelf); depois escolha o arquivo aqui. Do GoodNotes e de outros apps, exporte a nota como PDF e escolha esse PDF. Vários arquivos podem ser escolhidos de uma vez; cada um vira uma nota nesta pasta.</string>
     <string name="import_choose_files">Escolher arquivos</string>
 
     <string name="export_title">Exportar</string>
