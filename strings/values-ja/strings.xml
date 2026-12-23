@@ -217,6 +217,7 @@
     <string name="pen_fountain">万年筆</string>
     <string name="pen_ballpoint">ボールペン</string>
     <string name="option_hold_to_shape">描き終わりで止めると図形にする</string>
+    <string name="option_scribble_erases">なぐり書きで消す</string>
     <string name="option_straight_highlights">まっすぐな線を引く</string>
     <string name="highlight_free">手書きのまま</string>
     <string name="highlight_straight">まっすぐ</string>

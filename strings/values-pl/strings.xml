@@ -232,6 +232,7 @@
     <string name="pen_fountain">Wieczne pióro</string>
     <string name="pen_ballpoint">Długopis</string>
     <string name="option_hold_to_shape">Przytrzymaj na końcu, aby utworzyć kształt</string>
+    <string name="option_scribble_erases">Zamazanie wymazuje</string>
     <string name="option_straight_highlights">Rysuj proste linie</string>
     <string name="highlight_free">Odręcznie</string>
     <string name="highlight_straight">Prosto</string>

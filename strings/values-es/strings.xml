@@ -227,6 +227,7 @@
     <string name="pen_fountain">Estilográfica</string>
     <string name="pen_ballpoint">Punta de bola</string>
     <string name="option_hold_to_shape">Mantener al final para crear una forma</string>
+    <string name="option_scribble_erases">Garabatear para borrar</string>
     <string name="option_straight_highlights">Trazar líneas rectas</string>
     <string name="highlight_free">A mano alzada</string>
     <string name="highlight_straight">Recta</string>

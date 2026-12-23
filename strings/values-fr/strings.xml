@@ -227,6 +227,7 @@
     <string name="pen_fountain">Stylo-plume</string>
     <string name="pen_ballpoint">Stylo-bille</string>
     <string name="option_hold_to_shape">Maintenir à la fin pour créer une forme</string>
+    <string name="option_scribble_erases">Gribouiller pour effacer</string>
     <string name="option_straight_highlights">Tracer des lignes droites</string>
     <string name="highlight_free">À main levée</string>
     <string name="highlight_straight">Droit</string>

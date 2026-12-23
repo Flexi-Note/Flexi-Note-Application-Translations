@@ -217,6 +217,7 @@
     <string name="pen_fountain">Pena tinta</string>
     <string name="pen_ballpoint">Pulpen</string>
     <string name="option_hold_to_shape">Tahan di ujung untuk membuat bentuk</string>
+    <string name="option_scribble_erases">Coret-coret untuk menghapus</string>
     <string name="option_straight_highlights">Gambar garis lurus</string>
     <string name="highlight_free">Bebas</string>
     <string name="highlight_straight">Lurus</string>

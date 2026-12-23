@@ -222,6 +222,7 @@
     <string name="pen_fountain">Füller</string>
     <string name="pen_ballpoint">Kugelschreiber</string>
     <string name="option_hold_to_shape">Am Ende halten, um eine Form zu erzeugen</string>
+    <string name="option_scribble_erases">Durchkritzeln löscht</string>
     <string name="option_straight_highlights">Gerade Linien zeichnen</string>
     <string name="highlight_free">Freihand</string>
     <string name="highlight_straight">Gerade</string>

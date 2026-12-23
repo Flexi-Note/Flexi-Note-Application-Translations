@@ -217,6 +217,7 @@
     <string name="pen_fountain">Bút máy</string>
     <string name="pen_ballpoint">Bút bi</string>
     <string name="option_hold_to_shape">Giữ bút ở cuối nét để tạo hình</string>
+    <string name="option_scribble_erases">Gạch xóa để tẩy</string>
     <string name="option_straight_highlights">Vẽ đường thẳng</string>
     <string name="highlight_free">Vẽ tay</string>
     <string name="highlight_straight">Thẳng</string>

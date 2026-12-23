@@ -217,6 +217,7 @@
     <string name="pen_fountain">钢笔</string>
     <string name="pen_ballpoint">圆珠笔</string>
     <string name="option_hold_to_shape">末尾停顿即生成形状</string>
+    <string name="option_scribble_erases">涂抹擦除</string>
     <string name="option_straight_highlights">画直线</string>
     <string name="highlight_free">随手画</string>
     <string name="highlight_straight">画直线</string>

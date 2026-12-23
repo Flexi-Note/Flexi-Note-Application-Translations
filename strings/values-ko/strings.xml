@@ -219,6 +219,7 @@
     <string name="pen_fountain">만년필</string>
     <string name="pen_ballpoint">볼펜</string>
     <string name="option_hold_to_shape">멈추면 도형으로 바꾸기</string>
+    <string name="option_scribble_erases">휘갈겨 지우기</string>
     <string name="option_straight_highlights">곧게 긋기</string>
     <string name="highlight_free">손 가는 대로</string>
     <string name="highlight_straight">곧게</string>
