@@ -836,4 +836,42 @@
     <string name="tour_tabs_text">Keep several notes open as tabs, or open a second window beside the first.</string>
     <string name="tour_ai_title">AI</string>
     <string name="tour_ai_text">Connect the AI in Settings: your own API key, or the tokens of the AI plan. Then ask about a page or have your solution checked.</string>
+    <!-- The tour note (TourNote.kt): a note made when the app is first opened and from Settings > About, one page per feature. -->
+    <!-- In tour_note_memo_s1..s3 the word in square brackets is hidden under tape; keep the brackets round one word of the sentence. -->
+    <string name="tour_note_title">Tour of Flexi-Note</string>
+    <string name="about_tour_note">Make the tour note</string>
+    <string name="about_tour_note_desc">A note that shows each feature, to write on and try</string>
+    <string name="tour_note_welcome">This note shows what Flexi-Note does, a page at a time, with the thing itself on the page: write on it, move things, erase. Nothing here is precious. Throw it away when you are done; Settings > About makes it again.</string>
+    <string name="tour_note_write">The toolbar holds a fountain pen whose line follows pressure, a ballpoint of one width, dashed and dotted pens, and a highlighter that lies under the writing. Tap the tool in hand once more for its settings; hold a colour or a width to change it. The eraser takes whole strokes or parts of them, and scribbling over writing erases it. Rest your palm on the screen: only the pen writes. Try the lines below.</string>
+    <string name="tour_note_shape">The shape tool draws lines, arrows, boxes, circles, triangles and diamonds. Or draw any line and hold the pen still at its end: it becomes a tidy shape in the pen\'s colour and width; move the pen before lifting it to size it. The ruler draws straight lines along its edge. Try the star drawn by hand below.</string>
+    <string name="tour_note_lasso">Draw a loop around anything to pick it up: move it, resize it, turn it, copy it, change its colour, or turn handwriting into typed text. Tap what you picked up for more. It can be pasted on another page or into another note. Try it on the face below.</string>
+    <string name="tour_note_text_title">Text boxes</string>
+    <string name="tour_note_text">Tap the page with the text tool to type. A box can take Markdown: # for a heading, * for a list, - [ ] for a check box, **bold** and *italic*. Four letterings: sans, serif, mono and hand. Below, what a box shows on the left and what was typed on the right.</string>
+    <string name="tour_note_text_demo"># A heading\nA list:\n* **Bold**, *italic*, ~~struck~~ and `code`\n* Another point\n- [ ] Something to do\n- [x] Something done\n> A quote</string>
+    <string name="tour_note_text_fonts">The quick brown fox jumps over the lazy dog.</string>
+    <string name="tour_note_media_title">Pictures, video and sound</string>
+    <string name="tour_note_media">Put in a picture from the gallery or the camera, or scan a page with the camera and it comes in straightened. A GIF or a video plays in its box when tapped with a finger. Record what is being said while you write: the recording stays on the page as a small card and plays back later. The screen itself can be recorded too, as a video of the note.</string>
+    <string name="tour_note_memo_title">Sticky notes and hiding tape</string>
+    <string name="tour_note_memo">Cover an answer with a sticky note, or lay tape over a word as you would a highlighter: tap to look, tap to cover again. Tape comes in six prints. Try the questions below; the covers are yours to move or take off.</string>
+    <string name="tour_note_memo_q1">The capital of France</string>
+    <string name="tour_note_memo_a1">Paris</string>
+    <string name="tour_note_memo_q2">7 × 8</string>
+    <string name="tour_note_memo_a2">56</string>
+    <string name="tour_note_memo_q3">The largest planet</string>
+    <string name="tour_note_memo_a3">Jupiter</string>
+    <string name="tour_note_memo_s1">Water is made of hydrogen and [oxygen].</string>
+    <string name="tour_note_memo_s2">The Moon goes round the Earth about once a [month].</string>
+    <string name="tour_note_memo_s3">Light takes about eight [minutes] to reach us from the Sun.</string>
+    <string name="tour_note_graph_title">Graphs</string>
+    <string name="tour_note_graph">A graph draws formulas in x, or equations in x and y, in a box you place on the page. A letter such as a stands for a number with a slider: move the slider and the line follows. Tap the graph to change its formulas, its range, and what it shows.</string>
+    <string name="tour_note_graph_hint">Tap the graph and move the slider for a.</string>
+    <string name="tour_note_pages_title">Pages, paper and layers</string>
+    <string name="tour_note_pages">Add a page with +. The page list (the grid icon) reorders, bookmarks, copies and moves pages, even into another note. Paper comes blank, ruled, grid, dotted or Cornell, in white, cream, yellow or black; a PDF of your own can be a template. Pages run down or sideways, and a whiteboard has no edges at all. Layers (the button at the bottom left) keep writing apart: below, the answers lie on a layer of their own. Hide it and check yourself.</string>
+    <string name="tour_note_layer_answers">Answers</string>
+    <string name="tour_note_layer_hint">The answers lie on their own layer: open the layer panel and hide it.</string>
+    <string name="tour_note_library_title">Library, tabs and windows</string>
+    <string name="tour_note_library">Notes live in folders, with covers and favourites. Search finds words in typed text and in handwriting. Keep several notes open as tabs; drag a tab to the edge of the screen to open it in a second window, side by side. Lock a note: it opens only past the device\'s screen lock, and its contents are kept encrypted while it is locked. What Back does in a note is a setting.</string>
+    <string name="tour_note_ai">Connect the AI in Settings, with your own API key or with the tokens of the AI plan. Then ask about a page, have a solution checked step by step, or let the answer be written into the note. What the AI writes is marked, so it can be found and taken out again. Handwriting is read as it is: scribble a question and ask.</string>
+    <string name="tour_note_sync_title">Sync, backup and other apps</string>
+    <string name="tour_note_sync">Connect Google Drive in Settings to carry notes between devices, or keep a backup file of everything. Import PDFs, Samsung Notes files and Noteshelf notebooks with their handwriting; from other apps, import a PDF. Export a note as a PDF or as pictures to share it. That is the tour. This note is yours to keep or to throw away.</string>
 </resources>
