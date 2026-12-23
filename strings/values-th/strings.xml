@@ -88,8 +88,8 @@
         <item quantity="other">สิ่งที่อยู่ในถังขยะจะถูกลบถาวรหลังจาก %1$d วัน</item>
     </plurals>
 
-    <string name="search_hint">ค้นหาโน้ตและโฟลเดอร์ตามชื่อ</string>
-    <string name="search_none">ไม่มีรายการที่ชื่อ “%1$s”</string>
+    <string name="search_hint">ค้นหาโน้ตตามชื่อหรือเนื้อหา</string>
+    <string name="search_none">ไม่มีรายการที่ชื่อหรือมีข้อความ “%1$s”</string>
     <string name="search_create">สร้างโน้ตด้วยชื่อนี้</string>
 
     <string name="empty_library">ยังไม่มีโน้ต</string>
@@ -624,7 +624,10 @@
     <string name="paper_every_page">ใช้กับทุกหน้า</string>
     <string name="action_search_note">ค้นหาในโน้ต</string>
     <string name="search_note_hint">ค้นหาในโน้ตนี้</string>
-    <string name="search_note_covers">ค้นหาข้อความที่พิมพ์ สูตรกราฟ และตัวพิมพ์ใน PDF ไม่ค้นหาลายมือ</string>
+    <string name="search_note_covers">ค้นหาข้อความที่พิมพ์ สูตรกราฟ ตัวพิมพ์ใน PDF และลายมือ</string>
+    <string name="search_note_no_reader">จะค้นหาลายมือไม่ได้จนกว่าจะมีตัวอ่านลายมือในอุปกรณ์นี้</string>
+    <string name="search_note_get_reader">ดาวน์โหลดตัวอ่าน (ประมาณ 20 MB)</string>
+    <string name="search_note_reading">ยังอ่านลายมืออยู่อีก %1$d หน้า</string>
     <string name="search_note_working">กำลังค้นหา…</string>
     <string name="search_note_none">ไม่พบ “%1$s” ในโน้ตนี้</string>
     <string name="search_note_first">พบ %1$d ตำแหน่ง แสดง %2$d ตำแหน่งแรก</string>

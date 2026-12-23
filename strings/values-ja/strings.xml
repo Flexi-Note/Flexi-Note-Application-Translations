@@ -88,8 +88,8 @@
         <item quantity="other">ゴミ箱の中身は %1$d 日後に完全に削除されます。</item>
     </plurals>
 
-    <string name="search_hint">ノートやフォルダを名前で検索</string>
-    <string name="search_none">「%1$s」という名前のものはありません。</string>
+    <string name="search_hint">ノートを名前や内容で検索</string>
+    <string name="search_none">「%1$s」という名前や内容のものはありません。</string>
     <string name="search_create">この名前でノートを作成</string>
 
     <string name="empty_library">まだノートがありません。</string>
@@ -624,7 +624,10 @@
     <string name="paper_every_page">すべてのページに適用</string>
     <string name="action_search_note">ノート内を検索</string>
     <string name="search_note_hint">このノート内を検索</string>
-    <string name="search_note_covers">入力した文字、グラフの式、PDF の印刷文字を検索できます。手書きは検索できません。</string>
+    <string name="search_note_covers">入力した文字、グラフの式、PDF の印刷文字、手書き文字を検索できます。</string>
+    <string name="search_note_no_reader">手書き認識モデルがこの端末にないと、手書き文字は検索できません。</string>
+    <string name="search_note_get_reader">モデルを取得（約 20 MB）</string>
+    <string name="search_note_reading">まだ %1$d ページの手書き文字を読み取っています。</string>
     <string name="search_note_working">検索中…</string>
     <string name="search_note_none">このノートに「%1$s」はありません。</string>
     <string name="search_note_first">%1$d 件。最初の %2$d 件を表示しています。</string>

@@ -88,8 +88,8 @@
         <item quantity="other">垃圾桶中的項目會在 %1$d 天後永久刪除。</item>
     </plurals>
 
-    <string name="search_hint">依名稱搜尋筆記和資料夾</string>
-    <string name="search_none">沒有名為「%1$s」的項目。</string>
+    <string name="search_hint">依名稱或內容搜尋筆記</string>
+    <string name="search_none">沒有名為或寫有「%1$s」的項目。</string>
     <string name="search_create">以這個名稱建立筆記</string>
 
     <string name="empty_library">還沒有筆記。</string>
@@ -624,7 +624,10 @@
     <string name="paper_every_page">套用到每一頁</string>
     <string name="action_search_note">在筆記中尋找</string>
     <string name="search_note_hint">在這份筆記中尋找</string>
-    <string name="search_note_covers">可找到輸入的文字、函數圖的算式和 PDF 的印刷文字。手寫內容無法搜尋。</string>
+    <string name="search_note_covers">可找到輸入的文字、函數圖的算式、PDF 的印刷文字和手寫內容。</string>
+    <string name="search_note_no_reader">此裝置上沒有手寫辨識模型時，無法搜尋手寫內容。</string>
+    <string name="search_note_get_reader">取得模型（約 20 MB）</string>
+    <string name="search_note_reading">仍在讀取 %1$d 頁的手寫內容。</string>
     <string name="search_note_working">搜尋中…</string>
     <string name="search_note_none">這份筆記中沒有「%1$s」。</string>
     <string name="search_note_first">共 %1$d 處。只顯示前 %2$d 處。</string>

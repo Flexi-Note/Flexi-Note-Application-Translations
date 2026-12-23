@@ -97,8 +97,8 @@
         <item quantity="other">Elementy w koszu są trwale usuwane po %1$d dnia.</item>
     </plurals>
 
-    <string name="search_hint">Szukaj notatek i folderów według nazwy</string>
-    <string name="search_none">Nic nie ma nazwy „%1$s”.</string>
+    <string name="search_hint">Szukaj notatek według nazwy lub treści</string>
+    <string name="search_none">Nic nie ma nazwy ani treści „%1$s”.</string>
     <string name="search_create">Utwórz notatkę o tej nazwie</string>
 
     <string name="empty_library">Nie ma jeszcze notatek.</string>
@@ -654,7 +654,10 @@
     <string name="paper_every_page">Zastosuj do każdej strony</string>
     <string name="action_search_note">Znajdź w notatce</string>
     <string name="search_note_hint">Znajdź w tej notatce</string>
-    <string name="search_note_covers">Znajduje wpisany tekst, wzory wykresów i druk w plikach PDF. Pismo odręczne nie jest wyszukiwane.</string>
+    <string name="search_note_covers">Znajduje wpisany tekst, wzory wykresów, druk w plikach PDF i pismo odręczne.</string>
+    <string name="search_note_no_reader">Pismo odręczne nie jest wyszukiwane, dopóki czytnik pisma nie znajdzie się na tym urządzeniu.</string>
+    <string name="search_note_get_reader">Pobierz czytnik (około 20 MB)</string>
+    <string name="search_note_reading">Pismo odręczne z %1$d stron jest jeszcze odczytywane.</string>
     <string name="search_note_working">Szukanie…</string>
     <string name="search_note_none">W tej notatce nie ma „%1$s”.</string>
     <string name="search_note_first">Miejsc: %1$d. Pokazano pierwsze %2$d.</string>

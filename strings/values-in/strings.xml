@@ -88,8 +88,8 @@
         <item quantity="other">Isi sampah dihapus permanen setelah %1$d hari.</item>
     </plurals>
 
-    <string name="search_hint">Telusuri catatan dan folder menurut nama</string>
-    <string name="search_none">Tidak ada yang bernama “%1$s”.</string>
+    <string name="search_hint">Telusuri catatan menurut nama atau isinya</string>
+    <string name="search_none">Tidak ada yang bernama atau berisi “%1$s”.</string>
     <string name="search_create">Buat catatan dengan nama ini</string>
 
     <string name="empty_library">Belum ada catatan.</string>
@@ -624,7 +624,10 @@
     <string name="paper_every_page">Terapkan ke semua halaman</string>
     <string name="action_search_note">Cari di catatan</string>
     <string name="search_note_hint">Cari di catatan ini</string>
-    <string name="search_note_covers">Mencari teks ketikan, rumus grafik, dan teks cetak PDF. Tulisan tangan tidak dicari.</string>
+    <string name="search_note_covers">Mencari teks ketikan, rumus grafik, teks cetak PDF, dan tulisan tangan.</string>
+    <string name="search_note_no_reader">Tulisan tangan tidak dicari sampai pembaca tulisan tangan ada di perangkat ini.</string>
+    <string name="search_note_get_reader">Ambil pembaca (sekitar 20 MB)</string>
+    <string name="search_note_reading">Masih membaca tulisan tangan di %1$d halaman.</string>
     <string name="search_note_working">Mencari…</string>
     <string name="search_note_none">“%1$s” tidak ada di catatan ini.</string>
     <string name="search_note_first">%1$d tempat. %2$d yang pertama ditampilkan.</string>

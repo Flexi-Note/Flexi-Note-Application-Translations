@@ -91,8 +91,8 @@
         <item quantity="other">Wat in de prullenbak zit, wordt na %1$d dagen definitief verwijderd.</item>
     </plurals>
 
-    <string name="search_hint">Zoek notities en mappen op naam</string>
-    <string name="search_none">Er is niets met de naam “%1$s”.</string>
+    <string name="search_hint">Zoek notities op naam of inhoud</string>
+    <string name="search_none">Er is niets met de naam of inhoud “%1$s”.</string>
     <string name="search_create">Een notitie met deze naam maken</string>
 
     <string name="empty_library">Nog geen notities.</string>
@@ -634,7 +634,10 @@
     <string name="paper_every_page">Op elke pagina toepassen</string>
     <string name="action_search_note">Zoeken in notitie</string>
     <string name="search_note_hint">Zoeken in deze notitie</string>
-    <string name="search_note_covers">Vindt getypte tekst, grafiekformules en de gedrukte tekst van PDF\'s. Handschrift wordt niet gevonden.</string>
+    <string name="search_note_covers">Vindt getypte tekst, grafiekformules, de gedrukte tekst van PDF\'s en handschrift.</string>
+    <string name="search_note_no_reader">Handschrift wordt pas gevonden als de handschriftlezer op dit apparaat staat.</string>
+    <string name="search_note_get_reader">Lezer ophalen (ongeveer 20 MB)</string>
+    <string name="search_note_reading">Het handschrift van %1$d pagina\'s wordt nog gelezen.</string>
     <string name="search_note_working">Zoeken…</string>
     <string name="search_note_none">“%1$s” staat niet in deze notitie.</string>
     <string name="search_note_first">%1$d plaatsen. De eerste %2$d worden getoond.</string>

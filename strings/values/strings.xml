@@ -98,9 +98,9 @@
         <item quantity="other">Things in the trash are deleted for good after %1$d days.</item>
     </plurals>
 
-    <string name="search_hint">Search notes and folders by name</string>
+    <string name="search_hint">Search notes by name or by what they say</string>
     <!-- %1$s is what was searched for. -->
-    <string name="search_none">Nothing is named “%1$s”.</string>
+    <string name="search_none">Nothing is named or says “%1$s”.</string>
     <string name="search_create">Create a note with this name</string>
 
     <string name="empty_library">No notes yet.</string>
@@ -657,7 +657,10 @@
     <string name="paper_every_page">Apply to every page</string>
     <string name="action_search_note">Find in note</string>
     <string name="search_note_hint">Find in this note</string>
-    <string name="search_note_covers">Finds typed text, graph formulas and the print of PDFs. Handwriting is not found.</string>
+    <string name="search_note_covers">Finds typed text, graph formulas, the print of PDFs and handwriting.</string>
+    <string name="search_note_no_reader">Handwriting is not found until the handwriting reader is on this device.</string>
+    <string name="search_note_get_reader">Get the reader (about 20 MB)</string>
+    <string name="search_note_reading">Still reading the handwriting of %1$d pages.</string>
     <string name="search_note_working">Looking…</string>
     <string name="search_note_none">“%1$s” is not in this note.</string>
     <string name="search_note_first">%1$d places. The first %2$d are shown.</string>

@@ -97,8 +97,8 @@
         <item quantity="other">Всё, что лежит в корзине, удаляется навсегда через %1$d дня.</item>
     </plurals>
 
-    <string name="search_hint">Поиск заметок и папок по названию</string>
-    <string name="search_none">Ничего с названием «%1$s» нет.</string>
+    <string name="search_hint">Поиск заметок по названию или содержанию</string>
+    <string name="search_none">Ничего с названием или содержанием «%1$s» нет.</string>
     <string name="search_create">Создать заметку с таким названием</string>
 
     <string name="empty_library">Заметок пока нет.</string>
@@ -654,7 +654,10 @@
     <string name="paper_every_page">Применить ко всем страницам</string>
     <string name="action_search_note">Найти в заметке</string>
     <string name="search_note_hint">Найти в этой заметке</string>
-    <string name="search_note_covers">Ищет набранный текст, формулы графиков и печатный текст PDF. Рукописный текст не ищется.</string>
+    <string name="search_note_covers">Ищет набранный текст, формулы графиков, печатный текст PDF и рукописный текст.</string>
+    <string name="search_note_no_reader">Рукописный текст не ищется, пока на этом устройстве нет модели распознавания.</string>
+    <string name="search_note_get_reader">Загрузить модель (около 20 МБ)</string>
+    <string name="search_note_reading">Рукописный текст ещё читается на %1$d стр.</string>
     <string name="search_note_working">Ищем…</string>
     <string name="search_note_none">«%1$s» в этой заметке нет.</string>
     <string name="search_note_first">Совпадений: %1$d. Показаны первые %2$d.</string>

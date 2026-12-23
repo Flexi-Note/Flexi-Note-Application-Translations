@@ -88,8 +88,8 @@
         <item quantity="other">回收站中的内容会在 %1$d 天后永久删除。</item>
     </plurals>
 
-    <string name="search_hint">按名称搜索笔记和文件夹</string>
-    <string name="search_none">没有名为“%1$s”的内容。</string>
+    <string name="search_hint">按名称或内容搜索笔记</string>
+    <string name="search_none">没有名为或写有“%1$s”的内容。</string>
     <string name="search_create">用此名称创建笔记</string>
 
     <string name="empty_library">还没有笔记。</string>
@@ -624,7 +624,10 @@
     <string name="paper_every_page">应用到所有页面</string>
     <string name="action_search_note">在笔记中查找</string>
     <string name="search_note_hint">在此笔记中查找</string>
-    <string name="search_note_covers">可查找输入的文字、函数图公式和 PDF 中的印刷文字。手写内容无法查找。</string>
+    <string name="search_note_covers">可查找输入的文字、函数图公式、PDF 中的印刷文字和手写内容。</string>
+    <string name="search_note_no_reader">此设备上没有手写识别模型时，无法查找手写内容。</string>
+    <string name="search_note_get_reader">获取模型（约 20 MB）</string>
+    <string name="search_note_reading">仍在读取 %1$d 页的手写内容。</string>
     <string name="search_note_working">正在查找…</string>
     <string name="search_note_none">此笔记中没有“%1$s”。</string>
     <string name="search_note_first">共 %1$d 处。仅显示前 %2$d 处。</string>

@@ -94,8 +94,8 @@
         <item quantity="other">Les éléments de la corbeille sont supprimés définitivement au bout de %1$d jours.</item>
     </plurals>
 
-    <string name="search_hint">Rechercher des notes et des dossiers par nom</string>
-    <string name="search_none">Rien ne s\'appelle « %1$s ».</string>
+    <string name="search_hint">Rechercher des notes par nom ou par contenu</string>
+    <string name="search_none">Rien ne s\'appelle ni ne contient « %1$s ».</string>
     <string name="search_create">Créer une note avec ce nom</string>
 
     <string name="empty_library">Aucune note pour l\'instant.</string>
@@ -644,7 +644,10 @@
     <string name="paper_every_page">Appliquer à toutes les pages</string>
     <string name="action_search_note">Rechercher dans la note</string>
     <string name="search_note_hint">Rechercher dans cette note</string>
-    <string name="search_note_covers">Trouve le texte tapé, les formules des graphiques et le texte imprimé des PDF. L\'écriture manuscrite n\'est pas trouvée.</string>
+    <string name="search_note_covers">Trouve le texte tapé, les formules des graphiques, le texte imprimé des PDF et l\'écriture manuscrite.</string>
+    <string name="search_note_no_reader">L\'écriture manuscrite n\'est pas trouvée tant que le lecteur d\'écriture n\'est pas sur cet appareil.</string>
+    <string name="search_note_get_reader">Obtenir le lecteur (environ 20 Mo)</string>
+    <string name="search_note_reading">L\'écriture manuscrite de %1$d pages est encore en cours de lecture.</string>
     <string name="search_note_working">Recherche…</string>
     <string name="search_note_none">« %1$s » n\'est pas dans cette note.</string>
     <string name="search_note_first">%1$d occurrences. Les %2$d premières sont affichées.</string>

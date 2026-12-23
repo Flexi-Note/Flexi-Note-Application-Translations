@@ -91,8 +91,8 @@
         <item quantity="other">Was im Papierkorb liegt, wird nach %1$d Tagen endgültig gelöscht.</item>
     </plurals>
 
-    <string name="search_hint">Notizen und Ordner nach Namen suchen</string>
-    <string name="search_none">Nichts heißt „%1$s“.</string>
+    <string name="search_hint">Notizen nach Namen oder Inhalt suchen</string>
+    <string name="search_none">Nichts heißt oder enthält „%1$s“.</string>
     <string name="search_create">Notiz mit diesem Namen erstellen</string>
 
     <string name="empty_library">Noch keine Notizen.</string>
@@ -634,7 +634,10 @@
     <string name="paper_every_page">Auf alle Seiten anwenden</string>
     <string name="action_search_note">In Notiz suchen</string>
     <string name="search_note_hint">In dieser Notiz suchen</string>
-    <string name="search_note_covers">Findet getippten Text, Graphformeln und den Druck von PDF-Dateien. Handschrift wird nicht gefunden.</string>
+    <string name="search_note_covers">Findet getippten Text, Graphformeln, den Druck von PDF-Dateien und Handschrift.</string>
+    <string name="search_note_no_reader">Handschrift wird erst gefunden, wenn der Handschriftleser auf diesem Gerät ist.</string>
+    <string name="search_note_get_reader">Leser laden (etwa 20 MB)</string>
+    <string name="search_note_reading">Die Handschrift von %1$d Seiten wird noch gelesen.</string>
     <string name="search_note_working">Wird gesucht…</string>
     <string name="search_note_none">„%1$s“ kommt in dieser Notiz nicht vor.</string>
     <string name="search_note_first">%1$d Stellen. Die ersten %2$d werden angezeigt.</string>

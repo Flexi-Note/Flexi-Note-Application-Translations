@@ -94,8 +94,8 @@
         <item quantity="other">Lo que está en la papelera se elimina definitivamente después de %1$d días.</item>
     </plurals>
 
-    <string name="search_hint">Buscar notas y carpetas por nombre</string>
-    <string name="search_none">No hay nada que se llame “%1$s”.</string>
+    <string name="search_hint">Buscar notas por nombre o por lo que dicen</string>
+    <string name="search_none">Nada se llama ni dice “%1$s”.</string>
     <string name="search_create">Crear una nota con este nombre</string>
 
     <string name="empty_library">Todavía no hay notas.</string>
@@ -644,7 +644,10 @@
     <string name="paper_every_page">Aplicar a todas las páginas</string>
     <string name="action_search_note">Buscar en la nota</string>
     <string name="search_note_hint">Buscar en esta nota</string>
-    <string name="search_note_covers">Encuentra texto escrito, fórmulas de gráficas y lo impreso en los PDF. La escritura a mano no se encuentra.</string>
+    <string name="search_note_covers">Encuentra texto escrito, fórmulas de gráficas, lo impreso en los PDF y la escritura a mano.</string>
+    <string name="search_note_no_reader">La escritura a mano no se encuentra hasta que el lector de escritura esté en este dispositivo.</string>
+    <string name="search_note_get_reader">Obtener el lector (unos 20 MB)</string>
+    <string name="search_note_reading">Aún se lee la escritura a mano de %1$d páginas.</string>
     <string name="search_note_working">Buscando…</string>
     <string name="search_note_none">“%1$s” no está en esta nota.</string>
     <string name="search_note_first">%1$d lugares. Se muestran los primeros %2$d.</string>

@@ -88,8 +88,8 @@
         <item quantity="other">휴지통에 넣은 것은 %1$d일 뒤에 완전히 지워집니다.</item>
     </plurals>
 
-    <string name="search_hint">노트와 폴더를 이름으로 찾기</string>
-    <string name="search_none">“%1$s”라는 이름이 없습니다.</string>
+    <string name="search_hint">노트를 이름이나 적힌 내용으로 찾기</string>
+    <string name="search_none">“%1$s”라는 이름이나 내용이 없습니다.</string>
     <string name="search_create">이 이름으로 새 노트 만들기</string>
 
     <string name="empty_library">아직 노트가 없습니다.</string>
@@ -629,7 +629,10 @@
     <string name="paper_every_page">모든 쪽에 적용</string>
     <string name="action_search_note">노트에서 찾기</string>
     <string name="search_note_hint">이 노트에서 찾기</string>
-    <string name="search_note_covers">글상자의 글, 그래프의 식, PDF에 인쇄된 글자를 찾습니다. 손글씨는 찾지 못합니다.</string>
+    <string name="search_note_covers">글상자의 글, 그래프의 식, PDF에 인쇄된 글자, 손글씨를 찾습니다.</string>
+    <string name="search_note_no_reader">손글씨 인식 모델이 이 기기에 없으면 손글씨는 찾지 못합니다.</string>
+    <string name="search_note_get_reader">모델 받기(약 20MB)</string>
+    <string name="search_note_reading">아직 %1$d쪽의 손글씨를 읽는 중입니다.</string>
     <string name="search_note_working">찾는 중…</string>
     <string name="search_note_none">이 노트에 “%1$s”이(가) 없습니다.</string>
     <string name="search_note_first">%1$d곳. 처음 %2$d곳만 보여 줍니다.</string>

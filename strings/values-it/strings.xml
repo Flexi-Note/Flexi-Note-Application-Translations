@@ -94,8 +94,8 @@
         <item quantity="other">Gli elementi nel cestino vengono eliminati definitivamente dopo %1$d giorni.</item>
     </plurals>
 
-    <string name="search_hint">Cerca note e cartelle per nome</string>
-    <string name="search_none">Nessun elemento si chiama “%1$s”.</string>
+    <string name="search_hint">Cerca note per nome o per contenuto</string>
+    <string name="search_none">Nessun elemento si chiama o contiene “%1$s”.</string>
     <string name="search_create">Crea una nota con questo nome</string>
 
     <string name="empty_library">Ancora nessuna nota.</string>
@@ -644,7 +644,10 @@
     <string name="paper_every_page">Applica a tutte le pagine</string>
     <string name="action_search_note">Trova nella nota</string>
     <string name="search_note_hint">Trova in questa nota</string>
-    <string name="search_note_covers">Trova il testo digitato, le formule dei grafici e il testo stampato dei PDF. La scrittura a mano non viene trovata.</string>
+    <string name="search_note_covers">Trova il testo digitato, le formule dei grafici, il testo stampato dei PDF e la scrittura a mano.</string>
+    <string name="search_note_no_reader">La scrittura a mano non viene trovata finché il lettore di scrittura non è su questo dispositivo.</string>
+    <string name="search_note_get_reader">Scarica il lettore (circa 20 MB)</string>
+    <string name="search_note_reading">La scrittura a mano di %1$d pagine è ancora in lettura.</string>
     <string name="search_note_working">Ricerca in corso…</string>
     <string name="search_note_none">“%1$s” non è in questa nota.</string>
     <string name="search_note_first">%1$d risultati. Vengono mostrati i primi %2$d.</string>

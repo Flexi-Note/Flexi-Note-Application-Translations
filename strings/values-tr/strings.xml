@@ -91,8 +91,8 @@
         <item quantity="other">Çöp kutusundakiler %1$d gün sonra kalıcı olarak silinir.</item>
     </plurals>
 
-    <string name="search_hint">Notlarda ve klasörlerde ada göre arayın</string>
-    <string name="search_none">“%1$s” adında bir şey yok.</string>
+    <string name="search_hint">Notlarda ada veya içeriğe göre arayın</string>
+    <string name="search_none">“%1$s” adında veya içeriğinde bir şey yok.</string>
     <string name="search_create">Bu adla not oluştur</string>
 
     <string name="empty_library">Henüz not yok.</string>
@@ -634,7 +634,10 @@
     <string name="paper_every_page">Tüm sayfalara uygula</string>
     <string name="action_search_note">Notta bul</string>
     <string name="search_note_hint">Bu notta bul</string>
-    <string name="search_note_covers">Yazılan metni, grafik formüllerini ve PDF\'lerdeki basılı yazıyı bulur. El yazısı bulunmaz.</string>
+    <string name="search_note_covers">Yazılan metni, grafik formüllerini, PDF\'lerdeki basılı yazıyı ve el yazısını bulur.</string>
+    <string name="search_note_no_reader">El yazısı okuyucu bu cihazda olana kadar el yazısı bulunmaz.</string>
+    <string name="search_note_get_reader">Okuyucuyu indir (yaklaşık 20 MB)</string>
+    <string name="search_note_reading">%1$d sayfanın el yazısı hâlâ okunuyor.</string>
     <string name="search_note_working">Aranıyor…</string>
     <string name="search_note_none">“%1$s” bu notta yok.</string>
     <string name="search_note_first">%1$d yer. İlk %2$d tanesi gösteriliyor.</string>

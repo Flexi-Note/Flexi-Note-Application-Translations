@@ -88,8 +88,8 @@
         <item quantity="other">Các mục trong thùng rác sẽ bị xóa vĩnh viễn sau %1$d ngày.</item>
     </plurals>
 
-    <string name="search_hint">Tìm ghi chú và thư mục theo tên</string>
-    <string name="search_none">Không có mục nào tên là “%1$s”.</string>
+    <string name="search_hint">Tìm ghi chú theo tên hoặc nội dung</string>
+    <string name="search_none">Không có mục nào tên là hoặc chứa “%1$s”.</string>
     <string name="search_create">Tạo ghi chú với tên này</string>
 
     <string name="empty_library">Chưa có ghi chú nào.</string>
@@ -624,7 +624,10 @@
     <string name="paper_every_page">Áp dụng cho mọi trang</string>
     <string name="action_search_note">Tìm trong ghi chú</string>
     <string name="search_note_hint">Tìm trong ghi chú này</string>
-    <string name="search_note_covers">Tìm văn bản đã nhập, công thức đồ thị và chữ in trong PDF. Không tìm được chữ viết tay.</string>
+    <string name="search_note_covers">Tìm văn bản đã nhập, công thức đồ thị, chữ in trong PDF và chữ viết tay.</string>
+    <string name="search_note_no_reader">Chữ viết tay không được tìm cho đến khi trình đọc chữ viết tay có trên thiết bị này.</string>
+    <string name="search_note_get_reader">Tải trình đọc (khoảng 20 MB)</string>
+    <string name="search_note_reading">Vẫn đang đọc chữ viết tay của %1$d trang.</string>
     <string name="search_note_working">Đang tìm…</string>
     <string name="search_note_none">Không có “%1$s” trong ghi chú này.</string>
     <string name="search_note_first">%1$d chỗ. Đang hiện %2$d chỗ đầu tiên.</string>

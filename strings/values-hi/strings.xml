@@ -91,8 +91,8 @@
         <item quantity="other">ट्रैश में रखी चीज़ें %1$d दिन बाद हमेशा के लिए मिट जाती हैं।</item>
     </plurals>
 
-    <string name="search_hint">नोट और फ़ोल्डर नाम से खोजें</string>
-    <string name="search_none">“%1$s” नाम की कोई चीज़ नहीं है।</string>
+    <string name="search_hint">नोट नाम या सामग्री से खोजें</string>
+    <string name="search_none">“%1$s” नाम या सामग्री वाली कोई चीज़ नहीं है।</string>
     <string name="search_create">इस नाम से नोट बनाएं</string>
 
     <string name="empty_library">अभी कोई नोट नहीं है।</string>
@@ -634,7 +634,10 @@
     <string name="paper_every_page">हर पेज पर लागू करें</string>
     <string name="action_search_note">नोट में ढूंढें</string>
     <string name="search_note_hint">इस नोट में ढूंढें</string>
-    <string name="search_note_covers">टाइप किया हुआ टेक्स्ट, ग्राफ़ के सूत्र और PDF की छपाई ढूंढता है। लिखावट नहीं मिलती।</string>
+    <string name="search_note_covers">टाइप किया हुआ टेक्स्ट, ग्राफ़ के सूत्र, PDF की छपाई और हस्तलेख खोजता है।</string>
+    <string name="search_note_no_reader">हस्तलेख पढ़ने वाला मॉडल इस डिवाइस पर आने तक हस्तलेख नहीं मिलता।</string>
+    <string name="search_note_get_reader">मॉडल पाएँ (लगभग 20 MB)</string>
+    <string name="search_note_reading">अभी %1$d पेज का हस्तलेख पढ़ा जा रहा है।</string>
     <string name="search_note_working">ढूंढ रहे हैं…</string>
     <string name="search_note_none">“%1$s” इस नोट में नहीं है।</string>
     <string name="search_note_first">%1$d जगहें। पहली %2$d दिखाई गई हैं।</string>

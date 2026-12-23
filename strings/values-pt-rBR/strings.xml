@@ -94,8 +94,8 @@
         <item quantity="other">O que está na lixeira é excluído permanentemente após %1$d dias.</item>
     </plurals>
 
-    <string name="search_hint">Pesquisar notas e pastas pelo nome</string>
-    <string name="search_none">Nada tem o nome “%1$s”.</string>
+    <string name="search_hint">Pesquisar notas pelo nome ou pelo conteúdo</string>
+    <string name="search_none">Nada tem o nome nem o conteúdo “%1$s”.</string>
     <string name="search_create">Criar uma nota com este nome</string>
 
     <string name="empty_library">Nenhuma nota ainda.</string>
@@ -644,7 +644,10 @@
     <string name="paper_every_page">Aplicar a todas as páginas</string>
     <string name="action_search_note">Localizar na nota</string>
     <string name="search_note_hint">Localizar nesta nota</string>
-    <string name="search_note_covers">Localiza texto digitado, fórmulas de gráficos e o texto impresso de PDFs. A escrita à mão não é localizada.</string>
+    <string name="search_note_covers">Localiza texto digitado, fórmulas de gráficos, o texto impresso de PDFs e a escrita à mão.</string>
+    <string name="search_note_no_reader">A escrita à mão não é localizada até que o leitor de escrita esteja neste aparelho.</string>
+    <string name="search_note_get_reader">Obter o leitor (cerca de 20 MB)</string>
+    <string name="search_note_reading">A escrita à mão de %1$d páginas ainda está sendo lida.</string>
     <string name="search_note_working">Procurando…</string>
     <string name="search_note_none">“%1$s” não está nesta nota.</string>
     <string name="search_note_first">%1$d ocorrências. As primeiras %2$d são mostradas.</string>
