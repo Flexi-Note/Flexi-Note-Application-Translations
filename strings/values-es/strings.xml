@@ -93,6 +93,11 @@
         <item quantity="many">Lo que está en la papelera se elimina definitivamente después de %1$d días.</item>
         <item quantity="other">Lo que está en la papelera se elimina definitivamente después de %1$d días.</item>
     </plurals>
+    <plurals name="sync_conflicts">
+        <item quantity="one">%1$d nota se cambió aquí y en la nube</item>
+        <item quantity="many">%1$d notas se cambiaron aquí y en la nube</item>
+        <item quantity="other">%1$d notas se cambiaron aquí y en la nube</item>
+    </plurals>
 
     <string name="search_hint">Buscar notas por nombre o por lo que dicen</string>
     <string name="search_none">Nada se llama ni dice “%1$s”.</string>
@@ -699,6 +704,18 @@
     <string name="sync_failed">No se pudo sincronizar</string>
     <string name="sync_connect_failed">No se pudo conectar</string>
     <string name="sync_copy_name">%s (copia de este dispositivo)</string>
+    <string name="sync_conflicts_title">Cambiadas en ambos lados</string>
+    <string name="sync_conflicts_hint">Estas notas se cambiaron en este dispositivo y en otro antes de sincronizarse. Conserva una o combínalas en una sola nota: lo que solo tiene un lado se conserva y lo que tienen ambos se conserva una vez. Lo que no se conserva va a la papelera, donde queda 30 días.</string>
+    <string name="sync_conflicts_choose">Elegir cuál conservar</string>
+    <string name="sync_conflict_here">Este dispositivo</string>
+    <string name="sync_conflict_drive">De la nube</string>
+    <string name="sync_conflict_changed">Cambiada %1$s</string>
+    <string name="sync_conflict_keep_here">Conservar la de este dispositivo</string>
+    <string name="sync_conflict_keep_drive">Conservar la de la nube</string>
+    <string name="sync_conflict_keep_both">Conservar ambas</string>
+    <string name="sync_conflict_merge">Combinar</string>
+    <string name="sync_conflict_note_open">Cierra primero la pestaña de la nota y luego combina.</string>
+    <string name="sync_conflict_badge">Copia de este dispositivo, aún sin elegir</string>
     <string name="action_to_front">Traer al frente</string>
     <string name="action_to_back">Enviar al fondo</string>
     <string name="action_share_picture">Compartir como imagen</string>

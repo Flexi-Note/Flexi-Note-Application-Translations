@@ -93,6 +93,11 @@
         <item quantity="many">Gli elementi nel cestino vengono eliminati definitivamente dopo %1$d giorni.</item>
         <item quantity="other">Gli elementi nel cestino vengono eliminati definitivamente dopo %1$d giorni.</item>
     </plurals>
+    <plurals name="sync_conflicts">
+        <item quantity="one">%1$d nota è stata modificata qui e sul drive</item>
+        <item quantity="many">%1$d note sono state modificate qui e sul drive</item>
+        <item quantity="other">%1$d note sono state modificate qui e sul drive</item>
+    </plurals>
 
     <string name="search_hint">Cerca note per nome o per contenuto</string>
     <string name="search_none">Nessun elemento si chiama o contiene “%1$s”.</string>
@@ -699,6 +704,18 @@
     <string name="sync_failed">Impossibile sincronizzare</string>
     <string name="sync_connect_failed">Impossibile collegarsi</string>
     <string name="sync_copy_name">%s (copia da questo dispositivo)</string>
+    <string name="sync_conflicts_title">Modificate da entrambe le parti</string>
+    <string name="sync_conflicts_hint">Queste note sono state modificate su questo dispositivo e su un altro prima della sincronizzazione. Tienine una o uniscile in una sola nota: ciò che ha solo un lato resta, ciò che hanno entrambi resta una volta. Ciò che non resta va nel cestino, dove rimane 30 giorni.</string>
+    <string name="sync_conflicts_choose">Scegli quale tenere</string>
+    <string name="sync_conflict_here">Questo dispositivo</string>
+    <string name="sync_conflict_drive">Dal drive</string>
+    <string name="sync_conflict_changed">Modificata %1$s</string>
+    <string name="sync_conflict_keep_here">Tieni quella di questo dispositivo</string>
+    <string name="sync_conflict_keep_drive">Tieni quella del drive</string>
+    <string name="sync_conflict_keep_both">Tieni entrambe</string>
+    <string name="sync_conflict_merge">Unisci</string>
+    <string name="sync_conflict_note_open">Chiudi prima la scheda della nota, poi unisci.</string>
+    <string name="sync_conflict_badge">Copia da questo dispositivo, non ancora scelta</string>
     <string name="action_to_front">Porta in primo piano</string>
     <string name="action_to_back">Porta in secondo piano</string>
     <string name="action_share_picture">Condividi come immagine</string>

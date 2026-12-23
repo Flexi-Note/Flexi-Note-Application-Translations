@@ -87,6 +87,9 @@
     <plurals name="trash_hint">
         <item quantity="other">垃圾桶中的項目會在 %1$d 天後永久刪除。</item>
     </plurals>
+    <plurals name="sync_conflicts">
+        <item quantity="other">有 %1$d 則筆記在本機和雲端都被修改</item>
+    </plurals>
 
     <string name="search_hint">依名稱或內容搜尋筆記</string>
     <string name="search_none">沒有名為或寫有「%1$s」的項目。</string>
@@ -673,6 +676,18 @@
     <string name="sync_failed">無法同步</string>
     <string name="sync_connect_failed">無法連接</string>
     <string name="sync_copy_name">%s（這部裝置的副本）</string>
+    <string name="sync_conflicts_title">兩邊都修改過的筆記</string>
+    <string name="sync_conflicts_hint">這些筆記在同步前分別在此裝置和另一台裝置上被修改。可以保留其中一個，或把兩個合併成一個筆記：只有一方有的內容會保留，雙方都有的內容只保留一份。未保留的一方會移到垃圾桶並保留 30 天。</string>
+    <string name="sync_conflicts_choose">選擇要保留的</string>
+    <string name="sync_conflict_here">此裝置</string>
+    <string name="sync_conflict_drive">來自雲端</string>
+    <string name="sync_conflict_changed">修改於 %1$s</string>
+    <string name="sync_conflict_keep_here">保留此裝置的</string>
+    <string name="sync_conflict_keep_drive">保留雲端的</string>
+    <string name="sync_conflict_keep_both">兩個都保留</string>
+    <string name="sync_conflict_merge">合併</string>
+    <string name="sync_conflict_note_open">請先關閉該筆記的分頁，再合併。</string>
+    <string name="sync_conflict_badge">此裝置的副本，尚未選擇</string>
     <string name="action_to_front">移到最上層</string>
     <string name="action_to_back">移到最下層</string>
     <string name="action_share_picture">以圖片分享</string>

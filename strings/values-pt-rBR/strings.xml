@@ -93,6 +93,11 @@
         <item quantity="many">O que está na lixeira é excluído permanentemente após %1$d dias.</item>
         <item quantity="other">O que está na lixeira é excluído permanentemente após %1$d dias.</item>
     </plurals>
+    <plurals name="sync_conflicts">
+        <item quantity="one">%1$d nota foi alterada aqui e no drive</item>
+        <item quantity="many">%1$d notas foram alteradas aqui e no drive</item>
+        <item quantity="other">%1$d notas foram alteradas aqui e no drive</item>
+    </plurals>
 
     <string name="search_hint">Pesquisar notas pelo nome ou pelo conteúdo</string>
     <string name="search_none">Nada tem o nome nem o conteúdo “%1$s”.</string>
@@ -699,6 +704,18 @@
     <string name="sync_failed">Não foi possível sincronizar</string>
     <string name="sync_connect_failed">Não foi possível conectar</string>
     <string name="sync_copy_name">%s (cópia deste dispositivo)</string>
+    <string name="sync_conflicts_title">Alteradas dos dois lados</string>
+    <string name="sync_conflicts_hint">Estas notas foram alteradas neste dispositivo e em outro antes de sincronizar. Mantenha uma ou mescle as duas em uma só nota: o que só um lado tem fica, o que os dois têm fica uma vez. O que não fica vai para a lixeira, onde permanece por 30 dias.</string>
+    <string name="sync_conflicts_choose">Escolher qual manter</string>
+    <string name="sync_conflict_here">Este dispositivo</string>
+    <string name="sync_conflict_drive">Do drive</string>
+    <string name="sync_conflict_changed">Alterada %1$s</string>
+    <string name="sync_conflict_keep_here">Manter a deste dispositivo</string>
+    <string name="sync_conflict_keep_drive">Manter a do drive</string>
+    <string name="sync_conflict_keep_both">Manter as duas</string>
+    <string name="sync_conflict_merge">Mesclar</string>
+    <string name="sync_conflict_note_open">Feche a aba da nota primeiro e depois mescle.</string>
+    <string name="sync_conflict_badge">Cópia deste dispositivo, ainda não escolhida</string>
     <string name="action_to_front">Trazer para a frente</string>
     <string name="action_to_back">Enviar para trás</string>
     <string name="action_share_picture">Compartilhar como imagem</string>

@@ -87,6 +87,9 @@
     <plurals name="trash_hint">
         <item quantity="other">휴지통에 넣은 것은 %1$d일 뒤에 완전히 지워집니다.</item>
     </plurals>
+    <plurals name="sync_conflicts">
+        <item quantity="other">여기와 드라이브 양쪽에서 고친 노트 %1$d개</item>
+    </plurals>
 
     <string name="search_hint">노트를 이름이나 적힌 내용으로 찾기</string>
     <string name="search_none">“%1$s”라는 이름이나 내용이 없습니다.</string>
@@ -678,6 +681,18 @@
     <string name="sync_failed">동기화하지 못했습니다</string>
     <string name="sync_connect_failed">연결하지 못했습니다</string>
     <string name="sync_copy_name">%s (이 기기 사본)</string>
+    <string name="sync_conflicts_title">양쪽에서 고친 노트</string>
+    <string name="sync_conflicts_hint">이 기기와 다른 기기에서 동기화 전에 각각 고친 노트입니다. 하나를 남기거나 둘을 한 노트로 합칠 수 있습니다. 합치면 한쪽에만 있는 것은 그대로 남고 양쪽에 똑같이 있는 것은 한 번만 남습니다. 남기지 않은 쪽은 휴지통으로 가서 30일 동안 남습니다.</string>
+    <string name="sync_conflicts_choose">남길 것 고르기</string>
+    <string name="sync_conflict_here">이 기기</string>
+    <string name="sync_conflict_drive">드라이브에서</string>
+    <string name="sync_conflict_changed">%1$s에 고침</string>
+    <string name="sync_conflict_keep_here">이 기기 것 남기기</string>
+    <string name="sync_conflict_keep_drive">드라이브 것 남기기</string>
+    <string name="sync_conflict_keep_both">둘 다 남기기</string>
+    <string name="sync_conflict_merge">합치기</string>
+    <string name="sync_conflict_note_open">노트 탭을 먼저 닫고 합쳐 주세요.</string>
+    <string name="sync_conflict_badge">이 기기 사본, 아직 고르지 않음</string>
     <string name="action_to_front">맨 앞으로</string>
     <string name="action_to_back">맨 뒤로</string>
     <string name="action_share_picture">그림으로 보내기</string>

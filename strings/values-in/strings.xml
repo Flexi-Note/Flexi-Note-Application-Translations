@@ -87,6 +87,9 @@
     <plurals name="trash_hint">
         <item quantity="other">Isi sampah dihapus permanen setelah %1$d hari.</item>
     </plurals>
+    <plurals name="sync_conflicts">
+        <item quantity="other">%1$d catatan diubah di sini dan di drive</item>
+    </plurals>
 
     <string name="search_hint">Telusuri catatan menurut nama atau isinya</string>
     <string name="search_none">Tidak ada yang bernama atau berisi “%1$s”.</string>
@@ -673,6 +676,18 @@
     <string name="sync_failed">Tidak dapat menyinkronkan</string>
     <string name="sync_connect_failed">Tidak dapat terhubung</string>
     <string name="sync_copy_name">%s (salinan dari perangkat ini)</string>
+    <string name="sync_conflicts_title">Diubah di kedua sisi</string>
+    <string name="sync_conflicts_hint">Catatan ini diubah di perangkat ini dan di perangkat lain sebelum disinkronkan. Simpan salah satu, atau gabungkan keduanya menjadi satu catatan: yang hanya ada di satu sisi tetap ada, yang ada di keduanya disimpan sekali. Yang tidak disimpan masuk ke sampah dan tersimpan 30 hari.</string>
+    <string name="sync_conflicts_choose">Pilih yang disimpan</string>
+    <string name="sync_conflict_here">Perangkat ini</string>
+    <string name="sync_conflict_drive">Dari drive</string>
+    <string name="sync_conflict_changed">Diubah %1$s</string>
+    <string name="sync_conflict_keep_here">Simpan milik perangkat ini</string>
+    <string name="sync_conflict_keep_drive">Simpan milik drive</string>
+    <string name="sync_conflict_keep_both">Simpan keduanya</string>
+    <string name="sync_conflict_merge">Gabungkan</string>
+    <string name="sync_conflict_note_open">Tutup tab catatan dulu, lalu gabungkan.</string>
+    <string name="sync_conflict_badge">Salinan dari perangkat ini, belum dipilih</string>
     <string name="action_to_front">Bawa ke depan</string>
     <string name="action_to_back">Kirim ke belakang</string>
     <string name="action_share_picture">Bagikan sebagai gambar</string>

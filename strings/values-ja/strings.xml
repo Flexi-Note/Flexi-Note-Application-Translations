@@ -87,6 +87,9 @@
     <plurals name="trash_hint">
         <item quantity="other">ゴミ箱の中身は %1$d 日後に完全に削除されます。</item>
     </plurals>
+    <plurals name="sync_conflicts">
+        <item quantity="other">こことドライブの両方で変更されたノート %1$d件</item>
+    </plurals>
 
     <string name="search_hint">ノートを名前や内容で検索</string>
     <string name="search_none">「%1$s」という名前や内容のものはありません。</string>
@@ -673,6 +676,18 @@
     <string name="sync_failed">同期できませんでした</string>
     <string name="sync_connect_failed">接続できませんでした</string>
     <string name="sync_copy_name">%s (この端末のコピー)</string>
+    <string name="sync_conflicts_title">両方で変更されたノート</string>
+    <string name="sync_conflicts_hint">同期前にこの端末と別の端末でそれぞれ変更されたノートです。どちらかを残すか、1つのノートに統合できます。統合すると片方にしかないものはそのまま残り、両方にあるものは1つだけ残ります。残さなかった方はごみ箱に移り、30日間残ります。</string>
+    <string name="sync_conflicts_choose">残す方を選ぶ</string>
+    <string name="sync_conflict_here">この端末</string>
+    <string name="sync_conflict_drive">ドライブから</string>
+    <string name="sync_conflict_changed">%1$s に変更</string>
+    <string name="sync_conflict_keep_here">この端末のものを残す</string>
+    <string name="sync_conflict_keep_drive">ドライブのものを残す</string>
+    <string name="sync_conflict_keep_both">両方残す</string>
+    <string name="sync_conflict_merge">統合する</string>
+    <string name="sync_conflict_note_open">先にノートのタブを閉じてから統合してください。</string>
+    <string name="sync_conflict_badge">この端末のコピー、未選択</string>
     <string name="action_to_front">最前面へ</string>
     <string name="action_to_back">最背面へ</string>
     <string name="action_share_picture">画像として共有</string>

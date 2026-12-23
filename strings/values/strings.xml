@@ -97,6 +97,10 @@
         <item quantity="one">Things in the trash are deleted for good after %1$d day.</item>
         <item quantity="other">Things in the trash are deleted for good after %1$d days.</item>
     </plurals>
+    <plurals name="sync_conflicts">
+        <item quantity="one">%1$d note was changed both here and on the drive</item>
+        <item quantity="other">%1$d notes were changed both here and on the drive</item>
+    </plurals>
 
     <string name="search_hint">Search notes by name or by what they say</string>
     <!-- %1$s is what was searched for. -->
@@ -709,6 +713,18 @@
     <string name="sync_failed">Could not sync</string>
     <string name="sync_connect_failed">Could not connect</string>
     <string name="sync_copy_name">%s (copy from this device)</string>
+    <string name="sync_conflicts_title">Changed on both sides</string>
+    <string name="sync_conflicts_hint">These notes were changed on this device and on another before they synced. Keep one, or merge them into one note: what only one side has is kept, what both have is kept once. What is not kept goes to the trash, where it stays for 30 days.</string>
+    <string name="sync_conflicts_choose">Choose which to keep</string>
+    <string name="sync_conflict_here">This device</string>
+    <string name="sync_conflict_drive">From the drive</string>
+    <string name="sync_conflict_changed">Changed %1$s</string>
+    <string name="sync_conflict_keep_here">Keep this device’s</string>
+    <string name="sync_conflict_keep_drive">Keep the drive’s</string>
+    <string name="sync_conflict_keep_both">Keep both</string>
+    <string name="sync_conflict_merge">Merge</string>
+    <string name="sync_conflict_note_open">Close the note’s tab first, then merge.</string>
+    <string name="sync_conflict_badge">Copy from this device, not chosen yet</string>
     <string name="action_to_front">Bring to front</string>
     <string name="action_to_back">Send to back</string>
     <string name="action_share_picture">Share as picture</string>

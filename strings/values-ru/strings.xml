@@ -96,6 +96,12 @@
         <item quantity="many">Всё, что лежит в корзине, удаляется навсегда через %1$d дней.</item>
         <item quantity="other">Всё, что лежит в корзине, удаляется навсегда через %1$d дня.</item>
     </plurals>
+    <plurals name="sync_conflicts">
+        <item quantity="one">%1$d заметка изменена и здесь, и на диске</item>
+        <item quantity="few">%1$d заметки изменены и здесь, и на диске</item>
+        <item quantity="many">%1$d заметок изменены и здесь, и на диске</item>
+        <item quantity="other">%1$d заметки изменены и здесь, и на диске</item>
+    </plurals>
 
     <string name="search_hint">Поиск заметок по названию или содержанию</string>
     <string name="search_none">Ничего с названием или содержанием «%1$s» нет.</string>
@@ -712,6 +718,18 @@
     <string name="sync_failed">Не удалось синхронизировать</string>
     <string name="sync_connect_failed">Не удалось подключиться</string>
     <string name="sync_copy_name">%s (копия с этого устройства)</string>
+    <string name="sync_conflicts_title">Изменены с обеих сторон</string>
+    <string name="sync_conflicts_hint">Эти заметки были изменены на этом и на другом устройстве до синхронизации. Оставьте одну или объедините их в одну заметку: то, что есть только с одной стороны, остаётся, а то, что есть с обеих, остаётся один раз. То, что не оставлено, попадёт в корзину и пробудет там 30 дней.</string>
+    <string name="sync_conflicts_choose">Выбрать, какую оставить</string>
+    <string name="sync_conflict_here">Это устройство</string>
+    <string name="sync_conflict_drive">С диска</string>
+    <string name="sync_conflict_changed">Изменена %1$s</string>
+    <string name="sync_conflict_keep_here">Оставить с этого устройства</string>
+    <string name="sync_conflict_keep_drive">Оставить с диска</string>
+    <string name="sync_conflict_keep_both">Оставить обе</string>
+    <string name="sync_conflict_merge">Объединить</string>
+    <string name="sync_conflict_note_open">Сначала закройте вкладку заметки, затем объедините.</string>
+    <string name="sync_conflict_badge">Копия с этого устройства, ещё не выбрано</string>
     <string name="action_to_front">На передний план</string>
     <string name="action_to_back">На задний план</string>
     <string name="action_share_picture">Поделиться как изображением</string>

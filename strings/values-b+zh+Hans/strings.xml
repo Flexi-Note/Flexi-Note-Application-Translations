@@ -87,6 +87,9 @@
     <plurals name="trash_hint">
         <item quantity="other">回收站中的内容会在 %1$d 天后永久删除。</item>
     </plurals>
+    <plurals name="sync_conflicts">
+        <item quantity="other">有 %1$d 条笔记在本机和云端都被修改</item>
+    </plurals>
 
     <string name="search_hint">按名称或内容搜索笔记</string>
     <string name="search_none">没有名为或写有“%1$s”的内容。</string>
@@ -673,6 +676,18 @@
     <string name="sync_failed">无法同步</string>
     <string name="sync_connect_failed">无法连接</string>
     <string name="sync_copy_name">%s（来自此设备的副本）</string>
+    <string name="sync_conflicts_title">两边都修改过的笔记</string>
+    <string name="sync_conflicts_hint">这些笔记在同步前分别在本设备和另一台设备上被修改。可以保留其中一个，或把两个合并为一个笔记：只有一方有的内容会保留，双方都有的内容只保留一份。未保留的一方将移至回收站并保留 30 天。</string>
+    <string name="sync_conflicts_choose">选择要保留的</string>
+    <string name="sync_conflict_here">本设备</string>
+    <string name="sync_conflict_drive">来自云端</string>
+    <string name="sync_conflict_changed">修改于 %1$s</string>
+    <string name="sync_conflict_keep_here">保留本设备的</string>
+    <string name="sync_conflict_keep_drive">保留云端的</string>
+    <string name="sync_conflict_keep_both">两个都保留</string>
+    <string name="sync_conflict_merge">合并</string>
+    <string name="sync_conflict_note_open">请先关闭该笔记的标签页，再合并。</string>
+    <string name="sync_conflict_badge">本设备的副本，尚未选择</string>
     <string name="action_to_front">置于顶层</string>
     <string name="action_to_back">置于底层</string>
     <string name="action_share_picture">以图片形式分享</string>

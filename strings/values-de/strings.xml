@@ -90,6 +90,10 @@
         <item quantity="one">Was im Papierkorb liegt, wird nach %1$d Tag endgültig gelöscht.</item>
         <item quantity="other">Was im Papierkorb liegt, wird nach %1$d Tagen endgültig gelöscht.</item>
     </plurals>
+    <plurals name="sync_conflicts">
+        <item quantity="one">%1$d Notiz wurde hier und im Drive geändert</item>
+        <item quantity="other">%1$d Notizen wurden hier und im Drive geändert</item>
+    </plurals>
 
     <string name="search_hint">Notizen nach Namen oder Inhalt suchen</string>
     <string name="search_none">Nichts heißt oder enthält „%1$s“.</string>
@@ -686,6 +690,18 @@
     <string name="sync_failed">Synchronisierung fehlgeschlagen</string>
     <string name="sync_connect_failed">Verbindung fehlgeschlagen</string>
     <string name="sync_copy_name">%s (Kopie von diesem Gerät)</string>
+    <string name="sync_conflicts_title">Auf beiden Seiten geändert</string>
+    <string name="sync_conflicts_hint">Diese Notizen wurden vor dem Synchronisieren auf diesem und auf einem anderen Gerät geändert. Behalte eine oder führe beide zu einer Notiz zusammen: Was nur eine Seite hat, bleibt; was beide haben, bleibt einmal. Was nicht bleibt, kommt in den Papierkorb und bleibt dort 30 Tage.</string>
+    <string name="sync_conflicts_choose">Auswählen, welche bleibt</string>
+    <string name="sync_conflict_here">Dieses Gerät</string>
+    <string name="sync_conflict_drive">Aus dem Drive</string>
+    <string name="sync_conflict_changed">Geändert %1$s</string>
+    <string name="sync_conflict_keep_here">Die von diesem Gerät behalten</string>
+    <string name="sync_conflict_keep_drive">Die aus dem Drive behalten</string>
+    <string name="sync_conflict_keep_both">Beide behalten</string>
+    <string name="sync_conflict_merge">Zusammenführen</string>
+    <string name="sync_conflict_note_open">Schließe zuerst den Tab der Notiz, dann führe sie zusammen.</string>
+    <string name="sync_conflict_badge">Kopie von diesem Gerät, noch nicht gewählt</string>
     <string name="action_to_front">In den Vordergrund</string>
     <string name="action_to_back">In den Hintergrund</string>
     <string name="action_share_picture">Als Bild teilen</string>

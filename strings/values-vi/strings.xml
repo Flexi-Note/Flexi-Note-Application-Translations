@@ -87,6 +87,9 @@
     <plurals name="trash_hint">
         <item quantity="other">Các mục trong thùng rác sẽ bị xóa vĩnh viễn sau %1$d ngày.</item>
     </plurals>
+    <plurals name="sync_conflicts">
+        <item quantity="other">%1$d ghi chú đã được sửa ở cả đây và trên drive</item>
+    </plurals>
 
     <string name="search_hint">Tìm ghi chú theo tên hoặc nội dung</string>
     <string name="search_none">Không có mục nào tên là hoặc chứa “%1$s”.</string>
@@ -673,6 +676,18 @@
     <string name="sync_failed">Không đồng bộ hóa được</string>
     <string name="sync_connect_failed">Không kết nối được</string>
     <string name="sync_copy_name">%s (bản sao từ thiết bị này)</string>
+    <string name="sync_conflicts_title">Đã sửa ở cả hai bên</string>
+    <string name="sync_conflicts_hint">Các ghi chú này đã được sửa trên thiết bị này và một thiết bị khác trước khi đồng bộ. Giữ một bản, hoặc gộp cả hai thành một ghi chú: thứ chỉ một bên có sẽ được giữ, thứ cả hai bên có sẽ giữ một lần. Phần không giữ sẽ vào thùng rác và ở đó 30 ngày.</string>
+    <string name="sync_conflicts_choose">Chọn bản muốn giữ</string>
+    <string name="sync_conflict_here">Thiết bị này</string>
+    <string name="sync_conflict_drive">Từ drive</string>
+    <string name="sync_conflict_changed">Đã sửa %1$s</string>
+    <string name="sync_conflict_keep_here">Giữ bản của thiết bị này</string>
+    <string name="sync_conflict_keep_drive">Giữ bản trên drive</string>
+    <string name="sync_conflict_keep_both">Giữ cả hai</string>
+    <string name="sync_conflict_merge">Gộp lại</string>
+    <string name="sync_conflict_note_open">Hãy đóng thẻ của ghi chú trước, rồi gộp.</string>
+    <string name="sync_conflict_badge">Bản sao từ thiết bị này, chưa chọn</string>
     <string name="action_to_front">Đưa lên trước</string>
     <string name="action_to_back">Đưa ra sau</string>
     <string name="action_share_picture">Chia sẻ dưới dạng ảnh</string>

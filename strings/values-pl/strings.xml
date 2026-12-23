@@ -96,6 +96,12 @@
         <item quantity="many">Elementy w koszu są trwale usuwane po %1$d dniach.</item>
         <item quantity="other">Elementy w koszu są trwale usuwane po %1$d dnia.</item>
     </plurals>
+    <plurals name="sync_conflicts">
+        <item quantity="one">%1$d notatka została zmieniona tutaj i na dysku</item>
+        <item quantity="few">%1$d notatki zostały zmienione tutaj i na dysku</item>
+        <item quantity="many">%1$d notatek zostało zmienionych tutaj i na dysku</item>
+        <item quantity="other">%1$d notatki zostało zmienionych tutaj i na dysku</item>
+    </plurals>
 
     <string name="search_hint">Szukaj notatek według nazwy lub treści</string>
     <string name="search_none">Nic nie ma nazwy ani treści „%1$s”.</string>
@@ -712,6 +718,18 @@
     <string name="sync_failed">Nie udało się zsynchronizować</string>
     <string name="sync_connect_failed">Nie udało się połączyć</string>
     <string name="sync_copy_name">%s (kopia z tego urządzenia)</string>
+    <string name="sync_conflicts_title">Zmienione po obu stronach</string>
+    <string name="sync_conflicts_hint">Te notatki zmieniono na tym i na innym urządzeniu przed synchronizacją. Zachowaj jedną albo scal obie w jedną notatkę: to, co ma tylko jedna strona, zostaje, a to, co mają obie, zostaje raz. To, co nie zostaje, trafia do kosza, gdzie pozostaje 30 dni.</string>
+    <string name="sync_conflicts_choose">Wybierz, którą zachować</string>
+    <string name="sync_conflict_here">To urządzenie</string>
+    <string name="sync_conflict_drive">Z dysku</string>
+    <string name="sync_conflict_changed">Zmieniono %1$s</string>
+    <string name="sync_conflict_keep_here">Zachowaj tę z tego urządzenia</string>
+    <string name="sync_conflict_keep_drive">Zachowaj tę z dysku</string>
+    <string name="sync_conflict_keep_both">Zachowaj obie</string>
+    <string name="sync_conflict_merge">Scal</string>
+    <string name="sync_conflict_note_open">Najpierw zamknij kartę notatki, potem scal.</string>
+    <string name="sync_conflict_badge">Kopia z tego urządzenia, jeszcze nie wybrano</string>
     <string name="action_to_front">Przesuń na wierzch</string>
     <string name="action_to_back">Przesuń na spód</string>
     <string name="action_share_picture">Udostępnij jako obraz</string>

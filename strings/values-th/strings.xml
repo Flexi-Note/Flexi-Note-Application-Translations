@@ -87,6 +87,9 @@
     <plurals name="trash_hint">
         <item quantity="other">สิ่งที่อยู่ในถังขยะจะถูกลบถาวรหลังจาก %1$d วัน</item>
     </plurals>
+    <plurals name="sync_conflicts">
+        <item quantity="other">โน้ต %1$d รายการถูกแก้ทั้งที่นี่และในไดรฟ์</item>
+    </plurals>
 
     <string name="search_hint">ค้นหาโน้ตตามชื่อหรือเนื้อหา</string>
     <string name="search_none">ไม่มีรายการที่ชื่อหรือมีข้อความ “%1$s”</string>
@@ -673,6 +676,18 @@
     <string name="sync_failed">ซิงค์ไม่ได้</string>
     <string name="sync_connect_failed">เชื่อมต่อไม่ได้</string>
     <string name="sync_copy_name">%s (สำเนาจากอุปกรณ์นี้)</string>
+    <string name="sync_conflicts_title">แก้ไขทั้งสองฝั่ง</string>
+    <string name="sync_conflicts_hint">โน้ตเหล่านี้ถูกแก้ในอุปกรณ์นี้และอุปกรณ์อื่นก่อนซิงค์ เก็บอันใดอันหนึ่ง หรือรวมทั้งสองเป็นโน้ตเดียว: สิ่งที่มีแค่ฝั่งเดียวจะคงอยู่ สิ่งที่มีทั้งสองฝั่งจะเก็บไว้ครั้งเดียว ส่วนที่ไม่ได้เก็บจะไปอยู่ในถังขยะ 30 วัน</string>
+    <string name="sync_conflicts_choose">เลือกอันที่จะเก็บ</string>
+    <string name="sync_conflict_here">อุปกรณ์นี้</string>
+    <string name="sync_conflict_drive">จากไดรฟ์</string>
+    <string name="sync_conflict_changed">แก้ไข%1$s</string>
+    <string name="sync_conflict_keep_here">เก็บของอุปกรณ์นี้</string>
+    <string name="sync_conflict_keep_drive">เก็บของไดรฟ์</string>
+    <string name="sync_conflict_keep_both">เก็บทั้งคู่</string>
+    <string name="sync_conflict_merge">รวมกัน</string>
+    <string name="sync_conflict_note_open">ปิดแท็บของโน้ตก่อน แล้วค่อยรวม</string>
+    <string name="sync_conflict_badge">สำเนาจากอุปกรณ์นี้ ยังไม่ได้เลือก</string>
     <string name="action_to_front">ย้ายไปหน้าสุด</string>
     <string name="action_to_back">ย้ายไปหลังสุด</string>
     <string name="action_share_picture">แชร์เป็นรูปภาพ</string>

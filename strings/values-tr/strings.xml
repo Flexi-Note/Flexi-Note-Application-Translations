@@ -90,6 +90,10 @@
         <item quantity="one">Çöp kutusundakiler %1$d gün sonra kalıcı olarak silinir.</item>
         <item quantity="other">Çöp kutusundakiler %1$d gün sonra kalıcı olarak silinir.</item>
     </plurals>
+    <plurals name="sync_conflicts">
+        <item quantity="one">%1$d not hem burada hem de drive\'da değiştirildi</item>
+        <item quantity="other">%1$d not hem burada hem de drive\'da değiştirildi</item>
+    </plurals>
 
     <string name="search_hint">Notlarda ada veya içeriğe göre arayın</string>
     <string name="search_none">“%1$s” adında veya içeriğinde bir şey yok.</string>
@@ -686,6 +690,18 @@
     <string name="sync_failed">Senkronize edilemedi</string>
     <string name="sync_connect_failed">Bağlanılamadı</string>
     <string name="sync_copy_name">%s (bu cihazdan kopya)</string>
+    <string name="sync_conflicts_title">İki tarafta da değiştirildi</string>
+    <string name="sync_conflicts_hint">Bu notlar eşitlenmeden önce bu cihazda ve başka bir cihazda değiştirildi. Birini tutun ya da ikisini tek notta birleştirin: yalnızca bir tarafta olan kalır, iki tarafta da olan bir kez kalır. Tutulmayan çöp kutusuna gider ve 30 gün orada kalır.</string>
+    <string name="sync_conflicts_choose">Hangisi kalacak, seçin</string>
+    <string name="sync_conflict_here">Bu cihaz</string>
+    <string name="sync_conflict_drive">Drive\'dan</string>
+    <string name="sync_conflict_changed">%1$s değiştirildi</string>
+    <string name="sync_conflict_keep_here">Bu cihazdakini tut</string>
+    <string name="sync_conflict_keep_drive">Drive\'dakini tut</string>
+    <string name="sync_conflict_keep_both">İkisini de tut</string>
+    <string name="sync_conflict_merge">Birleştir</string>
+    <string name="sync_conflict_note_open">Önce notun sekmesini kapatın, sonra birleştirin.</string>
+    <string name="sync_conflict_badge">Bu cihazın kopyası, henüz seçilmedi</string>
     <string name="action_to_front">En öne getir</string>
     <string name="action_to_back">En arkaya gönder</string>
     <string name="action_share_picture">Resim olarak paylaş</string>

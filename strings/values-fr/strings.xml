@@ -93,6 +93,11 @@
         <item quantity="many">Les éléments de la corbeille sont supprimés définitivement au bout de %1$d jours.</item>
         <item quantity="other">Les éléments de la corbeille sont supprimés définitivement au bout de %1$d jours.</item>
     </plurals>
+    <plurals name="sync_conflicts">
+        <item quantity="one">%1$d note a été modifiée ici et sur le drive</item>
+        <item quantity="many">%1$d notes ont été modifiées ici et sur le drive</item>
+        <item quantity="other">%1$d notes ont été modifiées ici et sur le drive</item>
+    </plurals>
 
     <string name="search_hint">Rechercher des notes par nom ou par contenu</string>
     <string name="search_none">Rien ne s\'appelle ni ne contient « %1$s ».</string>
@@ -699,6 +704,18 @@
     <string name="sync_failed">Synchronisation impossible</string>
     <string name="sync_connect_failed">Connexion impossible</string>
     <string name="sync_copy_name">%s (copie de cet appareil)</string>
+    <string name="sync_conflicts_title">Modifiées des deux côtés</string>
+    <string name="sync_conflicts_hint">Ces notes ont été modifiées sur cet appareil et sur un autre avant la synchronisation. Gardez-en une ou fusionnez-les en une seule note : ce qu’un seul côté a est gardé, ce que les deux ont est gardé une fois. Ce qui n’est pas gardé va à la corbeille, où il reste 30 jours.</string>
+    <string name="sync_conflicts_choose">Choisir laquelle garder</string>
+    <string name="sync_conflict_here">Cet appareil</string>
+    <string name="sync_conflict_drive">Depuis le drive</string>
+    <string name="sync_conflict_changed">Modifiée %1$s</string>
+    <string name="sync_conflict_keep_here">Garder celle de cet appareil</string>
+    <string name="sync_conflict_keep_drive">Garder celle du drive</string>
+    <string name="sync_conflict_keep_both">Garder les deux</string>
+    <string name="sync_conflict_merge">Fusionner</string>
+    <string name="sync_conflict_note_open">Fermez d’abord l’onglet de la note, puis fusionnez.</string>
+    <string name="sync_conflict_badge">Copie de cet appareil, pas encore choisie</string>
     <string name="action_to_front">Mettre au premier plan</string>
     <string name="action_to_back">Mettre en arrière-plan</string>
     <string name="action_share_picture">Partager en tant qu\'image</string>
