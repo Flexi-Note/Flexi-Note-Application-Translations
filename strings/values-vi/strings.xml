@@ -146,17 +146,21 @@
     <string name="page_number">Trang %1$d</string>
     <string name="state_current_page">Trang hiện tại</string>
 
-    <string name="import_pdf">Nhập PDF</string>
     <string name="scan_document">Quét</string>
     <string name="scan_note_dated">Bản quét %1$s</string>
     <string name="board_note_dated">Bảng trắng %1$s</string>
     <string name="scan_unavailable">Thiết bị này không quét được tài liệu.</string>
     <string name="importing">Đang nhập…</string>
-    <string name="import_failed_title">Không nhập được PDF</string>
+    <string name="import_failed_title">Không thể nhập tệp</string>
     <string name="import_locked">“%1$s” được khóa bằng mật khẩu.</string>
-    <string name="import_damaged">“%1$s” bị hỏng hoặc không phải là tệp PDF.</string>
+    <string name="import_damaged">“%1$s” bị hỏng, hoặc không phải tệp PDF hay tệp Samsung Notes.</string>
     <string name="import_unreadable">Không đọc được “%1$s”. Hãy kiểm tra xem thiết bị còn dung lượng trống không.</string>
     <string name="import_unnamed">Tệp này</string>
+    <string name="import_files">Nhập</string>
+    <string name="import_other_apps">Nhập từ ứng dụng khác…</string>
+    <string name="import_other_apps_title">Nhập từ ứng dụng khác</string>
+    <string name="import_other_apps_text">Ghi chú từ Samsung Notes được đưa vào nguyên vẹn cùng chữ viết tay: trong Samsung Notes, lưu ghi chú thành tệp (.sdocx) rồi chọn tệp đó ở đây. Từ GoodNotes, Noteshelf và các ứng dụng khác, hãy xuất ghi chú ra PDF rồi chọn PDF đó. Có thể chọn nhiều tệp cùng lúc; mỗi tệp sẽ thành một ghi chú trong thư mục này.</string>
+    <string name="import_choose_files">Chọn tệp</string>
 
     <string name="export_title">Xuất</string>
     <string name="export_all">Tất cả các trang (%1$d)</string>

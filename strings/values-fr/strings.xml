@@ -158,17 +158,21 @@
     <string name="page_number">Page %1$d</string>
     <string name="state_current_page">Page actuelle</string>
 
-    <string name="import_pdf">Importer un PDF</string>
     <string name="scan_document">Numériser</string>
     <string name="scan_note_dated">Numérisation %1$s</string>
     <string name="board_note_dated">Tableau blanc %1$s</string>
     <string name="scan_unavailable">Cet appareil ne peut pas numériser de documents.</string>
     <string name="importing">Importation…</string>
-    <string name="import_failed_title">Impossible d\'importer le PDF</string>
+    <string name="import_failed_title">Le fichier n’a pas pu être importé</string>
     <string name="import_locked">« %1$s » est protégé par un mot de passe.</string>
-    <string name="import_damaged">« %1$s » est endommagé ou n\'est pas un PDF.</string>
+    <string name="import_damaged">« %1$s » est endommagé, ou n’est ni un PDF ni un fichier Samsung Notes.</string>
     <string name="import_unreadable">Impossible de lire « %1$s ». Vérifiez que l\'appareil dispose d\'espace de stockage libre.</string>
     <string name="import_unnamed">Le fichier</string>
+    <string name="import_files">Importer</string>
+    <string name="import_other_apps">Importer depuis d’autres applis…</string>
+    <string name="import_other_apps_title">Importer depuis d’autres applis</string>
+    <string name="import_other_apps_text">Les notes de Samsung Notes arrivent telles quelles, avec leur écriture manuscrite : dans Samsung Notes, enregistrez la note comme fichier (.sdocx) et choisissez-le ici. Depuis GoodNotes, Noteshelf et d’autres applis, exportez la note en PDF et choisissez ce PDF. Plusieurs fichiers peuvent être choisis à la fois ; chacun devient une note dans ce dossier.</string>
+    <string name="import_choose_files">Choisir des fichiers</string>
 
     <string name="export_title">Exporter</string>
     <string name="export_all">Toutes les pages (%1$d)</string>

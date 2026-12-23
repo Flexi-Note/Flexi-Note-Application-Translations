@@ -152,17 +152,21 @@
     <string name="page_number">Seite %1$d</string>
     <string name="state_current_page">Aktuelle Seite</string>
 
-    <string name="import_pdf">PDF importieren</string>
     <string name="scan_document">Scannen</string>
     <string name="scan_note_dated">Scan %1$s</string>
     <string name="board_note_dated">Whiteboard %1$s</string>
     <string name="scan_unavailable">Dieses Gerät kann keine Dokumente scannen.</string>
     <string name="importing">Wird importiert…</string>
-    <string name="import_failed_title">Die PDF-Datei konnte nicht importiert werden</string>
+    <string name="import_failed_title">Die Datei konnte nicht importiert werden</string>
     <string name="import_locked">„%1$s“ ist mit einem Passwort geschützt.</string>
-    <string name="import_damaged">„%1$s“ ist beschädigt oder keine PDF-Datei.</string>
+    <string name="import_damaged">„%1$s“ ist beschädigt oder weder eine PDF- noch eine Samsung-Notes-Datei.</string>
     <string name="import_unreadable">„%1$s“ konnte nicht gelesen werden. Prüfe, ob auf dem Gerät noch Speicherplatz frei ist.</string>
     <string name="import_unnamed">Die Datei</string>
+    <string name="import_files">Importieren</string>
+    <string name="import_other_apps">Aus anderen Apps importieren…</string>
+    <string name="import_other_apps_title">Aus anderen Apps importieren</string>
+    <string name="import_other_apps_text">Notizen aus Samsung Notes kommen so herüber, wie sie sind, mit ihrer Handschrift: Speichere die Notiz in Samsung Notes als Datei (.sdocx) und wähle sie hier aus. Aus GoodNotes, Noteshelf und anderen Apps exportiere die Notiz als PDF und wähle dieses PDF aus. Es können mehrere Dateien auf einmal gewählt werden; jede wird zu einer Notiz in diesem Ordner.</string>
+    <string name="import_choose_files">Dateien wählen</string>
 
     <string name="export_title">Exportieren</string>
     <string name="export_all">Alle Seiten (%1$d)</string>

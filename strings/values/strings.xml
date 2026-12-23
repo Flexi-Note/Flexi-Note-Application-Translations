@@ -162,18 +162,22 @@
     <string name="page_number">Page %1$d</string>
     <string name="state_current_page">Current page</string>
 
-    <string name="import_pdf">Import PDF</string>
     <string name="scan_document">Scan</string>
     <string name="scan_note_dated">Scan %1$s</string>
     <string name="board_note_dated">Whiteboard %1$s</string>
     <string name="scan_unavailable">This device cannot scan documents.</string>
     <string name="importing">Importing…</string>
-    <string name="import_failed_title">The PDF could not be imported</string>
+    <string name="import_failed_title">The file could not be imported</string>
     <!-- %1$s is the name of the file. -->
     <string name="import_locked">“%1$s” is locked with a password.</string>
-    <string name="import_damaged">“%1$s” is damaged, or is not a PDF.</string>
+    <string name="import_damaged">“%1$s” is damaged, or is not a PDF or a Samsung Notes file.</string>
     <string name="import_unreadable">“%1$s” could not be read. Check that the device has free storage.</string>
     <string name="import_unnamed">The file</string>
+    <string name="import_files">Import</string>
+    <string name="import_other_apps">Import from other apps…</string>
+    <string name="import_other_apps_title">Import from other apps</string>
+    <string name="import_other_apps_text">Notes from Samsung Notes come over as they are, with their handwriting: in Samsung Notes, save the note as a file (.sdocx) and choose it here. From GoodNotes, Noteshelf and other apps, export the note as a PDF and choose that PDF. Several files can be chosen at once; each becomes a note in this folder.</string>
+    <string name="import_choose_files">Choose files</string>
 
     <string name="export_title">Export</string>
     <string name="export_all">All pages (%1$d)</string>

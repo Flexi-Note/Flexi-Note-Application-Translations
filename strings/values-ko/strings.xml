@@ -147,17 +147,21 @@
     <string name="page_number">%1$d쪽</string>
     <string name="state_current_page">지금 쪽</string>
 
-    <string name="import_pdf">PDF 가져오기</string>
     <string name="scan_document">스캔</string>
     <string name="scan_note_dated">스캔 %1$s</string>
     <string name="board_note_dated">화이트보드 %1$s</string>
     <string name="scan_unavailable">이 기기에서는 문서를 스캔할 수 없습니다.</string>
     <string name="importing">가져오는 중…</string>
-    <string name="import_failed_title">PDF를 가져오지 못했습니다</string>
+    <string name="import_failed_title">파일을 가져오지 못했습니다</string>
     <string name="import_locked">“%1$s”에 암호가 걸려 있습니다.</string>
-    <string name="import_damaged">“%1$s”: 파일이 깨졌거나 PDF가 아닙니다.</string>
+    <string name="import_damaged">“%1$s”이(가) 손상되었거나 PDF도 Samsung Notes 파일도 아닙니다.</string>
     <string name="import_unreadable">“%1$s”: 읽지 못했습니다. 기기에 남은 저장 공간을 확인하세요.</string>
     <string name="import_unnamed">이 파일</string>
+    <string name="import_files">가져오기</string>
+    <string name="import_other_apps">다른 앱에서 가져오기…</string>
+    <string name="import_other_apps_title">다른 앱에서 가져오기</string>
+    <string name="import_other_apps_text">Samsung Notes의 노트는 손글씨 그대로 들어옵니다. Samsung Notes에서 노트를 파일(.sdocx)로 저장한 뒤 여기서 고르세요. GoodNotes, Noteshelf 등 다른 앱에서는 노트를 PDF로 내보낸 뒤 그 PDF를 고르세요. 여러 파일을 한 번에 고를 수 있고, 파일마다 이 폴더에 노트가 하나씩 생깁니다.</string>
+    <string name="import_choose_files">파일 고르기</string>
 
     <string name="export_title">내보내기</string>
     <string name="export_all">전체 (%1$d쪽)</string>

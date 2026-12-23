@@ -152,17 +152,21 @@
     <string name="page_number">Sayfa %1$d</string>
     <string name="state_current_page">Geçerli sayfa</string>
 
-    <string name="import_pdf">PDF içe aktar</string>
     <string name="scan_document">Tara</string>
     <string name="scan_note_dated">Tarama %1$s</string>
     <string name="board_note_dated">Beyaz tahta %1$s</string>
     <string name="scan_unavailable">Bu cihaz belge tarayamıyor.</string>
     <string name="importing">İçe aktarılıyor…</string>
-    <string name="import_failed_title">PDF içe aktarılamadı</string>
+    <string name="import_failed_title">Dosya içe aktarılamadı</string>
     <string name="import_locked">“%1$s” şifreyle kilitli.</string>
-    <string name="import_damaged">“%1$s” bozuk veya PDF değil.</string>
+    <string name="import_damaged">“%1$s” bozuk ya da ne PDF ne de Samsung Notes dosyası.</string>
     <string name="import_unreadable">“%1$s” okunamadı. Cihazda boş depolama alanı olduğundan emin olun.</string>
     <string name="import_unnamed">Dosya</string>
+    <string name="import_files">İçe aktar</string>
+    <string name="import_other_apps">Diğer uygulamalardan içe aktar…</string>
+    <string name="import_other_apps_title">Diğer uygulamalardan içe aktar</string>
+    <string name="import_other_apps_text">Samsung Notes notları el yazısıyla birlikte olduğu gibi gelir: Samsung Notes’ta notu dosya (.sdocx) olarak kaydedin ve burada seçin. GoodNotes, Noteshelf ve diğer uygulamalardan notu PDF olarak dışa aktarın ve o PDF’yi seçin. Aynı anda birden çok dosya seçilebilir; her biri bu klasörde bir not olur.</string>
+    <string name="import_choose_files">Dosya seç</string>
 
     <string name="export_title">Dışa aktar</string>
     <string name="export_all">Tüm sayfalar (%1$d)</string>

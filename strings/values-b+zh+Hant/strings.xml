@@ -146,17 +146,21 @@
     <string name="page_number">第 %1$d 頁</string>
     <string name="state_current_page">目前頁面</string>
 
-    <string name="import_pdf">匯入 PDF</string>
     <string name="scan_document">掃描</string>
     <string name="scan_note_dated">掃描 %1$s</string>
     <string name="board_note_dated">白板 %1$s</string>
     <string name="scan_unavailable">這部裝置無法掃描文件。</string>
     <string name="importing">匯入中…</string>
-    <string name="import_failed_title">無法匯入 PDF</string>
+    <string name="import_failed_title">無法匯入該檔案</string>
     <string name="import_locked">「%1$s」已設有密碼保護。</string>
-    <string name="import_damaged">「%1$s」已損毀，或不是 PDF 檔案。</string>
+    <string name="import_damaged">「%1$s」已損壞，或不是 PDF 或 Samsung Notes 檔案。</string>
     <string name="import_unreadable">無法讀取「%1$s」。請確認裝置還有可用空間。</string>
     <string name="import_unnamed">這個檔案</string>
+    <string name="import_files">匯入</string>
+    <string name="import_other_apps">從其他應用程式匯入…</string>
+    <string name="import_other_apps_title">從其他應用程式匯入</string>
+    <string name="import_other_apps_text">來自 Samsung Notes 的筆記會原樣匯入並保留手寫：在 Samsung Notes 中將筆記另存為檔案（.sdocx），再在此選取。來自 GoodNotes、Noteshelf 等其他應用程式的筆記，請先匯出為 PDF，再選取該 PDF。可一次選取多個檔案，每個檔案都會在此資料夾中成為一則筆記。</string>
+    <string name="import_choose_files">選取檔案</string>
 
     <string name="export_title">匯出</string>
     <string name="export_all">全部頁面（%1$d）</string>

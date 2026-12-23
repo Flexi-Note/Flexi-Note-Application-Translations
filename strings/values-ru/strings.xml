@@ -164,17 +164,21 @@
     <string name="page_number">Страница %1$d</string>
     <string name="state_current_page">Текущая страница</string>
 
-    <string name="import_pdf">Импорт PDF</string>
     <string name="scan_document">Сканировать</string>
     <string name="scan_note_dated">Скан %1$s</string>
     <string name="board_note_dated">Доска %1$s</string>
     <string name="scan_unavailable">Это устройство не может сканировать документы.</string>
     <string name="importing">Импорт…</string>
-    <string name="import_failed_title">Не удалось импортировать PDF</string>
+    <string name="import_failed_title">Не удалось импортировать файл</string>
     <string name="import_locked">«%1$s» защищён паролем.</string>
-    <string name="import_damaged">«%1$s» повреждён или не является PDF.</string>
+    <string name="import_damaged">«%1$s» повреждён или не является ни PDF, ни файлом Samsung Notes.</string>
     <string name="import_unreadable">Не удалось прочитать «%1$s». Проверьте, есть ли на устройстве свободное место.</string>
     <string name="import_unnamed">Этот файл</string>
+    <string name="import_files">Импорт</string>
+    <string name="import_other_apps">Импорт из других приложений…</string>
+    <string name="import_other_apps_title">Импорт из других приложений</string>
+    <string name="import_other_apps_text">Заметки из Samsung Notes переносятся как есть, вместе с рукописным текстом: в Samsung Notes сохраните заметку как файл (.sdocx) и выберите его здесь. Из GoodNotes, Noteshelf и других приложений экспортируйте заметку в PDF и выберите этот PDF. Можно выбрать несколько файлов сразу; каждый станет заметкой в этой папке.</string>
+    <string name="import_choose_files">Выбрать файлы</string>
 
     <string name="export_title">Экспорт</string>
     <string name="export_all">Все страницы (%1$d)</string>

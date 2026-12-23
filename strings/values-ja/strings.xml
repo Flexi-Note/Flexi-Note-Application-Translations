@@ -146,17 +146,21 @@
     <string name="page_number">%1$d ページ</string>
     <string name="state_current_page">現在のページ</string>
 
-    <string name="import_pdf">PDF をインポート</string>
     <string name="scan_document">スキャン</string>
     <string name="scan_note_dated">スキャン %1$s</string>
     <string name="board_note_dated">ホワイトボード %1$s</string>
     <string name="scan_unavailable">この端末では書類をスキャンできません。</string>
     <string name="importing">インポート中…</string>
-    <string name="import_failed_title">PDF をインポートできませんでした</string>
+    <string name="import_failed_title">ファイルを取り込めませんでした</string>
     <string name="import_locked">「%1$s」はパスワードで保護されています。</string>
-    <string name="import_damaged">「%1$s」は破損しているか、PDF ではありません。</string>
+    <string name="import_damaged">「%1$s」は壊れているか、PDF でも Samsung Notes のファイルでもありません。</string>
     <string name="import_unreadable">「%1$s」を読み込めませんでした。端末の空き容量を確認してください。</string>
     <string name="import_unnamed">このファイル</string>
+    <string name="import_files">インポート</string>
+    <string name="import_other_apps">他のアプリから取り込む…</string>
+    <string name="import_other_apps_title">他のアプリから取り込む</string>
+    <string name="import_other_apps_text">Samsung Notes のノートは手書きのまま取り込めます。Samsung Notes でノートをファイル（.sdocx）として保存し、ここで選んでください。GoodNotes、Noteshelf などの他のアプリでは、ノートを PDF に書き出してその PDF を選んでください。複数のファイルを一度に選べます。ファイルごとにこのフォルダーにノートが 1 つできます。</string>
+    <string name="import_choose_files">ファイルを選ぶ</string>
 
     <string name="export_title">エクスポート</string>
     <string name="export_all">すべてのページ (%1$d)</string>
