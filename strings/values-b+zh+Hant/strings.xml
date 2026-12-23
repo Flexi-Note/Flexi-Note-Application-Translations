@@ -294,6 +294,8 @@
     <string name="action_leave_focus">離開專注檢視</string>
     <string name="action_settings">設定</string>
     <string name="settings_general">一般</string>
+    <string name="settings_display">顯示</string>
+    <string name="settings_sync_backup">同步與備份</string>
     <string name="settings_theme">外觀</string>
     <string name="theme_system">跟隨裝置</string>
     <string name="theme_light">淺色</string>

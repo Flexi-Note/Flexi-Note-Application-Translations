@@ -309,6 +309,8 @@
     <string name="action_leave_focus">Выйти из режима фокуса</string>
     <string name="action_settings">Настройки</string>
     <string name="settings_general">Общие</string>
+    <string name="settings_display">Экран</string>
+    <string name="settings_sync_backup">Синхронизация и резервное копирование</string>
     <string name="settings_theme">Оформление</string>
     <string name="theme_system">Как на устройстве</string>
     <string name="theme_light">Светлое</string>

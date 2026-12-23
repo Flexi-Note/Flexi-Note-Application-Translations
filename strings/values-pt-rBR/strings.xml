@@ -304,6 +304,8 @@
     <string name="action_leave_focus">Sair do modo foco</string>
     <string name="action_settings">Configurações</string>
     <string name="settings_general">Geral</string>
+    <string name="settings_display">Tela</string>
+    <string name="settings_sync_backup">Sincronização e backup</string>
     <string name="settings_theme">Aparência</string>
     <string name="theme_system">Seguir o dispositivo</string>
     <string name="theme_light">Claro</string>

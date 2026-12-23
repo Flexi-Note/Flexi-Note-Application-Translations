@@ -304,6 +304,8 @@
     <string name="action_leave_focus">Esci dalla modalità concentrazione</string>
     <string name="action_settings">Impostazioni</string>
     <string name="settings_general">Generali</string>
+    <string name="settings_display">Schermo</string>
+    <string name="settings_sync_backup">Sincronizzazione e backup</string>
     <string name="settings_theme">Aspetto</string>
     <string name="theme_system">Come il dispositivo</string>
     <string name="theme_light">Chiaro</string>

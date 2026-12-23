@@ -299,6 +299,8 @@
     <string name="action_leave_focus">फ़ोकस व्यू से बाहर निकलें</string>
     <string name="action_settings">सेटिंग</string>
     <string name="settings_general">सामान्य</string>
+    <string name="settings_display">डिस्प्ले</string>
+    <string name="settings_sync_backup">सिंक और बैकअप</string>
     <string name="settings_theme">थीम</string>
     <string name="theme_system">डिवाइस के हिसाब से</string>
     <string name="theme_light">लाइट</string>

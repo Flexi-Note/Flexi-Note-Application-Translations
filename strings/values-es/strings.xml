@@ -304,6 +304,8 @@
     <string name="action_leave_focus">Salir del modo sin distracciones</string>
     <string name="action_settings">Ajustes</string>
     <string name="settings_general">General</string>
+    <string name="settings_display">Pantalla</string>
+    <string name="settings_sync_backup">Sincronización y copia de seguridad</string>
     <string name="settings_theme">Apariencia</string>
     <string name="theme_system">Según el dispositivo</string>
     <string name="theme_light">Claro</string>

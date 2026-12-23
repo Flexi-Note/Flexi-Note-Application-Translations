@@ -294,6 +294,8 @@
     <string name="action_leave_focus">退出专注视图</string>
     <string name="action_settings">设置</string>
     <string name="settings_general">常规</string>
+    <string name="settings_display">显示</string>
+    <string name="settings_sync_backup">同步与备份</string>
     <string name="settings_theme">外观</string>
     <string name="theme_system">跟随设备</string>
     <string name="theme_light">浅色</string>

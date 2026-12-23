@@ -294,6 +294,8 @@
     <string name="action_leave_focus">Thoát chế độ tập trung</string>
     <string name="action_settings">Cài đặt</string>
     <string name="settings_general">Chung</string>
+    <string name="settings_display">Màn hình</string>
+    <string name="settings_sync_backup">Đồng bộ và sao lưu</string>
     <string name="settings_theme">Giao diện</string>
     <string name="theme_system">Theo thiết bị</string>
     <string name="theme_light">Sáng</string>

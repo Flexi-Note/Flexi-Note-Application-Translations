@@ -299,6 +299,8 @@
     <string name="action_leave_focus">Odak görünümünden çık</string>
     <string name="action_settings">Ayarlar</string>
     <string name="settings_general">Genel</string>
+    <string name="settings_display">Ekran</string>
+    <string name="settings_sync_backup">Eşitleme ve yedekleme</string>
     <string name="settings_theme">Görünüm</string>
     <string name="theme_system">Cihaz ayarını kullan</string>
     <string name="theme_light">Açık</string>

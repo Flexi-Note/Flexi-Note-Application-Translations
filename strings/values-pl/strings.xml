@@ -309,6 +309,8 @@
     <string name="action_leave_focus">Opuść widok skupienia</string>
     <string name="action_settings">Ustawienia</string>
     <string name="settings_general">Ogólne</string>
+    <string name="settings_display">Wyświetlanie</string>
+    <string name="settings_sync_backup">Synchronizacja i kopia zapasowa</string>
     <string name="settings_theme">Wygląd</string>
     <string name="theme_system">Jak w urządzeniu</string>
     <string name="theme_light">Jasny</string>

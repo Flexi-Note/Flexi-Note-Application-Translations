@@ -294,6 +294,8 @@
     <string name="action_leave_focus">Keluar dari tampilan fokus</string>
     <string name="action_settings">Setelan</string>
     <string name="settings_general">Umum</string>
+    <string name="settings_display">Tampilan</string>
+    <string name="settings_sync_backup">Sinkronisasi dan cadangan</string>
     <string name="settings_theme">Tampilan</string>
     <string name="theme_system">Ikuti perangkat</string>
     <string name="theme_light">Terang</string>

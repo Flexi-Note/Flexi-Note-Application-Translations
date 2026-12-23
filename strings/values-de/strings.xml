@@ -299,6 +299,8 @@
     <string name="action_leave_focus">Fokusansicht verlassen</string>
     <string name="action_settings">Einstellungen</string>
     <string name="settings_general">Allgemein</string>
+    <string name="settings_display">Anzeige</string>
+    <string name="settings_sync_backup">Synchronisierung und Sicherung</string>
     <string name="settings_theme">Darstellung</string>
     <string name="theme_system">Systemstandard</string>
     <string name="theme_light">Hell</string>

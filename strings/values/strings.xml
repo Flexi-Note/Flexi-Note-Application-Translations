@@ -313,6 +313,8 @@
     <string name="action_leave_focus">Leave focus view</string>
     <string name="action_settings">Settings</string>
     <string name="settings_general">General</string>
+    <string name="settings_display">Display</string>
+    <string name="settings_sync_backup">Sync and backup</string>
     <string name="settings_theme">Appearance</string>
     <string name="theme_system">Follow device</string>
     <string name="theme_light">Light</string>
