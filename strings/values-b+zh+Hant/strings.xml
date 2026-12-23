@@ -605,6 +605,16 @@
     <string name="cover_label">封面</string>
     <string name="cover_none">無</string>
     <string name="action_change_cover">變更封面</string>
+    <string name="action_lock">鎖定</string>
+    <string name="action_unlock_note">解除鎖定</string>
+    <string name="state_locked">已鎖定</string>
+    <string name="lock_note_title">要鎖定這本筆記嗎？</string>
+    <string name="lock_note_message">需要通過裝置的螢幕鎖定（指紋、臉部或 PIN）才能開啟。資料庫中只顯示名稱，不顯示頁面，內容也不會被搜尋。在其他裝置上，以該裝置的螢幕鎖定開啟。</string>
+    <string name="no_screen_lock_title">沒有螢幕鎖定</string>
+    <string name="no_screen_lock_message">筆記以此裝置的螢幕鎖定來鎖定，但此裝置沒有螢幕鎖定。請先在裝置設定中設定。</string>
+    <string name="action_screen_lock_settings">螢幕鎖定設定</string>
+    <string name="locked_note_message">這本筆記已鎖定。通過螢幕鎖定即可開啟。</string>
+    <string name="action_open_locked">解鎖</string>
     <string name="cover_navy">海軍藍</string>
     <string name="cover_green">綠色</string>
     <string name="cover_brick">磚紅</string>

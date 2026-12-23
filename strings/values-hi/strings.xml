@@ -615,6 +615,16 @@
     <string name="cover_label">कवर</string>
     <string name="cover_none">कोई नहीं</string>
     <string name="action_change_cover">कवर बदलें</string>
+    <string name="action_lock">लॉक करें</string>
+    <string name="action_unlock_note">लॉक हटाएँ</string>
+    <string name="state_locked">लॉक है</string>
+    <string name="lock_note_title">इस नोट को लॉक करें?</string>
+    <string name="lock_note_message">यह स्क्रीन लॉक (फ़िंगरप्रिंट, चेहरा या PIN) के बाद ही खुलेगा। लाइब्रेरी में इसका नाम दिखेगा, पर इसके पेज नहीं, और इसकी सामग्री खोजी नहीं जाएगी। दूसरे डिवाइस पर यह उस डिवाइस के स्क्रीन लॉक से खुलता है।</string>
+    <string name="no_screen_lock_title">स्क्रीन लॉक नहीं है</string>
+    <string name="no_screen_lock_message">नोट इस डिवाइस के स्क्रीन लॉक से लॉक होता है, और इस डिवाइस में कोई स्क्रीन लॉक नहीं है। पहले डिवाइस की सेटिंग में एक सेट करें।</string>
+    <string name="action_screen_lock_settings">स्क्रीन लॉक सेटिंग</string>
+    <string name="locked_note_message">यह नोट लॉक है। खोलने के लिए स्क्रीन लॉक पार करें।</string>
+    <string name="action_open_locked">अनलॉक करें</string>
     <string name="cover_navy">गहरा नीला</string>
     <string name="cover_green">हरा</string>
     <string name="cover_brick">ईंट</string>

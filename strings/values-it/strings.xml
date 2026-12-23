@@ -625,6 +625,16 @@
     <string name="cover_label">Copertina</string>
     <string name="cover_none">Nessuna</string>
     <string name="action_change_cover">Cambia copertina</string>
+    <string name="action_lock">Blocca</string>
+    <string name="action_unlock_note">Rimuovi il blocco</string>
+    <string name="state_locked">Bloccata</string>
+    <string name="lock_note_title">Bloccare questa nota?</string>
+    <string name="lock_note_message">Si aprirà solo dopo il blocco schermo: impronta, volto o PIN. Nella libreria si vede il nome, ma non le pagine, e il contenuto non viene cercato. Su un altro dispositivo si apre con il blocco schermo di quel dispositivo.</string>
+    <string name="no_screen_lock_title">Nessun blocco schermo</string>
+    <string name="no_screen_lock_message">Una nota si blocca con il blocco schermo di questo dispositivo, e questo dispositivo non ne ha uno. Impostane prima uno nelle impostazioni del dispositivo.</string>
+    <string name="action_screen_lock_settings">Impostazioni del blocco schermo</string>
+    <string name="locked_note_message">Questa nota è bloccata. Supera il blocco schermo per aprirla.</string>
+    <string name="action_open_locked">Sblocca</string>
     <string name="cover_navy">Blu navy</string>
     <string name="cover_green">Verde</string>
     <string name="cover_brick">Mattone</string>

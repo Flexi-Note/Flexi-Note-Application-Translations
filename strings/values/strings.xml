@@ -637,6 +637,16 @@
     <string name="cover_label">Cover</string>
     <string name="cover_none">None</string>
     <string name="action_change_cover">Change cover</string>
+    <string name="action_lock">Lock</string>
+    <string name="action_unlock_note">Remove lock</string>
+    <string name="state_locked">Locked</string>
+    <string name="lock_note_title">Lock this note?</string>
+    <string name="lock_note_message">It will open only after your screen lock: a fingerprint, your face, or your PIN. In the library its name shows, but not its pages, and what it says is not searched. On another device it opens with that device\'s screen lock.</string>
+    <string name="no_screen_lock_title">No screen lock</string>
+    <string name="no_screen_lock_message">A note is locked with the screen lock of this device, and this device has none. Set one up in the device settings first.</string>
+    <string name="action_screen_lock_settings">Screen lock settings</string>
+    <string name="locked_note_message">This note is locked. Pass your screen lock to open it.</string>
+    <string name="action_open_locked">Unlock</string>
     <string name="cover_navy">Navy</string>
     <string name="cover_green">Green</string>
     <string name="cover_brick">Brick</string>

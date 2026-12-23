@@ -605,6 +605,16 @@
     <string name="cover_label">ปก</string>
     <string name="cover_none">ไม่มี</string>
     <string name="action_change_cover">เปลี่ยนปก</string>
+    <string name="action_lock">ล็อก</string>
+    <string name="action_unlock_note">ปลดล็อก</string>
+    <string name="state_locked">ล็อกอยู่</string>
+    <string name="lock_note_title">ล็อกโน้ตนี้หรือไม่</string>
+    <string name="lock_note_message">จะเปิดได้หลังผ่านการล็อกหน้าจอเท่านั้น ไม่ว่าจะเป็นลายนิ้วมือ ใบหน้า หรือ PIN ในคลังจะเห็นชื่อแต่ไม่เห็นหน้า และเนื้อหาจะไม่ถูกค้นหา บนอุปกรณ์อื่นจะเปิดด้วยการล็อกหน้าจอของอุปกรณ์นั้น</string>
+    <string name="no_screen_lock_title">ไม่มีการล็อกหน้าจอ</string>
+    <string name="no_screen_lock_message">โน้ตจะล็อกด้วยการล็อกหน้าจอของอุปกรณ์นี้ แต่อุปกรณ์นี้ไม่มีการล็อกหน้าจอ โปรดตั้งค่าในการตั้งค่าอุปกรณ์ก่อน</string>
+    <string name="action_screen_lock_settings">การตั้งค่าการล็อกหน้าจอ</string>
+    <string name="locked_note_message">โน้ตนี้ล็อกอยู่ ผ่านการล็อกหน้าจอเพื่อเปิด</string>
+    <string name="action_open_locked">ปลดล็อก</string>
     <string name="cover_navy">สีกรมท่า</string>
     <string name="cover_green">สีเขียว</string>
     <string name="cover_brick">สีอิฐ</string>

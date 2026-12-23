@@ -625,6 +625,16 @@
     <string name="cover_label">Couverture</string>
     <string name="cover_none">Aucune</string>
     <string name="action_change_cover">Changer la couverture</string>
+    <string name="action_lock">Verrouiller</string>
+    <string name="action_unlock_note">Retirer le verrou</string>
+    <string name="state_locked">Verrouillée</string>
+    <string name="lock_note_title">Verrouiller cette note ?</string>
+    <string name="lock_note_message">Elle ne s\'ouvrira qu\'après le verrouillage de l\'écran : empreinte, visage ou code PIN. Dans la bibliothèque, son nom reste visible, mais pas ses pages, et son contenu n\'est pas recherché. Sur un autre appareil, elle s\'ouvre avec le verrouillage de l\'écran de cet appareil.</string>
+    <string name="no_screen_lock_title">Pas de verrouillage de l\'écran</string>
+    <string name="no_screen_lock_message">Une note est verrouillée avec le verrouillage de l\'écran de cet appareil, et cet appareil n\'en a pas. Configurez-en un d\'abord dans les paramètres de l\'appareil.</string>
+    <string name="action_screen_lock_settings">Paramètres du verrouillage de l\'écran</string>
+    <string name="locked_note_message">Cette note est verrouillée. Passez le verrouillage de l\'écran pour l\'ouvrir.</string>
+    <string name="action_open_locked">Déverrouiller</string>
     <string name="cover_navy">Bleu marine</string>
     <string name="cover_green">Vert</string>
     <string name="cover_brick">Brique</string>

@@ -615,6 +615,16 @@
     <string name="cover_label">Kapak</string>
     <string name="cover_none">Yok</string>
     <string name="action_change_cover">Kapağı değiştir</string>
+    <string name="action_lock">Kilitle</string>
+    <string name="action_unlock_note">Kilidi kaldır</string>
+    <string name="state_locked">Kilitli</string>
+    <string name="lock_note_title">Bu not kilitlensin mi?</string>
+    <string name="lock_note_message">Yalnızca ekran kilidinden sonra açılır: parmak izi, yüz veya PIN. Kitaplıkta adı görünür, sayfaları görünmez ve içeriği aranmaz. Başka bir cihazda o cihazın ekran kilidiyle açılır.</string>
+    <string name="no_screen_lock_title">Ekran kilidi yok</string>
+    <string name="no_screen_lock_message">Not, bu cihazın ekran kilidiyle kilitlenir ve bu cihazda ekran kilidi yok. Önce cihaz ayarlarında bir tane belirleyin.</string>
+    <string name="action_screen_lock_settings">Ekran kilidi ayarları</string>
+    <string name="locked_note_message">Bu not kilitli. Açmak için ekran kilidini geçin.</string>
+    <string name="action_open_locked">Kilidi aç</string>
     <string name="cover_navy">Lacivert</string>
     <string name="cover_green">Yeşil</string>
     <string name="cover_brick">Tuğla</string>

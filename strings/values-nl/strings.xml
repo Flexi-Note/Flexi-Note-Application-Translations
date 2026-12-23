@@ -615,6 +615,16 @@
     <string name="cover_label">Omslag</string>
     <string name="cover_none">Geen</string>
     <string name="action_change_cover">Omslag wijzigen</string>
+    <string name="action_lock">Vergrendelen</string>
+    <string name="action_unlock_note">Vergrendeling opheffen</string>
+    <string name="state_locked">Vergrendeld</string>
+    <string name="lock_note_title">Deze notitie vergrendelen?</string>
+    <string name="lock_note_message">Hij gaat pas open na je schermvergrendeling: vingerafdruk, gezicht of pincode. In de bibliotheek is de naam te zien, maar niet de pagina\'s, en de inhoud wordt niet doorzocht. Op een ander apparaat gaat hij open met de schermvergrendeling van dat apparaat.</string>
+    <string name="no_screen_lock_title">Geen schermvergrendeling</string>
+    <string name="no_screen_lock_message">Een notitie wordt vergrendeld met de schermvergrendeling van dit apparaat, en dit apparaat heeft er geen. Stel er eerst een in bij de apparaatinstellingen.</string>
+    <string name="action_screen_lock_settings">Instellingen schermvergrendeling</string>
+    <string name="locked_note_message">Deze notitie is vergrendeld. Doorloop de schermvergrendeling om hem te openen.</string>
+    <string name="action_open_locked">Ontgrendelen</string>
     <string name="cover_navy">Marineblauw</string>
     <string name="cover_green">Groen</string>
     <string name="cover_brick">Steenrood</string>

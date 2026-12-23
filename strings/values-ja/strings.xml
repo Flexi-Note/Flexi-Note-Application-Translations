@@ -605,6 +605,16 @@
     <string name="cover_label">表紙</string>
     <string name="cover_none">なし</string>
     <string name="action_change_cover">表紙を変更</string>
+    <string name="action_lock">ロック</string>
+    <string name="action_unlock_note">ロックを解除</string>
+    <string name="state_locked">ロック中</string>
+    <string name="lock_note_title">このノートをロックしますか？</string>
+    <string name="lock_note_message">指紋、顔、PIN など端末の画面ロックを通過すると開きます。ライブラリには名前だけが表示され、ページは表示されず、内容は検索されません。他の端末では、その端末の画面ロックで開きます。</string>
+    <string name="no_screen_lock_title">画面ロックがありません</string>
+    <string name="no_screen_lock_message">ノートはこの端末の画面ロックでロックしますが、この端末には画面ロックがありません。先に端末の設定で設定してください。</string>
+    <string name="action_screen_lock_settings">画面ロックの設定</string>
+    <string name="locked_note_message">このノートはロックされています。画面ロックを通過すると開きます。</string>
+    <string name="action_open_locked">ロック解除</string>
     <string name="cover_navy">ネイビー</string>
     <string name="cover_green">グリーン</string>
     <string name="cover_brick">レンガ</string>

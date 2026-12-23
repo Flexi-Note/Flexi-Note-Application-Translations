@@ -635,6 +635,16 @@
     <string name="cover_label">Okładka</string>
     <string name="cover_none">Brak</string>
     <string name="action_change_cover">Zmień okładkę</string>
+    <string name="action_lock">Zablokuj</string>
+    <string name="action_unlock_note">Zdejmij blokadę</string>
+    <string name="state_locked">Zablokowana</string>
+    <string name="lock_note_title">Zablokować tę notatkę?</string>
+    <string name="lock_note_message">Otworzy się dopiero po blokadzie ekranu: odcisku palca, twarzy lub kodzie PIN. W bibliotece widać jej nazwę, ale nie strony, a jej treść nie jest przeszukiwana. Na innym urządzeniu otwiera się blokadą ekranu tamtego urządzenia.</string>
+    <string name="no_screen_lock_title">Brak blokady ekranu</string>
+    <string name="no_screen_lock_message">Notatkę blokuje się blokadą ekranu tego urządzenia, a to urządzenie jej nie ma. Najpierw ustaw ją w ustawieniach urządzenia.</string>
+    <string name="action_screen_lock_settings">Ustawienia blokady ekranu</string>
+    <string name="locked_note_message">Ta notatka jest zablokowana. Przejdź blokadę ekranu, aby ją otworzyć.</string>
+    <string name="action_open_locked">Odblokuj</string>
     <string name="cover_navy">Granatowa</string>
     <string name="cover_green">Zielona</string>
     <string name="cover_brick">Ceglasta</string>

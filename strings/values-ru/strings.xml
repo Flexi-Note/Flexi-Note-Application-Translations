@@ -635,6 +635,16 @@
     <string name="cover_label">Обложка</string>
     <string name="cover_none">Нет</string>
     <string name="action_change_cover">Сменить обложку</string>
+    <string name="action_lock">Заблокировать</string>
+    <string name="action_unlock_note">Снять блокировку</string>
+    <string name="state_locked">Заблокирована</string>
+    <string name="lock_note_title">Заблокировать эту заметку?</string>
+    <string name="lock_note_message">Она откроется только после блокировки экрана: отпечатка пальца, лица или PIN-кода. В библиотеке видно её название, но не страницы, и её содержимое не ищется. На другом устройстве она открывается блокировкой экрана того устройства.</string>
+    <string name="no_screen_lock_title">Нет блокировки экрана</string>
+    <string name="no_screen_lock_message">Заметка блокируется блокировкой экрана этого устройства, а на этом устройстве её нет. Сначала настройте её в настройках устройства.</string>
+    <string name="action_screen_lock_settings">Настройки блокировки экрана</string>
+    <string name="locked_note_message">Эта заметка заблокирована. Пройдите блокировку экрана, чтобы открыть её.</string>
+    <string name="action_open_locked">Разблокировать</string>
     <string name="cover_navy">Тёмно-синяя</string>
     <string name="cover_green">Зелёная</string>
     <string name="cover_brick">Кирпичная</string>

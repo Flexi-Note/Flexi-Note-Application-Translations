@@ -625,6 +625,16 @@
     <string name="cover_label">Portada</string>
     <string name="cover_none">Ninguna</string>
     <string name="action_change_cover">Cambiar portada</string>
+    <string name="action_lock">Bloquear</string>
+    <string name="action_unlock_note">Quitar el bloqueo</string>
+    <string name="state_locked">Bloqueada</string>
+    <string name="lock_note_title">¿Bloquear esta nota?</string>
+    <string name="lock_note_message">Solo se abrirá tras el bloqueo de pantalla: huella, rostro o PIN. En la biblioteca se ve su nombre, pero no sus páginas, y su contenido no se busca. En otro dispositivo se abre con el bloqueo de pantalla de ese dispositivo.</string>
+    <string name="no_screen_lock_title">Sin bloqueo de pantalla</string>
+    <string name="no_screen_lock_message">Una nota se bloquea con el bloqueo de pantalla de este dispositivo, y este dispositivo no tiene ninguno. Configura uno primero en los ajustes del dispositivo.</string>
+    <string name="action_screen_lock_settings">Ajustes del bloqueo de pantalla</string>
+    <string name="locked_note_message">Esta nota está bloqueada. Supera el bloqueo de pantalla para abrirla.</string>
+    <string name="action_open_locked">Desbloquear</string>
     <string name="cover_navy">Azul marino</string>
     <string name="cover_green">Verde</string>
     <string name="cover_brick">Ladrillo</string>

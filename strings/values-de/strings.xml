@@ -615,6 +615,16 @@
     <string name="cover_label">Cover</string>
     <string name="cover_none">Keins</string>
     <string name="action_change_cover">Cover ändern</string>
+    <string name="action_lock">Sperren</string>
+    <string name="action_unlock_note">Sperre aufheben</string>
+    <string name="state_locked">Gesperrt</string>
+    <string name="lock_note_title">Diese Notiz sperren?</string>
+    <string name="lock_note_message">Sie öffnet sich erst nach der Displaysperre: Fingerabdruck, Gesicht oder PIN. In der Bibliothek ist ihr Name zu sehen, aber nicht ihre Seiten, und ihr Inhalt wird nicht durchsucht. Auf einem anderen Gerät öffnet sie sich mit dessen Displaysperre.</string>
+    <string name="no_screen_lock_title">Keine Displaysperre</string>
+    <string name="no_screen_lock_message">Eine Notiz wird mit der Displaysperre dieses Geräts gesperrt, und dieses Gerät hat keine. Richte zuerst eine in den Geräteeinstellungen ein.</string>
+    <string name="action_screen_lock_settings">Einstellungen der Displaysperre</string>
+    <string name="locked_note_message">Diese Notiz ist gesperrt. Bestätige die Displaysperre, um sie zu öffnen.</string>
+    <string name="action_open_locked">Entsperren</string>
     <string name="cover_navy">Marineblau</string>
     <string name="cover_green">Grün</string>
     <string name="cover_brick">Ziegelrot</string>

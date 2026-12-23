@@ -625,6 +625,16 @@
     <string name="cover_label">Capa</string>
     <string name="cover_none">Nenhuma</string>
     <string name="action_change_cover">Mudar capa</string>
+    <string name="action_lock">Bloquear</string>
+    <string name="action_unlock_note">Remover o bloqueio</string>
+    <string name="state_locked">Bloqueada</string>
+    <string name="lock_note_title">Bloquear esta nota?</string>
+    <string name="lock_note_message">Ela só abre após o bloqueio de tela: impressão digital, rosto ou PIN. Na biblioteca aparece o nome, mas não as páginas, e o conteúdo não é pesquisado. Em outro aparelho, ela abre com o bloqueio de tela daquele aparelho.</string>
+    <string name="no_screen_lock_title">Sem bloqueio de tela</string>
+    <string name="no_screen_lock_message">Uma nota é bloqueada com o bloqueio de tela deste aparelho, e este aparelho não tem nenhum. Configure um primeiro nos ajustes do aparelho.</string>
+    <string name="action_screen_lock_settings">Ajustes do bloqueio de tela</string>
+    <string name="locked_note_message">Esta nota está bloqueada. Passe pelo bloqueio de tela para abri-la.</string>
+    <string name="action_open_locked">Desbloquear</string>
     <string name="cover_navy">Azul-marinho</string>
     <string name="cover_green">Verde</string>
     <string name="cover_brick">Tijolo</string>

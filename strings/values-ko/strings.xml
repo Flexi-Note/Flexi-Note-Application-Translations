@@ -609,6 +609,16 @@
     <string name="cover_label">표지</string>
     <string name="cover_none">없음</string>
     <string name="action_change_cover">표지 바꾸기</string>
+    <string name="action_lock">잠그기</string>
+    <string name="action_unlock_note">잠금 풀기</string>
+    <string name="state_locked">잠김</string>
+    <string name="lock_note_title">이 노트를 잠글까요?</string>
+    <string name="lock_note_message">기기의 화면 잠금(지문, 얼굴, PIN)을 통과해야 열립니다. 서재에는 이름만 보이고 쪽은 보이지 않으며, 적힌 내용은 검색되지 않습니다. 다른 기기에서는 그 기기의 화면 잠금으로 엽니다.</string>
+    <string name="no_screen_lock_title">화면 잠금이 없습니다</string>
+    <string name="no_screen_lock_message">노트는 이 기기의 화면 잠금으로 잠그는데, 이 기기에는 화면 잠금이 없습니다. 기기 설정에서 먼저 정해 주세요.</string>
+    <string name="action_screen_lock_settings">화면 잠금 설정</string>
+    <string name="locked_note_message">잠긴 노트입니다. 화면 잠금을 통과하면 열립니다.</string>
+    <string name="action_open_locked">잠금 해제</string>
     <string name="cover_navy">남색</string>
     <string name="cover_green">초록</string>
     <string name="cover_brick">벽돌색</string>

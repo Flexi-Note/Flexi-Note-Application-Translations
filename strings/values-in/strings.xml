@@ -605,6 +605,16 @@
     <string name="cover_label">Sampul</string>
     <string name="cover_none">Tidak ada</string>
     <string name="action_change_cover">Ubah sampul</string>
+    <string name="action_lock">Kunci</string>
+    <string name="action_unlock_note">Lepas kunci</string>
+    <string name="state_locked">Terkunci</string>
+    <string name="lock_note_title">Kunci catatan ini?</string>
+    <string name="lock_note_message">Catatan hanya terbuka setelah kunci layar: sidik jari, wajah, atau PIN. Di pustaka namanya terlihat, tetapi halamannya tidak, dan isinya tidak ditelusuri. Di perangkat lain, catatan dibuka dengan kunci layar perangkat itu.</string>
+    <string name="no_screen_lock_title">Tidak ada kunci layar</string>
+    <string name="no_screen_lock_message">Catatan dikunci dengan kunci layar perangkat ini, dan perangkat ini tidak memilikinya. Atur dulu di setelan perangkat.</string>
+    <string name="action_screen_lock_settings">Setelan kunci layar</string>
+    <string name="locked_note_message">Catatan ini terkunci. Lewati kunci layar untuk membukanya.</string>
+    <string name="action_open_locked">Buka kunci</string>
     <string name="cover_navy">Biru tua</string>
     <string name="cover_green">Hijau</string>
     <string name="cover_brick">Bata</string>

@@ -605,6 +605,16 @@
     <string name="cover_label">Bìa</string>
     <string name="cover_none">Không có</string>
     <string name="action_change_cover">Đổi bìa</string>
+    <string name="action_lock">Khóa</string>
+    <string name="action_unlock_note">Bỏ khóa</string>
+    <string name="state_locked">Đã khóa</string>
+    <string name="lock_note_title">Khóa ghi chú này?</string>
+    <string name="lock_note_message">Ghi chú chỉ mở sau khóa màn hình: vân tay, khuôn mặt hoặc mã PIN. Trong thư viện, tên vẫn hiện nhưng các trang thì không, và nội dung không được tìm kiếm. Trên thiết bị khác, ghi chú mở bằng khóa màn hình của thiết bị đó.</string>
+    <string name="no_screen_lock_title">Không có khóa màn hình</string>
+    <string name="no_screen_lock_message">Ghi chú được khóa bằng khóa màn hình của thiết bị này, mà thiết bị này không có. Hãy đặt khóa màn hình trong cài đặt thiết bị trước.</string>
+    <string name="action_screen_lock_settings">Cài đặt khóa màn hình</string>
+    <string name="locked_note_message">Ghi chú này đã khóa. Vượt qua khóa màn hình để mở.</string>
+    <string name="action_open_locked">Mở khóa</string>
     <string name="cover_navy">Xanh navy</string>
     <string name="cover_green">Xanh lá</string>
     <string name="cover_brick">Đỏ gạch</string>
