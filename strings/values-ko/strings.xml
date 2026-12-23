@@ -689,6 +689,14 @@
     <string name="mic_needed">녹음하려면 마이크 사용을 허용해 주세요.</string>
     <string name="audio_failed">녹음을 저장하지 못했습니다.</string>
     <string name="audio_missing">이 녹음의 파일이 없어졌습니다.</string>
+    <string name="action_timer">타이머…</string>
+    <string name="timer_title">타이머</string>
+    <string name="timer_stopwatch">스톱워치</string>
+    <string name="timer_minutes">분</string>
+    <string name="timer_minutes_chip">%d분</string>
+    <string name="timer_start">시작</string>
+    <string name="timer_done">시간이 다 됐습니다</string>
+    <string name="timer_close">타이머 닫기</string>
     <string name="action_unbookmark">책갈피 떼기</string>
     <string name="action_move_to_note">다른 노트로 옮기기</string>
     <string name="action_full_screen">전체 화면</string>

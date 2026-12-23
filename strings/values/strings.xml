@@ -720,6 +720,14 @@
     <string name="mic_needed">To record, allow the microphone.</string>
     <string name="audio_failed">The recording could not be kept.</string>
     <string name="audio_missing">The file of this recording is gone.</string>
+    <string name="action_timer">Timer…</string>
+    <string name="timer_title">Timer</string>
+    <string name="timer_stopwatch">Stopwatch</string>
+    <string name="timer_minutes">Minutes</string>
+    <string name="timer_minutes_chip">%d min</string>
+    <string name="timer_start">Start</string>
+    <string name="timer_done">Time is up</string>
+    <string name="timer_close">Close the timer</string>
     <string name="action_unbookmark">Remove bookmark</string>
     <string name="action_move_to_note">Move to another note</string>
     <string name="action_full_screen">Full screen</string>

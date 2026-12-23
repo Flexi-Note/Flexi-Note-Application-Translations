@@ -723,6 +723,14 @@
     <string name="mic_needed">Чтобы записывать, разрешите микрофон.</string>
     <string name="audio_failed">Запись не удалось сохранить.</string>
     <string name="audio_missing">Файл этой записи пропал.</string>
+    <string name="action_timer">Таймер…</string>
+    <string name="timer_title">Таймер</string>
+    <string name="timer_stopwatch">Секундомер</string>
+    <string name="timer_minutes">Минуты</string>
+    <string name="timer_minutes_chip">%d мин</string>
+    <string name="timer_start">Старт</string>
+    <string name="timer_done">Время вышло</string>
+    <string name="timer_close">Закрыть таймер</string>
     <string name="action_unbookmark">Убрать закладку</string>
     <string name="action_move_to_note">Переместить в другую заметку</string>
     <string name="action_full_screen">Во весь экран</string>

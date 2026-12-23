@@ -684,6 +684,14 @@
     <string name="mic_needed">録音するにはマイクの使用を許可してください。</string>
     <string name="audio_failed">録音を保存できませんでした。</string>
     <string name="audio_missing">この録音のファイルがなくなっています。</string>
+    <string name="action_timer">タイマー…</string>
+    <string name="timer_title">タイマー</string>
+    <string name="timer_stopwatch">ストップウォッチ</string>
+    <string name="timer_minutes">分</string>
+    <string name="timer_minutes_chip">%d分</string>
+    <string name="timer_start">開始</string>
+    <string name="timer_done">時間になりました</string>
+    <string name="timer_close">タイマーを閉じる</string>
     <string name="action_unbookmark">ブックマークを削除</string>
     <string name="action_move_to_note">別のノートに移動</string>
     <string name="action_full_screen">全画面</string>

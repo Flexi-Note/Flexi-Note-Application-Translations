@@ -684,6 +684,14 @@
     <string name="mic_needed">Để ghi âm, hãy cho phép dùng micrô.</string>
     <string name="audio_failed">Không thể lưu bản ghi âm.</string>
     <string name="audio_missing">Tệp của bản ghi âm này đã mất.</string>
+    <string name="action_timer">Hẹn giờ…</string>
+    <string name="timer_title">Hẹn giờ</string>
+    <string name="timer_stopwatch">Bấm giờ</string>
+    <string name="timer_minutes">Phút</string>
+    <string name="timer_minutes_chip">%d phút</string>
+    <string name="timer_start">Bắt đầu</string>
+    <string name="timer_done">Hết giờ</string>
+    <string name="timer_close">Đóng hẹn giờ</string>
     <string name="action_unbookmark">Bỏ dấu trang</string>
     <string name="action_move_to_note">Chuyển sang ghi chú khác</string>
     <string name="action_full_screen">Toàn màn hình</string>

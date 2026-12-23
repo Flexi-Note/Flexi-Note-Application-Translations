@@ -697,6 +697,14 @@
     <string name="mic_needed">Kaydetmek için mikrofona izin verin.</string>
     <string name="audio_failed">Kayıt saklanamadı.</string>
     <string name="audio_missing">Bu kaydın dosyası yok olmuş.</string>
+    <string name="action_timer">Zamanlayıcı…</string>
+    <string name="timer_title">Zamanlayıcı</string>
+    <string name="timer_stopwatch">Kronometre</string>
+    <string name="timer_minutes">Dakika</string>
+    <string name="timer_minutes_chip">%d dk</string>
+    <string name="timer_start">Başlat</string>
+    <string name="timer_done">Süre doldu</string>
+    <string name="timer_close">Zamanlayıcıyı kapat</string>
     <string name="action_unbookmark">Yer imini kaldır</string>
     <string name="action_move_to_note">Başka nota taşı</string>
     <string name="action_full_screen">Tam ekran</string>

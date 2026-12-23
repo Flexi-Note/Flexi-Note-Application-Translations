@@ -697,6 +697,14 @@
     <string name="mic_needed">Sta de microfoon toe om op te nemen.</string>
     <string name="audio_failed">De opname kon niet worden bewaard.</string>
     <string name="audio_missing">Het bestand van deze opname is weg.</string>
+    <string name="action_timer">Timer…</string>
+    <string name="timer_title">Timer</string>
+    <string name="timer_stopwatch">Stopwatch</string>
+    <string name="timer_minutes">Minuten</string>
+    <string name="timer_minutes_chip">%d min</string>
+    <string name="timer_start">Starten</string>
+    <string name="timer_done">De tijd is om</string>
+    <string name="timer_close">Timer sluiten</string>
     <string name="action_unbookmark">Bladwijzer verwijderen</string>
     <string name="action_move_to_note">Naar een andere notitie verplaatsen</string>
     <string name="action_full_screen">Volledig scherm</string>

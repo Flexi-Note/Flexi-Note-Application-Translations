@@ -710,6 +710,14 @@
     <string name="mic_needed">Per registrare, consenti il microfono.</string>
     <string name="audio_failed">La registrazione non è stata salvata.</string>
     <string name="audio_missing">Il file di questa registrazione non c\'è più.</string>
+    <string name="action_timer">Timer…</string>
+    <string name="timer_title">Timer</string>
+    <string name="timer_stopwatch">Cronometro</string>
+    <string name="timer_minutes">Minuti</string>
+    <string name="timer_minutes_chip">%d min</string>
+    <string name="timer_start">Avvia</string>
+    <string name="timer_done">Tempo scaduto</string>
+    <string name="timer_close">Chiudi il timer</string>
     <string name="action_unbookmark">Rimuovi segnalibro</string>
     <string name="action_move_to_note">Sposta in un\'altra nota</string>
     <string name="action_full_screen">Schermo intero</string>

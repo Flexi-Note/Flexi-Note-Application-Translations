@@ -684,6 +684,14 @@
     <string name="mic_needed">要錄音，請允許使用麥克風。</string>
     <string name="audio_failed">無法儲存錄音。</string>
     <string name="audio_missing">此錄音的檔案已遺失。</string>
+    <string name="action_timer">計時器…</string>
+    <string name="timer_title">計時器</string>
+    <string name="timer_stopwatch">碼錶</string>
+    <string name="timer_minutes">分鐘</string>
+    <string name="timer_minutes_chip">%d 分鐘</string>
+    <string name="timer_start">開始</string>
+    <string name="timer_done">時間到了</string>
+    <string name="timer_close">關閉計時器</string>
     <string name="action_unbookmark">移除書籤</string>
     <string name="action_move_to_note">移到其他筆記</string>
     <string name="action_full_screen">全螢幕</string>

@@ -710,6 +710,14 @@
     <string name="mic_needed">Para gravar, permita o microfone.</string>
     <string name="audio_failed">A gravação não pôde ser guardada.</string>
     <string name="audio_missing">O arquivo desta gravação sumiu.</string>
+    <string name="action_timer">Temporizador…</string>
+    <string name="timer_title">Temporizador</string>
+    <string name="timer_stopwatch">Cronômetro</string>
+    <string name="timer_minutes">Minutos</string>
+    <string name="timer_minutes_chip">%d min</string>
+    <string name="timer_start">Iniciar</string>
+    <string name="timer_done">O tempo acabou</string>
+    <string name="timer_close">Fechar o temporizador</string>
     <string name="action_unbookmark">Remover marcador</string>
     <string name="action_move_to_note">Mover para outra nota</string>
     <string name="action_full_screen">Tela cheia</string>

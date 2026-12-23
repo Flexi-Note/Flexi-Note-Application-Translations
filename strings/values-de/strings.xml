@@ -697,6 +697,14 @@
     <string name="mic_needed">Zum Aufnehmen das Mikrofon erlauben.</string>
     <string name="audio_failed">Die Aufnahme konnte nicht behalten werden.</string>
     <string name="audio_missing">Die Datei dieser Aufnahme ist weg.</string>
+    <string name="action_timer">Timer…</string>
+    <string name="timer_title">Timer</string>
+    <string name="timer_stopwatch">Stoppuhr</string>
+    <string name="timer_minutes">Minuten</string>
+    <string name="timer_minutes_chip">%d Min.</string>
+    <string name="timer_start">Starten</string>
+    <string name="timer_done">Die Zeit ist um</string>
+    <string name="timer_close">Timer schließen</string>
     <string name="action_unbookmark">Lesezeichen entfernen</string>
     <string name="action_move_to_note">In andere Notiz verschieben</string>
     <string name="action_full_screen">Vollbild</string>

@@ -697,6 +697,14 @@
     <string name="mic_needed">रिकॉर्ड करने के लिए माइक्रोफ़ोन की अनुमति दें।</string>
     <string name="audio_failed">रिकॉर्डिंग सहेजी नहीं जा सकी।</string>
     <string name="audio_missing">इस रिकॉर्डिंग की फ़ाइल नहीं रही।</string>
+    <string name="action_timer">टाइमर…</string>
+    <string name="timer_title">टाइमर</string>
+    <string name="timer_stopwatch">स्टॉपवॉच</string>
+    <string name="timer_minutes">मिनट</string>
+    <string name="timer_minutes_chip">%d मिनट</string>
+    <string name="timer_start">शुरू करें</string>
+    <string name="timer_done">समय समाप्त</string>
+    <string name="timer_close">टाइमर बंद करें</string>
     <string name="action_unbookmark">बुकमार्क हटाएं</string>
     <string name="action_move_to_note">दूसरे नोट में ले जाएं</string>
     <string name="action_full_screen">फ़ुल स्क्रीन</string>

@@ -723,6 +723,14 @@
     <string name="mic_needed">Aby nagrywać, zezwól na mikrofon.</string>
     <string name="audio_failed">Nie udało się zachować nagrania.</string>
     <string name="audio_missing">Plik tego nagrania zniknął.</string>
+    <string name="action_timer">Minutnik…</string>
+    <string name="timer_title">Minutnik</string>
+    <string name="timer_stopwatch">Stoper</string>
+    <string name="timer_minutes">Minuty</string>
+    <string name="timer_minutes_chip">%d min</string>
+    <string name="timer_start">Start</string>
+    <string name="timer_done">Czas minął</string>
+    <string name="timer_close">Zamknij minutnik</string>
     <string name="action_unbookmark">Usuń zakładkę</string>
     <string name="action_move_to_note">Przenieś do innej notatki</string>
     <string name="action_full_screen">Pełny ekran</string>

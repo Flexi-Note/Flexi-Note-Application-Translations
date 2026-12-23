@@ -684,6 +684,14 @@
     <string name="mic_needed">要录音，请允许使用麦克风。</string>
     <string name="audio_failed">无法保存录音。</string>
     <string name="audio_missing">此录音的文件已丢失。</string>
+    <string name="action_timer">计时器…</string>
+    <string name="timer_title">计时器</string>
+    <string name="timer_stopwatch">秒表</string>
+    <string name="timer_minutes">分钟</string>
+    <string name="timer_minutes_chip">%d 分钟</string>
+    <string name="timer_start">开始</string>
+    <string name="timer_done">时间到了</string>
+    <string name="timer_close">关闭计时器</string>
     <string name="action_unbookmark">移除书签</string>
     <string name="action_move_to_note">移到其他笔记</string>
     <string name="action_full_screen">全屏</string>

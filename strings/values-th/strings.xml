@@ -684,6 +684,14 @@
     <string name="mic_needed">หากต้องการบันทึกเสียง โปรดอนุญาตไมโครโฟน</string>
     <string name="audio_failed">ไม่สามารถเก็บการบันทึกได้</string>
     <string name="audio_missing">ไฟล์ของการบันทึกนี้หายไปแล้ว</string>
+    <string name="action_timer">ตัวจับเวลา…</string>
+    <string name="timer_title">ตัวจับเวลา</string>
+    <string name="timer_stopwatch">นาฬิกาจับเวลา</string>
+    <string name="timer_minutes">นาที</string>
+    <string name="timer_minutes_chip">%d นาที</string>
+    <string name="timer_start">เริ่ม</string>
+    <string name="timer_done">หมดเวลาแล้ว</string>
+    <string name="timer_close">ปิดตัวจับเวลา</string>
     <string name="action_unbookmark">นำบุ๊กมาร์กออก</string>
     <string name="action_move_to_note">ย้ายไปโน้ตอื่น</string>
     <string name="action_full_screen">เต็มหน้าจอ</string>
