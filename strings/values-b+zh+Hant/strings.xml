@@ -664,6 +664,8 @@
     <string name="graph_axes">座標軸</string>
     <string name="graph_grid">格線</string>
     <string name="graph_numbers">數字</string>
+    <string name="graph_parameters">參數</string>
+    <string name="graph_parameters_hint">x 和 y 以外的字母（如 a、k）是可用滑桿調整的數。</string>
     <string name="action_unbookmark">移除書籤</string>
     <string name="action_move_to_note">移到其他筆記</string>
     <string name="action_full_screen">全螢幕</string>

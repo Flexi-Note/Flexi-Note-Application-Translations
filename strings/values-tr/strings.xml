@@ -677,6 +677,8 @@
     <string name="graph_axes">Eksenler</string>
     <string name="graph_grid">Izgara</string>
     <string name="graph_numbers">Sayılar</string>
+    <string name="graph_parameters">Parametreler</string>
+    <string name="graph_parameters_hint">x ve y dışındaki bir harf, örneğin a ya da k, kaydırıcılı bir sayıdır.</string>
     <string name="action_unbookmark">Yer imini kaldır</string>
     <string name="action_move_to_note">Başka nota taşı</string>
     <string name="action_full_screen">Tam ekran</string>

@@ -664,6 +664,8 @@
     <string name="graph_axes">Sumbu</string>
     <string name="graph_grid">Kisi</string>
     <string name="graph_numbers">Angka</string>
+    <string name="graph_parameters">Parameter</string>
+    <string name="graph_parameters_hint">Huruf selain x dan y, seperti a atau k, adalah angka dengan penggeser.</string>
     <string name="action_unbookmark">Hapus bookmark</string>
     <string name="action_move_to_note">Pindahkan ke catatan lain</string>
     <string name="action_full_screen">Layar penuh</string>

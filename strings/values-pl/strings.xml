@@ -703,6 +703,8 @@
     <string name="graph_axes">Osie</string>
     <string name="graph_grid">Siatka</string>
     <string name="graph_numbers">Liczby</string>
+    <string name="graph_parameters">Parametry</string>
+    <string name="graph_parameters_hint">Litera inna niż x i y, na przykład a lub k, to liczba z suwakiem.</string>
     <string name="action_unbookmark">Usuń zakładkę</string>
     <string name="action_move_to_note">Przenieś do innej notatki</string>
     <string name="action_full_screen">Pełny ekran</string>

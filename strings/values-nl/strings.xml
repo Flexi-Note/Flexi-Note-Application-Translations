@@ -677,6 +677,8 @@
     <string name="graph_axes">Assen</string>
     <string name="graph_grid">Raster</string>
     <string name="graph_numbers">Getallen</string>
+    <string name="graph_parameters">Parameters</string>
+    <string name="graph_parameters_hint">Een andere letter dan x en y, zoals a of k, is een getal met een schuifregelaar.</string>
     <string name="action_unbookmark">Bladwijzer verwijderen</string>
     <string name="action_move_to_note">Naar een andere notitie verplaatsen</string>
     <string name="action_full_screen">Volledig scherm</string>

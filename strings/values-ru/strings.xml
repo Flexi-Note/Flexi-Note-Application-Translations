@@ -703,6 +703,8 @@
     <string name="graph_axes">Оси</string>
     <string name="graph_grid">Сетка</string>
     <string name="graph_numbers">Числа</string>
+    <string name="graph_parameters">Параметры</string>
+    <string name="graph_parameters_hint">Буква, кроме x и y, например a или k, — это число с ползунком.</string>
     <string name="action_unbookmark">Убрать закладку</string>
     <string name="action_move_to_note">Переместить в другую заметку</string>
     <string name="action_full_screen">Во весь экран</string>

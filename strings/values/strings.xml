@@ -700,6 +700,8 @@
     <string name="graph_axes">Axes</string>
     <string name="graph_grid">Grid</string>
     <string name="graph_numbers">Numbers</string>
+    <string name="graph_parameters">Parameters</string>
+    <string name="graph_parameters_hint">A letter other than x and y, such as a or k, is a number with a slider.</string>
     <string name="action_unbookmark">Remove bookmark</string>
     <string name="action_move_to_note">Move to another note</string>
     <string name="action_full_screen">Full screen</string>

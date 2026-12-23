@@ -669,6 +669,8 @@
     <string name="graph_axes">축</string>
     <string name="graph_grid">격자</string>
     <string name="graph_numbers">숫자</string>
+    <string name="graph_parameters">매개변수</string>
+    <string name="graph_parameters_hint">x와 y가 아닌 글자(a, k 등)는 슬라이더로 바꾸는 수가 됩니다.</string>
     <string name="action_unbookmark">책갈피 떼기</string>
     <string name="action_move_to_note">다른 노트로 옮기기</string>
     <string name="action_full_screen">전체 화면</string>

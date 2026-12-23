@@ -690,6 +690,8 @@
     <string name="graph_axes">Eixos</string>
     <string name="graph_grid">Grade</string>
     <string name="graph_numbers">Números</string>
+    <string name="graph_parameters">Parâmetros</string>
+    <string name="graph_parameters_hint">Uma letra diferente de x e y, como a ou k, é um número com controle deslizante.</string>
     <string name="action_unbookmark">Remover marcador</string>
     <string name="action_move_to_note">Mover para outra nota</string>
     <string name="action_full_screen">Tela cheia</string>

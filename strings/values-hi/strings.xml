@@ -677,6 +677,8 @@
     <string name="graph_axes">अक्ष</string>
     <string name="graph_grid">ग्रिड</string>
     <string name="graph_numbers">संख्याएं</string>
+    <string name="graph_parameters">पैरामीटर</string>
+    <string name="graph_parameters_hint">x और y के अलावा कोई अक्षर, जैसे a या k, स्लाइडर वाली संख्या है।</string>
     <string name="action_unbookmark">बुकमार्क हटाएं</string>
     <string name="action_move_to_note">दूसरे नोट में ले जाएं</string>
     <string name="action_full_screen">फ़ुल स्क्रीन</string>

@@ -677,6 +677,8 @@
     <string name="graph_axes">Achsen</string>
     <string name="graph_grid">Gitter</string>
     <string name="graph_numbers">Zahlen</string>
+    <string name="graph_parameters">Parameter</string>
+    <string name="graph_parameters_hint">Ein anderer Buchstabe als x und y, etwa a oder k, ist eine Zahl mit Schieberegler.</string>
     <string name="action_unbookmark">Lesezeichen entfernen</string>
     <string name="action_move_to_note">In andere Notiz verschieben</string>
     <string name="action_full_screen">Vollbild</string>

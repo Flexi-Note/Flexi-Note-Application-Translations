@@ -690,6 +690,8 @@
     <string name="graph_axes">Assi</string>
     <string name="graph_grid">Griglia</string>
     <string name="graph_numbers">Numeri</string>
+    <string name="graph_parameters">Parametri</string>
+    <string name="graph_parameters_hint">Una lettera diversa da x e y, come a o k, è un numero con un cursore.</string>
     <string name="action_unbookmark">Rimuovi segnalibro</string>
     <string name="action_move_to_note">Sposta in un\'altra nota</string>
     <string name="action_full_screen">Schermo intero</string>

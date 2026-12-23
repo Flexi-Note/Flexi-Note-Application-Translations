@@ -690,6 +690,8 @@
     <string name="graph_axes">Axes</string>
     <string name="graph_grid">Grille</string>
     <string name="graph_numbers">Nombres</string>
+    <string name="graph_parameters">Paramètres</string>
+    <string name="graph_parameters_hint">Une lettre autre que x et y, comme a ou k, est un nombre réglé par un curseur.</string>
     <string name="action_unbookmark">Retirer le marque-page</string>
     <string name="action_move_to_note">Déplacer vers une autre note</string>
     <string name="action_full_screen">Plein écran</string>

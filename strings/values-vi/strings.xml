@@ -664,6 +664,8 @@
     <string name="graph_axes">Trục</string>
     <string name="graph_grid">Lưới</string>
     <string name="graph_numbers">Số</string>
+    <string name="graph_parameters">Tham số</string>
+    <string name="graph_parameters_hint">Chữ cái khác x và y, như a hay k, là một số có thanh trượt.</string>
     <string name="action_unbookmark">Bỏ dấu trang</string>
     <string name="action_move_to_note">Chuyển sang ghi chú khác</string>
     <string name="action_full_screen">Toàn màn hình</string>

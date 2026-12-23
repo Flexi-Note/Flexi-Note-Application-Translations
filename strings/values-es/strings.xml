@@ -690,6 +690,8 @@
     <string name="graph_axes">Ejes</string>
     <string name="graph_grid">Cuadrícula</string>
     <string name="graph_numbers">Números</string>
+    <string name="graph_parameters">Parámetros</string>
+    <string name="graph_parameters_hint">Una letra distinta de x e y, como a o k, es un número con control deslizante.</string>
     <string name="action_unbookmark">Quitar marcador</string>
     <string name="action_move_to_note">Mover a otra nota</string>
     <string name="action_full_screen">Pantalla completa</string>

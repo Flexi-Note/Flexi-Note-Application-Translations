@@ -664,6 +664,8 @@
     <string name="graph_axes">แกน</string>
     <string name="graph_grid">ตาราง</string>
     <string name="graph_numbers">ตัวเลข</string>
+    <string name="graph_parameters">พารามิเตอร์</string>
+    <string name="graph_parameters_hint">ตัวอักษรอื่นนอกจาก x และ y เช่น a หรือ k เป็นตัวเลขที่ปรับด้วยแถบเลื่อน</string>
     <string name="action_unbookmark">นำบุ๊กมาร์กออก</string>
     <string name="action_move_to_note">ย้ายไปโน้ตอื่น</string>
     <string name="action_full_screen">เต็มหน้าจอ</string>

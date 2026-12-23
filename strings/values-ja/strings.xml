@@ -664,6 +664,8 @@
     <string name="graph_axes">軸</string>
     <string name="graph_grid">グリッド</string>
     <string name="graph_numbers">数値</string>
+    <string name="graph_parameters">パラメーター</string>
+    <string name="graph_parameters_hint">x と y 以外の文字（a、k など）はスライダーで変えられる数になります。</string>
     <string name="action_unbookmark">ブックマークを削除</string>
     <string name="action_move_to_note">別のノートに移動</string>
     <string name="action_full_screen">全画面</string>
