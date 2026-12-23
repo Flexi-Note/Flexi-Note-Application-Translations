@@ -216,6 +216,8 @@
     <string name="shape_diamond">ข้าวหลามตัด</string>
     <string name="pen_fountain">ปากกาหมึกซึม</string>
     <string name="pen_ballpoint">ปากกาลูกลื่น</string>
+    <string name="pen_dashed">เส้นประ</string>
+    <string name="pen_dotted">เส้นจุด</string>
     <string name="option_hold_to_shape">ค้างปากกาไว้ตอนจบเพื่อสร้างรูปร่าง</string>
     <string name="option_scribble_erases">ขีดฆ่าเพื่อลบ</string>
     <string name="pressure_title">แรงกดเปลี่ยนความหนามากแค่ไหน</string>

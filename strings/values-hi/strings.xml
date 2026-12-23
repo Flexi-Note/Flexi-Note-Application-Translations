@@ -221,6 +221,8 @@
     <string name="shape_diamond">हीरा</string>
     <string name="pen_fountain">फ़ाउंटेन पेन</string>
     <string name="pen_ballpoint">बॉलपॉइंट पेन</string>
+    <string name="pen_dashed">डैश रेखा</string>
+    <string name="pen_dotted">बिंदु रेखा</string>
     <string name="option_hold_to_shape">आकृति बनाने के लिए आखिर में रुकें</string>
     <string name="option_scribble_erases">घसीटकर मिटाएँ</string>
     <string name="pressure_title">दबाव से मोटाई कितनी बदले</string>

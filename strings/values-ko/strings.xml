@@ -218,6 +218,8 @@
     <string name="shape_diamond">마름모</string>
     <string name="pen_fountain">만년필</string>
     <string name="pen_ballpoint">볼펜</string>
+    <string name="pen_dashed">대시선</string>
+    <string name="pen_dotted">점선</string>
     <string name="option_hold_to_shape">멈추면 도형으로 바꾸기</string>
     <string name="option_scribble_erases">휘갈겨 지우기</string>
     <string name="pressure_title">누르는 힘에 따라 굵기가 변하는 정도</string>

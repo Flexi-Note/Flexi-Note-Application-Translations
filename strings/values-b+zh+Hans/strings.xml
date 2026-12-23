@@ -216,6 +216,8 @@
     <string name="shape_diamond">菱形</string>
     <string name="pen_fountain">钢笔</string>
     <string name="pen_ballpoint">圆珠笔</string>
+    <string name="pen_dashed">虚线</string>
+    <string name="pen_dotted">点线</string>
     <string name="option_hold_to_shape">末尾停顿即生成形状</string>
     <string name="option_scribble_erases">涂抹擦除</string>
     <string name="pressure_title">压力改变粗细的程度</string>

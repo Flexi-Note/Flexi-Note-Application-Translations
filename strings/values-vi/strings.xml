@@ -216,6 +216,8 @@
     <string name="shape_diamond">Hình thoi</string>
     <string name="pen_fountain">Bút máy</string>
     <string name="pen_ballpoint">Bút bi</string>
+    <string name="pen_dashed">Nét đứt</string>
+    <string name="pen_dotted">Nét chấm</string>
     <string name="option_hold_to_shape">Giữ bút ở cuối nét để tạo hình</string>
     <string name="option_scribble_erases">Gạch xóa để tẩy</string>
     <string name="pressure_title">Lực nhấn thay đổi độ dày bao nhiêu</string>

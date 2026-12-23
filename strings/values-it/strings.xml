@@ -226,6 +226,8 @@
     <string name="shape_diamond">Rombo</string>
     <string name="pen_fountain">Stilografica</string>
     <string name="pen_ballpoint">Penna a sfera</string>
+    <string name="pen_dashed">Tratteggiata</string>
+    <string name="pen_dotted">Punteggiata</string>
     <string name="option_hold_to_shape">Tieni fermo alla fine per creare una forma</string>
     <string name="option_scribble_erases">Scarabocchia per cancellare</string>
     <string name="pressure_title">Quanto la pressione cambia lo spessore</string>

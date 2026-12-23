@@ -226,6 +226,8 @@
     <string name="shape_diamond">Losange</string>
     <string name="pen_fountain">Stylo-plume</string>
     <string name="pen_ballpoint">Stylo-bille</string>
+    <string name="pen_dashed">Tirets</string>
+    <string name="pen_dotted">Pointillés</string>
     <string name="option_hold_to_shape">Maintenir à la fin pour créer une forme</string>
     <string name="option_scribble_erases">Gribouiller pour effacer</string>
     <string name="pressure_title">Combien la pression change l\'épaisseur</string>

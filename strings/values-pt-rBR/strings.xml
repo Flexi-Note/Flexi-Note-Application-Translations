@@ -226,6 +226,8 @@
     <string name="shape_diamond">Losango</string>
     <string name="pen_fountain">Caneta-tinteiro</string>
     <string name="pen_ballpoint">Caneta esferográfica</string>
+    <string name="pen_dashed">Linha tracejada</string>
+    <string name="pen_dotted">Linha pontilhada</string>
     <string name="option_hold_to_shape">Segurar no fim para criar uma forma</string>
     <string name="option_scribble_erases">Rabiscar para apagar</string>
     <string name="pressure_title">Quanto a pressão muda a espessura</string>

@@ -216,6 +216,8 @@
     <string name="shape_diamond">菱形</string>
     <string name="pen_fountain">鋼筆</string>
     <string name="pen_ballpoint">原子筆</string>
+    <string name="pen_dashed">虛線</string>
+    <string name="pen_dotted">點線</string>
     <string name="option_hold_to_shape">畫完停住即變成形狀</string>
     <string name="option_scribble_erases">塗抹擦除</string>
     <string name="pressure_title">壓力改變粗細的程度</string>

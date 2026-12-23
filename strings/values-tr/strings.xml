@@ -221,6 +221,8 @@
     <string name="shape_diamond">Eşkenar dörtgen</string>
     <string name="pen_fountain">Dolma kalem</string>
     <string name="pen_ballpoint">Tükenmez kalem</string>
+    <string name="pen_dashed">Kesik çizgi</string>
+    <string name="pen_dotted">Noktalı çizgi</string>
     <string name="option_hold_to_shape">Sonunda bekleyince şekle dönüştür</string>
     <string name="option_scribble_erases">Karalayarak sil</string>
     <string name="pressure_title">Basıncın kalınlığı ne kadar değiştirdiği</string>

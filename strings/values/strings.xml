@@ -233,6 +233,8 @@
     <string name="shape_diamond">Diamond</string>
     <string name="pen_fountain">Fountain pen</string>
     <string name="pen_ballpoint">Ballpoint pen</string>
+    <string name="pen_dashed">Dashed line</string>
+    <string name="pen_dotted">Dotted line</string>
     <string name="option_hold_to_shape">Hold at the end to make a shape</string>
     <string name="option_scribble_erases">Scribble over something to erase it</string>
     <string name="pressure_title">How much pressure changes the width</string>

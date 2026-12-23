@@ -231,6 +231,8 @@
     <string name="shape_diamond">Ромб</string>
     <string name="pen_fountain">Перьевая ручка</string>
     <string name="pen_ballpoint">Шариковая ручка</string>
+    <string name="pen_dashed">Штриховая</string>
+    <string name="pen_dotted">Пунктирная</string>
     <string name="option_hold_to_shape">Задержать стилус в конце штриха, чтобы получить фигуру</string>
     <string name="option_scribble_erases">Зачёркивание стирает</string>
     <string name="pressure_title">Насколько нажим меняет толщину</string>
