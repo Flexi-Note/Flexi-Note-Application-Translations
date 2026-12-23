@@ -146,6 +146,7 @@
     <string name="import_pdf">Nhập PDF</string>
     <string name="scan_document">Quét</string>
     <string name="scan_note_dated">Bản quét %1$s</string>
+    <string name="board_note_dated">Bảng trắng %1$s</string>
     <string name="scan_unavailable">Thiết bị này không quét được tài liệu.</string>
     <string name="importing">Đang nhập…</string>
     <string name="import_failed_title">Không nhập được PDF</string>
@@ -631,6 +632,7 @@
     <string name="format_letter">Letter</string>
     <string name="format_square">Vuông</string>
     <string name="format_wide">16:9</string>
+    <string name="format_board">Bảng trắng</string>
     <string name="paper_every_page">Áp dụng cho mọi trang</string>
     <string name="action_search_note">Tìm trong ghi chú</string>
     <string name="search_note_hint">Tìm trong ghi chú này</string>

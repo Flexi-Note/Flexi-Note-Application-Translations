@@ -151,6 +151,7 @@
     <string name="import_pdf">PDF importeren</string>
     <string name="scan_document">Scannen</string>
     <string name="scan_note_dated">Scan %1$s</string>
+    <string name="board_note_dated">Whiteboard %1$s</string>
     <string name="scan_unavailable">Dit apparaat kan geen documenten scannen.</string>
     <string name="importing">Importeren…</string>
     <string name="import_failed_title">De PDF kon niet worden geïmporteerd</string>
@@ -641,6 +642,7 @@
     <string name="format_letter">Letter</string>
     <string name="format_square">Vierkant</string>
     <string name="format_wide">16:9</string>
+    <string name="format_board">Whiteboard</string>
     <string name="paper_every_page">Op elke pagina toepassen</string>
     <string name="action_search_note">Zoeken in notitie</string>
     <string name="search_note_hint">Zoeken in deze notitie</string>

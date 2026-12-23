@@ -161,6 +161,7 @@
     <string name="import_pdf">Import PDF</string>
     <string name="scan_document">Scan</string>
     <string name="scan_note_dated">Scan %1$s</string>
+    <string name="board_note_dated">Whiteboard %1$s</string>
     <string name="scan_unavailable">This device cannot scan documents.</string>
     <string name="importing">Importing…</string>
     <string name="import_failed_title">The PDF could not be imported</string>
@@ -664,6 +665,7 @@
     <string name="format_letter">Letter</string>
     <string name="format_square">Square</string>
     <string name="format_wide">16:9</string>
+    <string name="format_board">Whiteboard</string>
     <string name="paper_every_page">Apply to every page</string>
     <string name="action_search_note">Find in note</string>
     <string name="search_note_hint">Find in this note</string>

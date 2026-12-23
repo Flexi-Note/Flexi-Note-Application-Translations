@@ -151,6 +151,7 @@
     <string name="import_pdf">PDF içe aktar</string>
     <string name="scan_document">Tara</string>
     <string name="scan_note_dated">Tarama %1$s</string>
+    <string name="board_note_dated">Beyaz tahta %1$s</string>
     <string name="scan_unavailable">Bu cihaz belge tarayamıyor.</string>
     <string name="importing">İçe aktarılıyor…</string>
     <string name="import_failed_title">PDF içe aktarılamadı</string>
@@ -641,6 +642,7 @@
     <string name="format_letter">Letter</string>
     <string name="format_square">Kare</string>
     <string name="format_wide">16:9</string>
+    <string name="format_board">Beyaz tahta</string>
     <string name="paper_every_page">Tüm sayfalara uygula</string>
     <string name="action_search_note">Notta bul</string>
     <string name="search_note_hint">Bu notta bul</string>

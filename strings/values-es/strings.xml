@@ -156,6 +156,7 @@
     <string name="import_pdf">Importar PDF</string>
     <string name="scan_document">Escanear</string>
     <string name="scan_note_dated">Escaneo %1$s</string>
+    <string name="board_note_dated">Pizarra %1$s</string>
     <string name="scan_unavailable">Este dispositivo no puede escanear documentos.</string>
     <string name="importing">Importando…</string>
     <string name="import_failed_title">No se pudo importar el PDF</string>
@@ -651,6 +652,7 @@
     <string name="format_letter">Carta</string>
     <string name="format_square">Cuadrado</string>
     <string name="format_wide">16:9</string>
+    <string name="format_board">Pizarra</string>
     <string name="paper_every_page">Aplicar a todas las páginas</string>
     <string name="action_search_note">Buscar en la nota</string>
     <string name="search_note_hint">Buscar en esta nota</string>

@@ -146,6 +146,7 @@
     <string name="import_pdf">导入 PDF</string>
     <string name="scan_document">扫描</string>
     <string name="scan_note_dated">扫描 %1$s</string>
+    <string name="board_note_dated">白板 %1$s</string>
     <string name="scan_unavailable">此设备无法扫描文档。</string>
     <string name="importing">正在导入…</string>
     <string name="import_failed_title">无法导入 PDF</string>
@@ -631,6 +632,7 @@
     <string name="format_letter">Letter</string>
     <string name="format_square">正方形</string>
     <string name="format_wide">16:9</string>
+    <string name="format_board">白板</string>
     <string name="paper_every_page">应用到所有页面</string>
     <string name="action_search_note">在笔记中查找</string>
     <string name="search_note_hint">在此笔记中查找</string>

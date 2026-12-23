@@ -161,6 +161,7 @@
     <string name="import_pdf">Импорт PDF</string>
     <string name="scan_document">Сканировать</string>
     <string name="scan_note_dated">Скан %1$s</string>
+    <string name="board_note_dated">Доска %1$s</string>
     <string name="scan_unavailable">Это устройство не может сканировать документы.</string>
     <string name="importing">Импорт…</string>
     <string name="import_failed_title">Не удалось импортировать PDF</string>
@@ -661,6 +662,7 @@
     <string name="format_letter">Letter</string>
     <string name="format_square">Квадрат</string>
     <string name="format_wide">16:9</string>
+    <string name="format_board">Доска</string>
     <string name="paper_every_page">Применить ко всем страницам</string>
     <string name="action_search_note">Найти в заметке</string>
     <string name="search_note_hint">Найти в этой заметке</string>

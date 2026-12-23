@@ -146,6 +146,7 @@
     <string name="import_pdf">PDF をインポート</string>
     <string name="scan_document">スキャン</string>
     <string name="scan_note_dated">スキャン %1$s</string>
+    <string name="board_note_dated">ホワイトボード %1$s</string>
     <string name="scan_unavailable">この端末では書類をスキャンできません。</string>
     <string name="importing">インポート中…</string>
     <string name="import_failed_title">PDF をインポートできませんでした</string>
@@ -631,6 +632,7 @@
     <string name="format_letter">レター</string>
     <string name="format_square">正方形</string>
     <string name="format_wide">16:9</string>
+    <string name="format_board">ホワイトボード</string>
     <string name="paper_every_page">すべてのページに適用</string>
     <string name="action_search_note">ノート内を検索</string>
     <string name="search_note_hint">このノート内を検索</string>

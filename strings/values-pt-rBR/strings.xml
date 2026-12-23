@@ -156,6 +156,7 @@
     <string name="import_pdf">Importar PDF</string>
     <string name="scan_document">Digitalizar</string>
     <string name="scan_note_dated">Digitalização %1$s</string>
+    <string name="board_note_dated">Quadro branco %1$s</string>
     <string name="scan_unavailable">Este dispositivo não pode digitalizar documentos.</string>
     <string name="importing">Importando…</string>
     <string name="import_failed_title">Não foi possível importar o PDF</string>
@@ -651,6 +652,7 @@
     <string name="format_letter">Carta</string>
     <string name="format_square">Quadrado</string>
     <string name="format_wide">16:9</string>
+    <string name="format_board">Quadro branco</string>
     <string name="paper_every_page">Aplicar a todas as páginas</string>
     <string name="action_search_note">Localizar na nota</string>
     <string name="search_note_hint">Localizar nesta nota</string>

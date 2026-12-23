@@ -156,6 +156,7 @@
     <string name="import_pdf">Importer un PDF</string>
     <string name="scan_document">Numériser</string>
     <string name="scan_note_dated">Numérisation %1$s</string>
+    <string name="board_note_dated">Tableau blanc %1$s</string>
     <string name="scan_unavailable">Cet appareil ne peut pas numériser de documents.</string>
     <string name="importing">Importation…</string>
     <string name="import_failed_title">Impossible d\'importer le PDF</string>
@@ -651,6 +652,7 @@
     <string name="format_letter">Lettre</string>
     <string name="format_square">Carré</string>
     <string name="format_wide">16:9</string>
+    <string name="format_board">Tableau blanc</string>
     <string name="paper_every_page">Appliquer à toutes les pages</string>
     <string name="action_search_note">Rechercher dans la note</string>
     <string name="search_note_hint">Rechercher dans cette note</string>

@@ -156,6 +156,7 @@
     <string name="import_pdf">Importa PDF</string>
     <string name="scan_document">Scansiona</string>
     <string name="scan_note_dated">Scansione %1$s</string>
+    <string name="board_note_dated">Lavagna %1$s</string>
     <string name="scan_unavailable">Questo dispositivo non può scansionare documenti.</string>
     <string name="importing">Importazione in corso…</string>
     <string name="import_failed_title">Impossibile importare il PDF</string>
@@ -651,6 +652,7 @@
     <string name="format_letter">Letter</string>
     <string name="format_square">Quadrato</string>
     <string name="format_wide">16:9</string>
+    <string name="format_board">Lavagna</string>
     <string name="paper_every_page">Applica a tutte le pagine</string>
     <string name="action_search_note">Trova nella nota</string>
     <string name="search_note_hint">Trova in questa nota</string>

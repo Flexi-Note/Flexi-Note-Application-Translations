@@ -146,6 +146,7 @@
     <string name="import_pdf">นำเข้า PDF</string>
     <string name="scan_document">สแกน</string>
     <string name="scan_note_dated">สแกน %1$s</string>
+    <string name="board_note_dated">ไวท์บอร์ด %1$s</string>
     <string name="scan_unavailable">อุปกรณ์นี้สแกนเอกสารไม่ได้</string>
     <string name="importing">กำลังนำเข้า…</string>
     <string name="import_failed_title">นำเข้า PDF ไม่ได้</string>
@@ -631,6 +632,7 @@
     <string name="format_letter">Letter</string>
     <string name="format_square">จัตุรัส</string>
     <string name="format_wide">16:9</string>
+    <string name="format_board">ไวท์บอร์ด</string>
     <string name="paper_every_page">ใช้กับทุกหน้า</string>
     <string name="action_search_note">ค้นหาในโน้ต</string>
     <string name="search_note_hint">ค้นหาในโน้ตนี้</string>

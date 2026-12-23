@@ -146,6 +146,7 @@
     <string name="import_pdf">Impor PDF</string>
     <string name="scan_document">Pindai</string>
     <string name="scan_note_dated">Pindaian %1$s</string>
+    <string name="board_note_dated">Papan tulis %1$s</string>
     <string name="scan_unavailable">Perangkat ini tidak dapat memindai dokumen.</string>
     <string name="importing">Mengimpor…</string>
     <string name="import_failed_title">PDF tidak dapat diimpor</string>
@@ -631,6 +632,7 @@
     <string name="format_letter">Letter</string>
     <string name="format_square">Persegi</string>
     <string name="format_wide">16:9</string>
+    <string name="format_board">Papan tulis</string>
     <string name="paper_every_page">Terapkan ke semua halaman</string>
     <string name="action_search_note">Cari di catatan</string>
     <string name="search_note_hint">Cari di catatan ini</string>

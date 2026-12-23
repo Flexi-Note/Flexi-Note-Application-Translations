@@ -161,6 +161,7 @@
     <string name="import_pdf">Importuj PDF</string>
     <string name="scan_document">Skanuj</string>
     <string name="scan_note_dated">Skan %1$s</string>
+    <string name="board_note_dated">Tablica %1$s</string>
     <string name="scan_unavailable">To urządzenie nie może skanować dokumentów.</string>
     <string name="importing">Importowanie…</string>
     <string name="import_failed_title">Nie udało się zaimportować pliku PDF</string>
@@ -661,6 +662,7 @@
     <string name="format_letter">Letter</string>
     <string name="format_square">Kwadrat</string>
     <string name="format_wide">16:9</string>
+    <string name="format_board">Tablica</string>
     <string name="paper_every_page">Zastosuj do każdej strony</string>
     <string name="action_search_note">Znajdź w notatce</string>
     <string name="search_note_hint">Znajdź w tej notatce</string>

@@ -147,6 +147,7 @@
     <string name="import_pdf">PDF 가져오기</string>
     <string name="scan_document">스캔</string>
     <string name="scan_note_dated">스캔 %1$s</string>
+    <string name="board_note_dated">화이트보드 %1$s</string>
     <string name="scan_unavailable">이 기기에서는 문서를 스캔할 수 없습니다.</string>
     <string name="importing">가져오는 중…</string>
     <string name="import_failed_title">PDF를 가져오지 못했습니다</string>
@@ -636,6 +637,7 @@
     <string name="format_letter">레터</string>
     <string name="format_square">정사각형</string>
     <string name="format_wide">16:9</string>
+    <string name="format_board">화이트보드</string>
     <string name="paper_every_page">모든 쪽에 적용</string>
     <string name="action_search_note">노트에서 찾기</string>
     <string name="search_note_hint">이 노트에서 찾기</string>
