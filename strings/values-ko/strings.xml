@@ -671,6 +671,14 @@
     <string name="graph_numbers">숫자</string>
     <string name="graph_parameters">매개변수</string>
     <string name="graph_parameters_hint">x와 y가 아닌 글자(a, k 등)는 슬라이더로 바꾸는 수가 됩니다.</string>
+    <string name="template_add">서식 추가</string>
+    <string name="template_not_readable">서식 파일이 아닙니다. PDF나 서식 JSON 파일이 필요합니다.</string>
+    <string name="template_missing">이 서식의 파일이 없어졌습니다.</string>
+    <string name="settings_templates">내 종이 서식</string>
+    <string name="templates_none">아직 없습니다. PDF나 서식 JSON 파일을 넣으면 서식이 됩니다.</string>
+    <string name="template_delete_title">이 서식을 삭제할까요?</string>
+    <string name="template_delete_desc">이 서식으로 만든 쪽은 그대로 남습니다.</string>
+    <string name="template_pdf_sheet">PDF 장</string>
     <string name="action_unbookmark">책갈피 떼기</string>
     <string name="action_move_to_note">다른 노트로 옮기기</string>
     <string name="action_full_screen">전체 화면</string>

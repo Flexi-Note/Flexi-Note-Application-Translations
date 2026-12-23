@@ -666,6 +666,14 @@
     <string name="graph_numbers">數字</string>
     <string name="graph_parameters">參數</string>
     <string name="graph_parameters_hint">x 和 y 以外的字母（如 a、k）是可用滑桿調整的數。</string>
+    <string name="template_add">新增範本</string>
+    <string name="template_not_readable">這不是範本檔案。需要 PDF 或範本 JSON 檔案。</string>
+    <string name="template_missing">此範本的檔案已遺失。</string>
+    <string name="settings_templates">我的紙張範本</string>
+    <string name="templates_none">尚無。放入 PDF 或範本 JSON 檔案即可成為範本。</string>
+    <string name="template_delete_title">要刪除此範本嗎？</string>
+    <string name="template_delete_desc">用它建立的頁面會保持原樣。</string>
+    <string name="template_pdf_sheet">PDF 頁</string>
     <string name="action_unbookmark">移除書籤</string>
     <string name="action_move_to_note">移到其他筆記</string>
     <string name="action_full_screen">全螢幕</string>

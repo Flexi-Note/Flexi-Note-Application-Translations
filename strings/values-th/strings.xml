@@ -666,6 +666,14 @@
     <string name="graph_numbers">ตัวเลข</string>
     <string name="graph_parameters">พารามิเตอร์</string>
     <string name="graph_parameters_hint">ตัวอักษรอื่นนอกจาก x และ y เช่น a หรือ k เป็นตัวเลขที่ปรับด้วยแถบเลื่อน</string>
+    <string name="template_add">เพิ่มเทมเพลต</string>
+    <string name="template_not_readable">ไฟล์นั้นไม่ใช่เทมเพลต ต้องเป็น PDF หรือไฟล์ JSON ของเทมเพลต</string>
+    <string name="template_missing">ไฟล์ของเทมเพลตนี้หายไปแล้ว</string>
+    <string name="settings_templates">เทมเพลตกระดาษของฉัน</string>
+    <string name="templates_none">ยังไม่มี PDF หรือไฟล์ JSON ของเทมเพลตจะกลายเป็นเทมเพลต</string>
+    <string name="template_delete_title">ลบเทมเพลตนี้หรือไม่</string>
+    <string name="template_delete_desc">หน้าที่สร้างด้วยเทมเพลตนี้จะคงอยู่ตามเดิม</string>
+    <string name="template_pdf_sheet">แผ่น PDF</string>
     <string name="action_unbookmark">นำบุ๊กมาร์กออก</string>
     <string name="action_move_to_note">ย้ายไปโน้ตอื่น</string>
     <string name="action_full_screen">เต็มหน้าจอ</string>

@@ -702,6 +702,14 @@
     <string name="graph_numbers">Numbers</string>
     <string name="graph_parameters">Parameters</string>
     <string name="graph_parameters_hint">A letter other than x and y, such as a or k, is a number with a slider.</string>
+    <string name="template_add">Add a template</string>
+    <string name="template_not_readable">That file is not a template. A PDF, or a JSON file of templates, is needed.</string>
+    <string name="template_missing">The file of this template is gone.</string>
+    <string name="settings_templates">My paper templates</string>
+    <string name="templates_none">None yet. A PDF, or a JSON file of templates, becomes one.</string>
+    <string name="template_delete_title">Delete this template?</string>
+    <string name="template_delete_desc">Pages made with it keep what they have.</string>
+    <string name="template_pdf_sheet">PDF sheet</string>
     <string name="action_unbookmark">Remove bookmark</string>
     <string name="action_move_to_note">Move to another note</string>
     <string name="action_full_screen">Full screen</string>

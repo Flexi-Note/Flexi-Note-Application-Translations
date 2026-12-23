@@ -666,6 +666,14 @@
     <string name="graph_numbers">Angka</string>
     <string name="graph_parameters">Parameter</string>
     <string name="graph_parameters_hint">Huruf selain x dan y, seperti a atau k, adalah angka dengan penggeser.</string>
+    <string name="template_add">Tambah templat</string>
+    <string name="template_not_readable">File itu bukan templat. Perlu PDF atau file JSON templat.</string>
+    <string name="template_missing">File templat ini sudah hilang.</string>
+    <string name="settings_templates">Templat kertas saya</string>
+    <string name="templates_none">Belum ada. PDF atau file JSON templat menjadi templat.</string>
+    <string name="template_delete_title">Hapus templat ini?</string>
+    <string name="template_delete_desc">Halaman yang dibuat dengannya tetap seperti adanya.</string>
+    <string name="template_pdf_sheet">Lembar PDF</string>
     <string name="action_unbookmark">Hapus bookmark</string>
     <string name="action_move_to_note">Pindahkan ke catatan lain</string>
     <string name="action_full_screen">Layar penuh</string>

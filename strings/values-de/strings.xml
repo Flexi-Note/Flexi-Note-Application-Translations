@@ -679,6 +679,14 @@
     <string name="graph_numbers">Zahlen</string>
     <string name="graph_parameters">Parameter</string>
     <string name="graph_parameters_hint">Ein anderer Buchstabe als x und y, etwa a oder k, ist eine Zahl mit Schieberegler.</string>
+    <string name="template_add">Vorlage hinzufügen</string>
+    <string name="template_not_readable">Diese Datei ist keine Vorlage. Es braucht ein PDF oder eine JSON-Datei mit Vorlagen.</string>
+    <string name="template_missing">Die Datei dieser Vorlage ist weg.</string>
+    <string name="settings_templates">Meine Papiervorlagen</string>
+    <string name="templates_none">Noch keine. Ein PDF oder eine JSON-Datei mit Vorlagen wird zu einer.</string>
+    <string name="template_delete_title">Diese Vorlage löschen?</string>
+    <string name="template_delete_desc">Damit erstellte Seiten behalten, was sie haben.</string>
+    <string name="template_pdf_sheet">PDF-Blatt</string>
     <string name="action_unbookmark">Lesezeichen entfernen</string>
     <string name="action_move_to_note">In andere Notiz verschieben</string>
     <string name="action_full_screen">Vollbild</string>

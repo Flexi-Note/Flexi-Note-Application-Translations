@@ -679,6 +679,14 @@
     <string name="graph_numbers">संख्याएं</string>
     <string name="graph_parameters">पैरामीटर</string>
     <string name="graph_parameters_hint">x और y के अलावा कोई अक्षर, जैसे a या k, स्लाइडर वाली संख्या है।</string>
+    <string name="template_add">टेम्पलेट जोड़ें</string>
+    <string name="template_not_readable">वह फ़ाइल टेम्पलेट नहीं है। PDF या टेम्पलेट की JSON फ़ाइल चाहिए।</string>
+    <string name="template_missing">इस टेम्पलेट की फ़ाइल नहीं रही।</string>
+    <string name="settings_templates">मेरे कागज़ टेम्पलेट</string>
+    <string name="templates_none">अभी कोई नहीं। PDF या टेम्पलेट की JSON फ़ाइल एक बन जाती है।</string>
+    <string name="template_delete_title">यह टेम्पलेट हटाएँ?</string>
+    <string name="template_delete_desc">इससे बने पन्ने जैसे हैं वैसे रहेंगे।</string>
+    <string name="template_pdf_sheet">PDF शीट</string>
     <string name="action_unbookmark">बुकमार्क हटाएं</string>
     <string name="action_move_to_note">दूसरे नोट में ले जाएं</string>
     <string name="action_full_screen">फ़ुल स्क्रीन</string>

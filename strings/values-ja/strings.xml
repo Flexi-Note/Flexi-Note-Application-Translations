@@ -666,6 +666,14 @@
     <string name="graph_numbers">数値</string>
     <string name="graph_parameters">パラメーター</string>
     <string name="graph_parameters_hint">x と y 以外の文字（a、k など）はスライダーで変えられる数になります。</string>
+    <string name="template_add">テンプレートを追加</string>
+    <string name="template_not_readable">テンプレートのファイルではありません。PDF か、テンプレートの JSON ファイルが必要です。</string>
+    <string name="template_missing">このテンプレートのファイルがなくなっています。</string>
+    <string name="settings_templates">マイ用紙テンプレート</string>
+    <string name="templates_none">まだありません。PDF か、テンプレートの JSON ファイルを入れるとテンプレートになります。</string>
+    <string name="template_delete_title">このテンプレートを削除しますか？</string>
+    <string name="template_delete_desc">これで作ったページはそのまま残ります。</string>
+    <string name="template_pdf_sheet">PDF シート</string>
     <string name="action_unbookmark">ブックマークを削除</string>
     <string name="action_move_to_note">別のノートに移動</string>
     <string name="action_full_screen">全画面</string>

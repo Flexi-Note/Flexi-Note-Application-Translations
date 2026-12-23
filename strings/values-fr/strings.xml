@@ -692,6 +692,14 @@
     <string name="graph_numbers">Nombres</string>
     <string name="graph_parameters">Paramètres</string>
     <string name="graph_parameters_hint">Une lettre autre que x et y, comme a ou k, est un nombre réglé par un curseur.</string>
+    <string name="template_add">Ajouter un modèle</string>
+    <string name="template_not_readable">Ce fichier n\'est pas un modèle. Il faut un PDF ou un fichier JSON de modèles.</string>
+    <string name="template_missing">Le fichier de ce modèle a disparu.</string>
+    <string name="settings_templates">Mes modèles de papier</string>
+    <string name="templates_none">Aucun pour l\'instant. Un PDF ou un fichier JSON de modèles en devient un.</string>
+    <string name="template_delete_title">Supprimer ce modèle ?</string>
+    <string name="template_delete_desc">Les pages faites avec gardent ce qu\'elles ont.</string>
+    <string name="template_pdf_sheet">Feuille PDF</string>
     <string name="action_unbookmark">Retirer le marque-page</string>
     <string name="action_move_to_note">Déplacer vers une autre note</string>
     <string name="action_full_screen">Plein écran</string>

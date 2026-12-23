@@ -705,6 +705,14 @@
     <string name="graph_numbers">Числа</string>
     <string name="graph_parameters">Параметры</string>
     <string name="graph_parameters_hint">Буква, кроме x и y, например a или k, — это число с ползунком.</string>
+    <string name="template_add">Добавить шаблон</string>
+    <string name="template_not_readable">Этот файл не шаблон. Нужен PDF или JSON-файл с шаблонами.</string>
+    <string name="template_missing">Файл этого шаблона пропал.</string>
+    <string name="settings_templates">Мои шаблоны бумаги</string>
+    <string name="templates_none">Пока нет. PDF или JSON-файл с шаблонами становится шаблоном.</string>
+    <string name="template_delete_title">Удалить этот шаблон?</string>
+    <string name="template_delete_desc">Страницы, сделанные с ним, остаются как есть.</string>
+    <string name="template_pdf_sheet">Лист PDF</string>
     <string name="action_unbookmark">Убрать закладку</string>
     <string name="action_move_to_note">Переместить в другую заметку</string>
     <string name="action_full_screen">Во весь экран</string>

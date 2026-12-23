@@ -679,6 +679,14 @@
     <string name="graph_numbers">Sayılar</string>
     <string name="graph_parameters">Parametreler</string>
     <string name="graph_parameters_hint">x ve y dışındaki bir harf, örneğin a ya da k, kaydırıcılı bir sayıdır.</string>
+    <string name="template_add">Şablon ekle</string>
+    <string name="template_not_readable">Bu dosya bir şablon değil. Bir PDF ya da şablonların JSON dosyası gerekir.</string>
+    <string name="template_missing">Bu şablonun dosyası yok olmuş.</string>
+    <string name="settings_templates">Kâğıt şablonlarım</string>
+    <string name="templates_none">Henüz yok. Bir PDF ya da şablonların JSON dosyası şablon olur.</string>
+    <string name="template_delete_title">Bu şablon silinsin mi?</string>
+    <string name="template_delete_desc">Onunla yapılan sayfalar olduğu gibi kalır.</string>
+    <string name="template_pdf_sheet">PDF sayfası</string>
     <string name="action_unbookmark">Yer imini kaldır</string>
     <string name="action_move_to_note">Başka nota taşı</string>
     <string name="action_full_screen">Tam ekran</string>

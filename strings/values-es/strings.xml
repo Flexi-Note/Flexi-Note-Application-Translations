@@ -692,6 +692,14 @@
     <string name="graph_numbers">Números</string>
     <string name="graph_parameters">Parámetros</string>
     <string name="graph_parameters_hint">Una letra distinta de x e y, como a o k, es un número con control deslizante.</string>
+    <string name="template_add">Añadir plantilla</string>
+    <string name="template_not_readable">Ese archivo no es una plantilla. Hace falta un PDF o un archivo JSON de plantillas.</string>
+    <string name="template_missing">El archivo de esta plantilla ya no está.</string>
+    <string name="settings_templates">Mis plantillas de papel</string>
+    <string name="templates_none">Aún no hay. Un PDF o un archivo JSON de plantillas se convierte en una.</string>
+    <string name="template_delete_title">¿Eliminar esta plantilla?</string>
+    <string name="template_delete_desc">Las páginas hechas con ella conservan lo que tienen.</string>
+    <string name="template_pdf_sheet">Hoja PDF</string>
     <string name="action_unbookmark">Quitar marcador</string>
     <string name="action_move_to_note">Mover a otra nota</string>
     <string name="action_full_screen">Pantalla completa</string>

@@ -679,6 +679,14 @@
     <string name="graph_numbers">Getallen</string>
     <string name="graph_parameters">Parameters</string>
     <string name="graph_parameters_hint">Een andere letter dan x en y, zoals a of k, is een getal met een schuifregelaar.</string>
+    <string name="template_add">Sjabloon toevoegen</string>
+    <string name="template_not_readable">Dat bestand is geen sjabloon. Er is een pdf of een JSON-bestand met sjablonen nodig.</string>
+    <string name="template_missing">Het bestand van dit sjabloon is weg.</string>
+    <string name="settings_templates">Mijn papiersjablonen</string>
+    <string name="templates_none">Nog geen. Een pdf of een JSON-bestand met sjablonen wordt er een.</string>
+    <string name="template_delete_title">Dit sjabloon verwijderen?</string>
+    <string name="template_delete_desc">Pagina\'s die ermee zijn gemaakt houden wat ze hebben.</string>
+    <string name="template_pdf_sheet">Pdf-blad</string>
     <string name="action_unbookmark">Bladwijzer verwijderen</string>
     <string name="action_move_to_note">Naar een andere notitie verplaatsen</string>
     <string name="action_full_screen">Volledig scherm</string>

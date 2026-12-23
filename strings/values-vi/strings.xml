@@ -666,6 +666,14 @@
     <string name="graph_numbers">Số</string>
     <string name="graph_parameters">Tham số</string>
     <string name="graph_parameters_hint">Chữ cái khác x và y, như a hay k, là một số có thanh trượt.</string>
+    <string name="template_add">Thêm mẫu</string>
+    <string name="template_not_readable">Tệp đó không phải là mẫu. Cần một PDF hoặc tệp JSON của các mẫu.</string>
+    <string name="template_missing">Tệp của mẫu này đã mất.</string>
+    <string name="settings_templates">Mẫu giấy của tôi</string>
+    <string name="templates_none">Chưa có. Một PDF hoặc tệp JSON của các mẫu sẽ trở thành mẫu.</string>
+    <string name="template_delete_title">Xóa mẫu này?</string>
+    <string name="template_delete_desc">Các trang đã tạo bằng mẫu này giữ nguyên.</string>
+    <string name="template_pdf_sheet">Trang PDF</string>
     <string name="action_unbookmark">Bỏ dấu trang</string>
     <string name="action_move_to_note">Chuyển sang ghi chú khác</string>
     <string name="action_full_screen">Toàn màn hình</string>

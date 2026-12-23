@@ -666,6 +666,14 @@
     <string name="graph_numbers">数字</string>
     <string name="graph_parameters">参数</string>
     <string name="graph_parameters_hint">x 和 y 以外的字母（如 a、k）是可用滑块调节的数。</string>
+    <string name="template_add">添加模板</string>
+    <string name="template_not_readable">这不是模板文件。需要 PDF 或模板 JSON 文件。</string>
+    <string name="template_missing">此模板的文件已丢失。</string>
+    <string name="settings_templates">我的纸张模板</string>
+    <string name="templates_none">尚无。放入 PDF 或模板 JSON 文件即可成为模板。</string>
+    <string name="template_delete_title">要删除此模板吗？</string>
+    <string name="template_delete_desc">用它创建的页面会保持原样。</string>
+    <string name="template_pdf_sheet">PDF 页</string>
     <string name="action_unbookmark">移除书签</string>
     <string name="action_move_to_note">移到其他笔记</string>
     <string name="action_full_screen">全屏</string>

@@ -705,6 +705,14 @@
     <string name="graph_numbers">Liczby</string>
     <string name="graph_parameters">Parametry</string>
     <string name="graph_parameters_hint">Litera inna niż x i y, na przykład a lub k, to liczba z suwakiem.</string>
+    <string name="template_add">Dodaj szablon</string>
+    <string name="template_not_readable">Ten plik nie jest szablonem. Potrzebny jest PDF lub plik JSON z szablonami.</string>
+    <string name="template_missing">Plik tego szablonu zniknął.</string>
+    <string name="settings_templates">Moje szablony papieru</string>
+    <string name="templates_none">Jeszcze żadnych. PDF lub plik JSON z szablonami staje się szablonem.</string>
+    <string name="template_delete_title">Usunąć ten szablon?</string>
+    <string name="template_delete_desc">Strony zrobione z jego użyciem zostają takie, jakie są.</string>
+    <string name="template_pdf_sheet">Arkusz PDF</string>
     <string name="action_unbookmark">Usuń zakładkę</string>
     <string name="action_move_to_note">Przenieś do innej notatki</string>
     <string name="action_full_screen">Pełny ekran</string>

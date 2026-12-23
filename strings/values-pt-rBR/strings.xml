@@ -692,6 +692,14 @@
     <string name="graph_numbers">Números</string>
     <string name="graph_parameters">Parâmetros</string>
     <string name="graph_parameters_hint">Uma letra diferente de x e y, como a ou k, é um número com controle deslizante.</string>
+    <string name="template_add">Adicionar modelo</string>
+    <string name="template_not_readable">Esse arquivo não é um modelo. É preciso um PDF ou um arquivo JSON de modelos.</string>
+    <string name="template_missing">O arquivo deste modelo sumiu.</string>
+    <string name="settings_templates">Meus modelos de papel</string>
+    <string name="templates_none">Nenhum ainda. Um PDF ou um arquivo JSON de modelos vira um.</string>
+    <string name="template_delete_title">Excluir este modelo?</string>
+    <string name="template_delete_desc">As páginas feitas com ele ficam como estão.</string>
+    <string name="template_pdf_sheet">Folha PDF</string>
     <string name="action_unbookmark">Remover marcador</string>
     <string name="action_move_to_note">Mover para outra nota</string>
     <string name="action_full_screen">Tela cheia</string>
