@@ -228,6 +228,10 @@
     <string name="pen_ballpoint">Caneta esferográfica</string>
     <string name="option_hold_to_shape">Segurar no fim para criar uma forma</string>
     <string name="option_scribble_erases">Rabiscar para apagar</string>
+    <string name="pressure_title">Quanto a pressão muda a espessura</string>
+    <string name="pressure_soft">Pouco</string>
+    <string name="pressure_medium">Médio</string>
+    <string name="pressure_firm">Muito</string>
     <string name="option_straight_highlights">Traçar linhas retas</string>
     <string name="highlight_free">À mão livre</string>
     <string name="highlight_straight">Reta</string>

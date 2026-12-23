@@ -218,6 +218,10 @@
     <string name="pen_ballpoint">原子筆</string>
     <string name="option_hold_to_shape">畫完停住即變成形狀</string>
     <string name="option_scribble_erases">塗抹擦除</string>
+    <string name="pressure_title">壓力改變粗細的程度</string>
+    <string name="pressure_soft">輕微</string>
+    <string name="pressure_medium">中等</string>
+    <string name="pressure_firm">明顯</string>
     <string name="option_straight_highlights">畫成直線</string>
     <string name="highlight_free">隨手畫</string>
     <string name="highlight_straight">畫直線</string>

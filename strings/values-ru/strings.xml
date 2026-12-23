@@ -233,6 +233,10 @@
     <string name="pen_ballpoint">Шариковая ручка</string>
     <string name="option_hold_to_shape">Задержать стилус в конце штриха, чтобы получить фигуру</string>
     <string name="option_scribble_erases">Зачёркивание стирает</string>
+    <string name="pressure_title">Насколько нажим меняет толщину</string>
+    <string name="pressure_soft">Немного</string>
+    <string name="pressure_medium">Средне</string>
+    <string name="pressure_firm">Сильно</string>
     <string name="option_straight_highlights">Рисовать прямые линии</string>
     <string name="highlight_free">От руки</string>
     <string name="highlight_straight">Прямо</string>

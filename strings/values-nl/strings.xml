@@ -223,6 +223,10 @@
     <string name="pen_ballpoint">Balpen</string>
     <string name="option_hold_to_shape">Aan het eind stilhouden voor een vorm</string>
     <string name="option_scribble_erases">Krassen om te wissen</string>
+    <string name="pressure_title">Hoeveel de druk de dikte verandert</string>
+    <string name="pressure_soft">Weinig</string>
+    <string name="pressure_medium">Gemiddeld</string>
+    <string name="pressure_firm">Veel</string>
     <string name="option_straight_highlights">Rechte lijnen tekenen</string>
     <string name="highlight_free">Uit de hand</string>
     <string name="highlight_straight">Recht</string>

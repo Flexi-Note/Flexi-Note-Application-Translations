@@ -235,6 +235,10 @@
     <string name="pen_ballpoint">Ballpoint pen</string>
     <string name="option_hold_to_shape">Hold at the end to make a shape</string>
     <string name="option_scribble_erases">Scribble over something to erase it</string>
+    <string name="pressure_title">How much pressure changes the width</string>
+    <string name="pressure_soft">A little</string>
+    <string name="pressure_medium">Medium</string>
+    <string name="pressure_firm">A lot</string>
     <string name="option_straight_highlights">Draw straight lines</string>
     <!-- The two choices of the highlighter's panel, as short names under pictures: a line as the hand draws it, or a straight one. -->
     <string name="highlight_free">By hand</string>

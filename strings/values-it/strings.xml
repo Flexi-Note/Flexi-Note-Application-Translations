@@ -228,6 +228,10 @@
     <string name="pen_ballpoint">Penna a sfera</string>
     <string name="option_hold_to_shape">Tieni fermo alla fine per creare una forma</string>
     <string name="option_scribble_erases">Scarabocchia per cancellare</string>
+    <string name="pressure_title">Quanto la pressione cambia lo spessore</string>
+    <string name="pressure_soft">Poco</string>
+    <string name="pressure_medium">Medio</string>
+    <string name="pressure_firm">Molto</string>
     <string name="option_straight_highlights">Traccia linee dritte</string>
     <string name="highlight_free">A mano libera</string>
     <string name="highlight_straight">Dritta</string>

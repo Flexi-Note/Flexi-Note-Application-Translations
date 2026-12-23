@@ -223,6 +223,10 @@
     <string name="pen_ballpoint">Kugelschreiber</string>
     <string name="option_hold_to_shape">Am Ende halten, um eine Form zu erzeugen</string>
     <string name="option_scribble_erases">Durchkritzeln löscht</string>
+    <string name="pressure_title">Wie stark der Druck die Breite ändert</string>
+    <string name="pressure_soft">Wenig</string>
+    <string name="pressure_medium">Mittel</string>
+    <string name="pressure_firm">Stark</string>
     <string name="option_straight_highlights">Gerade Linien zeichnen</string>
     <string name="highlight_free">Freihand</string>
     <string name="highlight_straight">Gerade</string>
