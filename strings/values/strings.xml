@@ -366,9 +366,13 @@
     <string name="settings_show_dates">Show dates in the library</string>
     <!-- The line under the switch for dates in the library. -->
     <string name="settings_show_dates_desc">When each note was last changed, under its name.</string>
-    <string name="settings_back_to_library">Back goes to the library</string>
-    <string name="settings_back_to_library_desc">From a note or the AI, Back and the arrow at the top left show the library, not the tab looked at before. From the library, Back leaves the app.</string>
     <string name="settings_full_screen_desc">While a note is open, the clock and the buttons at the edges of the screen are put away. A swipe from the edge brings them back for a moment.</string>
+    <string name="settings_back_goes">Back in a note</string>
+    <string name="back_goes_close_library">Closes the tab and shows the library</string>
+    <string name="back_goes_close_previous">Closes the tab and shows the tab looked at before</string>
+    <string name="back_goes_keep_library">Keeps the tab open and shows the library</string>
+    <string name="settings_kept_tabs">Note tabs kept ready</string>
+    <string name="settings_kept_tabs_desc">Tabs that are not shown keep their note loaded, so switching to them is instant. More tabs take more memory.</string>
     <string name="settings_customize_toolbar_desc">Which tools are on the toolbar, and in what order.</string>
     <string name="settings_side_notes">Show notes in the side list</string>
     <!-- The line under the switch for notes in the side list. -->

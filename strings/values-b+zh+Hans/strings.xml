@@ -342,9 +342,13 @@
     <string name="settings_library_root">笔记库布局</string>
     <string name="settings_show_dates">在笔记库中显示日期</string>
     <string name="settings_show_dates_desc">在笔记名称下方显示最后修改时间。</string>
-    <string name="settings_back_to_library">返回时回到资料库</string>
-    <string name="settings_back_to_library_desc">在笔记或 AI 中按返回或左上角的箭头时，显示资料库而不是之前查看的标签页。在资料库中按返回则退出应用。</string>
     <string name="settings_full_screen_desc">打开笔记时隐藏屏幕边缘的时钟和按钮。从边缘滑动可暂时显示。</string>
+    <string name="settings_back_goes">笔记中的“返回”</string>
+    <string name="back_goes_close_library">关闭标签页并显示笔记库</string>
+    <string name="back_goes_close_previous">关闭标签页并显示之前查看的标签页</string>
+    <string name="back_goes_keep_library">保留标签页并显示笔记库</string>
+    <string name="settings_kept_tabs">保持就绪的笔记标签页</string>
+    <string name="settings_kept_tabs_desc">未显示的标签页也保持笔记已加载，切换过去时立即打开。标签页越多，占用内存越多。</string>
     <string name="settings_customize_toolbar_desc">决定工具栏上放哪些工具以及顺序。</string>
     <string name="settings_side_notes">在侧边列表中显示笔记</string>
     <string name="settings_side_notes_desc">左侧列表中在文件夹下方也显示笔记。</string>

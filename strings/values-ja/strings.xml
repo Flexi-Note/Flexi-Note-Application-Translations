@@ -342,9 +342,13 @@
     <string name="settings_library_root">ライブラリの表示</string>
     <string name="settings_show_dates">ライブラリに日付を表示</string>
     <string name="settings_show_dates_desc">ノート名の下に、最後に変更した日時を表示します。</string>
-    <string name="settings_back_to_library">戻るでライブラリへ</string>
-    <string name="settings_back_to_library_desc">ノートやAIで戻るか左上の矢印を押すと、前に見ていたタブではなくライブラリを表示します。ライブラリで戻るとアプリを終了します。</string>
     <string name="settings_full_screen_desc">ノートを開いている間、画面の端の時計やボタンを隠します。端からスワイプすると一時的に戻ります。</string>
+    <string name="settings_back_goes">ノートでの「戻る」</string>
+    <string name="back_goes_close_library">タブを閉じてライブラリを表示</string>
+    <string name="back_goes_close_previous">タブを閉じて前に見ていたタブを表示</string>
+    <string name="back_goes_keep_library">タブを開いたままライブラリを表示</string>
+    <string name="settings_kept_tabs">準備しておくノートタブ</string>
+    <string name="settings_kept_tabs_desc">表示していないタブもノートを読み込んだままにし、切り替えるとすぐ開きます。多いほどメモリを使います。</string>
     <string name="settings_customize_toolbar_desc">ツールバーに置くツールとその順序を決めます。</string>
     <string name="settings_side_notes">サイドリストにノートも表示</string>
     <string name="settings_side_notes_desc">左の一覧に、フォルダーの下にノートも表示します。</string>

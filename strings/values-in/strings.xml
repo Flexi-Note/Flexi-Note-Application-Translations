@@ -342,9 +342,13 @@
     <string name="settings_library_root">Tata letak perpustakaan</string>
     <string name="settings_show_dates">Tampilkan tanggal di perpustakaan</string>
     <string name="settings_show_dates_desc">Di bawah nama setiap catatan, kapan terakhir diubah.</string>
-    <string name="settings_back_to_library">Kembali menuju perpustakaan</string>
-    <string name="settings_back_to_library_desc">Di catatan atau AI, Kembali dan panah di kiri atas menampilkan perpustakaan, bukan tab yang dilihat sebelumnya. Di perpustakaan, Kembali keluar dari aplikasi.</string>
     <string name="settings_full_screen_desc">Selama catatan terbuka, jam dan tombol di tepi layar disembunyikan. Usap dari tepi untuk memunculkannya sebentar.</string>
+    <string name="settings_back_goes">Kembali di catatan</string>
+    <string name="back_goes_close_library">Menutup tab dan menampilkan perpustakaan</string>
+    <string name="back_goes_close_previous">Menutup tab dan menampilkan tab yang dilihat sebelumnya</string>
+    <string name="back_goes_keep_library">Membiarkan tab terbuka dan menampilkan perpustakaan</string>
+    <string name="settings_kept_tabs">Tab catatan yang disiapkan</string>
+    <string name="settings_kept_tabs_desc">Tab yang tidak ditampilkan tetap memuat catatannya, sehingga berpindah ke sana langsung. Makin banyak tab, makin banyak memori.</string>
     <string name="settings_customize_toolbar_desc">Alat mana yang ada di bilah alat, dan urutannya.</string>
     <string name="settings_side_notes">Tampilkan catatan di daftar samping</string>
     <string name="settings_side_notes_desc">Catatan tampil di daftar kiri di bawah folder, bukan hanya di kisi.</string>

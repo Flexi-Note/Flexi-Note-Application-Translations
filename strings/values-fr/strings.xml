@@ -354,9 +354,13 @@
     <string name="settings_library_root">Disposition de la bibliothèque</string>
     <string name="settings_show_dates">Afficher les dates dans la bibliothèque</string>
     <string name="settings_show_dates_desc">Sous le nom de chaque note, la date de sa dernière modification.</string>
-    <string name="settings_back_to_library">Retour mène à la bibliothèque</string>
-    <string name="settings_back_to_library_desc">Dans une note ou l\'IA, Retour et la flèche en haut à gauche affichent la bibliothèque, pas l\'onglet vu avant. Dans la bibliothèque, Retour quitte l\'application.</string>
     <string name="settings_full_screen_desc">Tant qu\'une note est ouverte, l\'horloge et les boutons au bord de l\'écran sont masqués. Un balayage depuis le bord les ramène un instant.</string>
+    <string name="settings_back_goes">Retour dans une note</string>
+    <string name="back_goes_close_library">Ferme l\'onglet et affiche la bibliothèque</string>
+    <string name="back_goes_close_previous">Ferme l\'onglet et affiche l\'onglet consulté avant</string>
+    <string name="back_goes_keep_library">Garde l\'onglet ouvert et affiche la bibliothèque</string>
+    <string name="settings_kept_tabs">Onglets de notes gardés prêts</string>
+    <string name="settings_kept_tabs_desc">Les onglets non affichés gardent leur note chargée : y passer est immédiat. Plus d\'onglets prennent plus de mémoire.</string>
     <string name="settings_customize_toolbar_desc">Quels outils sont dans la barre d\'outils, et dans quel ordre.</string>
     <string name="settings_side_notes">Afficher les notes dans la liste latérale</string>
     <string name="settings_side_notes_desc">Les notes figurent dans la liste de gauche, sous les dossiers, et pas seulement dans la grille.</string>

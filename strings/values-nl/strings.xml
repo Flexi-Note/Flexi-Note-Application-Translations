@@ -348,9 +348,13 @@
     <string name="settings_library_root">Indeling van de bibliotheek</string>
     <string name="settings_show_dates">Datums tonen in de bibliotheek</string>
     <string name="settings_show_dates_desc">Onder de naam van elke notitie, wanneer die voor het laatst is gewijzigd.</string>
-    <string name="settings_back_to_library">Terug gaat naar de bibliotheek</string>
-    <string name="settings_back_to_library_desc">In een notitie of de AI tonen Terug en de pijl linksboven de bibliotheek, niet het eerder bekeken tabblad. In de bibliotheek verlaat Terug de app.</string>
     <string name="settings_full_screen_desc">Zolang een notitie open is, zijn de klok en de knoppen aan de rand van het scherm verborgen. Vegen vanaf de rand haalt ze even terug.</string>
+    <string name="settings_back_goes">Terug in een notitie</string>
+    <string name="back_goes_close_library">Sluit het tabblad en toont de bibliotheek</string>
+    <string name="back_goes_close_previous">Sluit het tabblad en toont het eerder bekeken tabblad</string>
+    <string name="back_goes_keep_library">Laat het tabblad open en toont de bibliotheek</string>
+    <string name="settings_kept_tabs">Notitietabbladen die klaarstaan</string>
+    <string name="settings_kept_tabs_desc">Tabbladen die niet getoond worden houden hun notitie geladen, zodat overschakelen meteen gaat. Meer tabbladen kosten meer geheugen.</string>
     <string name="settings_customize_toolbar_desc">Welke gereedschappen op de werkbalk staan, en in welke volgorde.</string>
     <string name="settings_side_notes">Notities tonen in de zijlijst</string>
     <string name="settings_side_notes_desc">Notities staan links in de lijst onder de mappen, niet alleen in het raster.</string>

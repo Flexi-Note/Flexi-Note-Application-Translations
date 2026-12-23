@@ -354,9 +354,13 @@
     <string name="settings_library_root">Diseño de la biblioteca</string>
     <string name="settings_show_dates">Mostrar fechas en la biblioteca</string>
     <string name="settings_show_dates_desc">Debajo del nombre de cada nota, cuándo se cambió por última vez.</string>
-    <string name="settings_back_to_library">Atrás lleva a la biblioteca</string>
-    <string name="settings_back_to_library_desc">En una nota o en la IA, Atrás y la flecha de arriba a la izquierda muestran la biblioteca, no la pestaña vista antes. En la biblioteca, Atrás sale de la app.</string>
     <string name="settings_full_screen_desc">Mientras una nota está abierta se ocultan el reloj y los botones de los bordes de la pantalla. Deslizar desde el borde los trae un momento.</string>
+    <string name="settings_back_goes">Atrás en una nota</string>
+    <string name="back_goes_close_library">Cierra la pestaña y muestra la biblioteca</string>
+    <string name="back_goes_close_previous">Cierra la pestaña y muestra la pestaña vista antes</string>
+    <string name="back_goes_keep_library">Deja la pestaña abierta y muestra la biblioteca</string>
+    <string name="settings_kept_tabs">Pestañas de notas listas</string>
+    <string name="settings_kept_tabs_desc">Las pestañas que no se ven mantienen su nota cargada, así que cambiar a ellas es inmediato. Más pestañas usan más memoria.</string>
     <string name="settings_customize_toolbar_desc">Qué herramientas están en la barra y en qué orden.</string>
     <string name="settings_side_notes">Mostrar notas en la lista lateral</string>
     <string name="settings_side_notes_desc">Las notas aparecen en la lista de la izquierda, bajo las carpetas, no solo en la cuadrícula.</string>

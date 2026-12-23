@@ -344,9 +344,13 @@
     <string name="settings_library_root">서재 표시 방식</string>
     <string name="settings_show_dates">서재에 날짜 보이기</string>
     <string name="settings_show_dates_desc">노트 이름 아래에 마지막으로 고친 때를 보여 줍니다.</string>
-    <string name="settings_back_to_library">뒤로 가면 서재로</string>
-    <string name="settings_back_to_library_desc">노트나 AI에서 뒤로 가기와 왼쪽 위 화살표를 누르면 전에 보던 탭이 아니라 서재를 보여 줍니다. 서재에서 뒤로 가면 앱을 나갑니다.</string>
     <string name="settings_full_screen_desc">노트를 보는 동안 화면 가장자리의 시계와 버튼을 숨깁니다. 가장자리에서 쓸어 넘기면 잠시 다시 나옵니다.</string>
+    <string name="settings_back_goes">노트에서 뒤로 가기</string>
+    <string name="back_goes_close_library">탭을 닫고 서재를 보여 줍니다</string>
+    <string name="back_goes_close_previous">탭을 닫고 전에 보던 탭을 보여 줍니다</string>
+    <string name="back_goes_keep_library">탭을 열어 둔 채 서재를 보여 줍니다</string>
+    <string name="settings_kept_tabs">준비해 두는 노트 탭</string>
+    <string name="settings_kept_tabs_desc">보이지 않는 탭도 노트를 읽어 둔 채로 두어, 그 탭으로 가면 바로 열립니다. 많을수록 메모리를 더 씁니다.</string>
     <string name="settings_customize_toolbar_desc">도구 모음에 어떤 도구를 어떤 순서로 둘지 정합니다.</string>
     <string name="settings_side_notes">왼쪽 목록에 노트도 보이기</string>
     <string name="settings_side_notes_desc">왼쪽 목록에 폴더 아래로 노트도 보여 줍니다.</string>

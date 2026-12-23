@@ -342,9 +342,13 @@
     <string name="settings_library_root">書庫版面</string>
     <string name="settings_show_dates">在書庫顯示日期</string>
     <string name="settings_show_dates_desc">在筆記名稱下方顯示最後修改時間。</string>
-    <string name="settings_back_to_library">返回時回到資料庫</string>
-    <string name="settings_back_to_library_desc">在筆記或 AI 中按返回或左上角的箭頭時，顯示資料庫而不是先前檢視的分頁。在資料庫中按返回則離開應用程式。</string>
     <string name="settings_full_screen_desc">開啟筆記時隱藏螢幕邊緣的時鐘和按鈕。從邊緣滑動可暫時顯示。</string>
+    <string name="settings_back_goes">筆記中的「返回」</string>
+    <string name="back_goes_close_library">關閉分頁並顯示書庫</string>
+    <string name="back_goes_close_previous">關閉分頁並顯示先前檢視的分頁</string>
+    <string name="back_goes_keep_library">保留分頁並顯示書庫</string>
+    <string name="settings_kept_tabs">保持就緒的筆記分頁</string>
+    <string name="settings_kept_tabs_desc">未顯示的分頁也保持筆記已載入，切換過去時立即開啟。分頁越多，佔用記憶體越多。</string>
     <string name="settings_customize_toolbar_desc">決定工具列上放哪些工具以及順序。</string>
     <string name="settings_side_notes">在側邊清單顯示筆記</string>
     <string name="settings_side_notes_desc">左側清單中在資料夾下方也顯示筆記。</string>

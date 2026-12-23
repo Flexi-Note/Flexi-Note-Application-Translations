@@ -348,9 +348,13 @@
     <string name="settings_library_root">Kitaplık düzeni</string>
     <string name="settings_show_dates">Kitaplıkta tarihleri göster</string>
     <string name="settings_show_dates_desc">Her notun adının altında en son ne zaman değiştirildiği.</string>
-    <string name="settings_back_to_library">Geri kitaplığa götürür</string>
-    <string name="settings_back_to_library_desc">Bir notta ya da yapay zekâda Geri ve sol üstteki ok, önce bakılan sekmeyi değil kitaplığı gösterir. Kitaplıkta Geri uygulamadan çıkar.</string>
     <string name="settings_full_screen_desc">Bir not açıkken ekranın kenarlarındaki saat ve düğmeler gizlenir. Kenardan kaydırmak onları bir an geri getirir.</string>
+    <string name="settings_back_goes">Notta geri</string>
+    <string name="back_goes_close_library">Sekmeyi kapatır ve kitaplığı gösterir</string>
+    <string name="back_goes_close_previous">Sekmeyi kapatır ve önce bakılan sekmeyi gösterir</string>
+    <string name="back_goes_keep_library">Sekmeyi açık bırakır ve kitaplığı gösterir</string>
+    <string name="settings_kept_tabs">Hazır tutulan not sekmeleri</string>
+    <string name="settings_kept_tabs_desc">Gösterilmeyen sekmeler notunu yüklü tutar, böylece onlara geçiş anında olur. Daha çok sekme daha çok bellek kullanır.</string>
     <string name="settings_customize_toolbar_desc">Araç çubuğunda hangi araçların hangi sırada olduğu.</string>
     <string name="settings_side_notes">Yan listede notları göster</string>
     <string name="settings_side_notes_desc">Notlar yalnızca ızgarada değil, soldaki listede klasörlerin altında da görünür.</string>
