@@ -214,6 +214,12 @@
     <string name="tool_tape">Ruban cache</string>
     <string name="sticky_show_all">Tout afficher sur cette page</string>
     <string name="sticky_hide_all">Tout recouvrir sur cette page</string>
+    <string name="tape_plain">Uni</string>
+    <string name="tape_dots">Pois</string>
+    <string name="tape_triangles">Triangles</string>
+    <string name="tape_stripes">Rayures</string>
+    <string name="tape_xoxo">XOXO</string>
+    <string name="tape_checks">Carreaux</string>
     <string name="layers_title">Calques</string>
     <string name="layer_default_name">Calque %1$d</string>
     <string name="layer_add">Ajouter un calque</string>

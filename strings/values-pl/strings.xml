@@ -220,6 +220,12 @@
     <string name="tool_tape">Taśma zakrywająca</string>
     <string name="sticky_show_all">Pokaż wszystkie na tej stronie</string>
     <string name="sticky_hide_all">Zakryj wszystkie na tej stronie</string>
+    <string name="tape_plain">Gładka</string>
+    <string name="tape_dots">Kropki</string>
+    <string name="tape_triangles">Trójkąty</string>
+    <string name="tape_stripes">Paski</string>
+    <string name="tape_xoxo">XOXO</string>
+    <string name="tape_checks">Kratka</string>
     <string name="layers_title">Warstwy</string>
     <string name="layer_default_name">Warstwa %1$d</string>
     <string name="layer_add">Dodaj warstwę</string>

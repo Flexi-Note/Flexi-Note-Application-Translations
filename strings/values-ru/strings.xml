@@ -220,6 +220,12 @@
     <string name="tool_tape">Скрывающая лента</string>
     <string name="sticky_show_all">Открыть все на этой странице</string>
     <string name="sticky_hide_all">Закрыть все на этой странице</string>
+    <string name="tape_plain">Однотонная</string>
+    <string name="tape_dots">Горошек</string>
+    <string name="tape_triangles">Треугольники</string>
+    <string name="tape_stripes">Полоски</string>
+    <string name="tape_xoxo">XOXO</string>
+    <string name="tape_checks">Клетка</string>
     <string name="layers_title">Слои</string>
     <string name="layer_default_name">Слой %1$d</string>
     <string name="layer_add">Добавить слой</string>

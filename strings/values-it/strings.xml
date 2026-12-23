@@ -214,6 +214,12 @@
     <string name="tool_tape">Nastro copri</string>
     <string name="sticky_show_all">Mostra tutte in questa pagina</string>
     <string name="sticky_hide_all">Copri tutte in questa pagina</string>
+    <string name="tape_plain">Tinta unita</string>
+    <string name="tape_dots">Pois</string>
+    <string name="tape_triangles">Triangoli</string>
+    <string name="tape_stripes">Righe</string>
+    <string name="tape_xoxo">XOXO</string>
+    <string name="tape_checks">Quadretti</string>
     <string name="layers_title">Livelli</string>
     <string name="layer_default_name">Livello %1$d</string>
     <string name="layer_add">Aggiungi un livello</string>

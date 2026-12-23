@@ -208,6 +208,12 @@
     <string name="tool_tape">Gizleme bandı</string>
     <string name="sticky_show_all">Bu sayfadakilerin tümünü göster</string>
     <string name="sticky_hide_all">Bu sayfadakilerin tümünü kapat</string>
+    <string name="tape_plain">Düz</string>
+    <string name="tape_dots">Puantiye</string>
+    <string name="tape_triangles">Üçgen</string>
+    <string name="tape_stripes">Çizgili</string>
+    <string name="tape_xoxo">XOXO</string>
+    <string name="tape_checks">Kareli</string>
     <string name="layers_title">Katmanlar</string>
     <string name="layer_default_name">Katman %1$d</string>
     <string name="layer_add">Katman ekle</string>

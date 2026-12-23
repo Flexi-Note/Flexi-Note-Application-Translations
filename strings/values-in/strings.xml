@@ -202,6 +202,12 @@
     <string name="tool_tape">Selotip penutup</string>
     <string name="sticky_show_all">Tampilkan semua di halaman ini</string>
     <string name="sticky_hide_all">Tutupi semua di halaman ini</string>
+    <string name="tape_plain">Polos</string>
+    <string name="tape_dots">Titik</string>
+    <string name="tape_triangles">Segitiga</string>
+    <string name="tape_stripes">Garis</string>
+    <string name="tape_xoxo">XOXO</string>
+    <string name="tape_checks">Kotak</string>
     <string name="layers_title">Lapisan</string>
     <string name="layer_default_name">Lapisan %1$d</string>
     <string name="layer_add">Tambah lapisan</string>

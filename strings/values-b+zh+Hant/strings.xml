@@ -202,6 +202,12 @@
     <string name="tool_tape">遮蔽膠帶</string>
     <string name="sticky_show_all">顯示這一頁的全部便利貼</string>
     <string name="sticky_hide_all">蓋上這一頁的全部便利貼</string>
+    <string name="tape_plain">純色</string>
+    <string name="tape_dots">圓點</string>
+    <string name="tape_triangles">三角</string>
+    <string name="tape_stripes">條紋</string>
+    <string name="tape_xoxo">XOXO</string>
+    <string name="tape_checks">格紋</string>
     <string name="layers_title">圖層</string>
     <string name="layer_default_name">圖層 %1$d</string>
     <string name="layer_add">新增圖層</string>

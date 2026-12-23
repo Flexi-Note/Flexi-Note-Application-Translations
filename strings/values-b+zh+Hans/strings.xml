@@ -202,6 +202,12 @@
     <string name="tool_tape">遮挡胶带</string>
     <string name="sticky_show_all">显示此页上的全部</string>
     <string name="sticky_hide_all">遮住此页上的全部</string>
+    <string name="tape_plain">纯色</string>
+    <string name="tape_dots">圆点</string>
+    <string name="tape_triangles">三角</string>
+    <string name="tape_stripes">条纹</string>
+    <string name="tape_xoxo">XOXO</string>
+    <string name="tape_checks">格纹</string>
     <string name="layers_title">图层</string>
     <string name="layer_default_name">图层 %1$d</string>
     <string name="layer_add">添加图层</string>

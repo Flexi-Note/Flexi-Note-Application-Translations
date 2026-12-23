@@ -202,6 +202,12 @@
     <string name="tool_tape">เทปปิดบัง</string>
     <string name="sticky_show_all">แสดงทั้งหมดในหน้านี้</string>
     <string name="sticky_hide_all">บังทั้งหมดในหน้านี้</string>
+    <string name="tape_plain">เรียบ</string>
+    <string name="tape_dots">จุด</string>
+    <string name="tape_triangles">สามเหลี่ยม</string>
+    <string name="tape_stripes">ลายทาง</string>
+    <string name="tape_xoxo">XOXO</string>
+    <string name="tape_checks">ตาราง</string>
     <string name="layers_title">เลเยอร์</string>
     <string name="layer_default_name">เลเยอร์ %1$d</string>
     <string name="layer_add">เพิ่มเลเยอร์</string>

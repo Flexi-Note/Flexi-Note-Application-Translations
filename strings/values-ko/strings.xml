@@ -204,6 +204,12 @@
     <string name="tool_tape">가림 테이프</string>
     <string name="sticky_show_all">이 쪽 모두 보이기</string>
     <string name="sticky_hide_all">이 쪽 모두 가리기</string>
+    <string name="tape_plain">민무늬</string>
+    <string name="tape_dots">물방울</string>
+    <string name="tape_triangles">세모</string>
+    <string name="tape_stripes">줄무늬</string>
+    <string name="tape_xoxo">XOXO</string>
+    <string name="tape_checks">체크</string>
     <string name="layers_title">레이어</string>
     <string name="layer_default_name">레이어 %1$d</string>
     <string name="layer_add">레이어 추가</string>

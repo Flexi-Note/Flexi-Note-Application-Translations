@@ -208,6 +208,12 @@
     <string name="tool_tape">छिपाने वाला टेप</string>
     <string name="sticky_show_all">इस पेज पर सभी दिखाएं</string>
     <string name="sticky_hide_all">इस पेज पर सभी ढकें</string>
+    <string name="tape_plain">सादा</string>
+    <string name="tape_dots">बिंदु</string>
+    <string name="tape_triangles">त्रिभुज</string>
+    <string name="tape_stripes">धारियाँ</string>
+    <string name="tape_xoxo">XOXO</string>
+    <string name="tape_checks">चेक</string>
     <string name="layers_title">परतें</string>
     <string name="layer_default_name">परत %1$d</string>
     <string name="layer_add">परत जोड़ें</string>

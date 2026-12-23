@@ -220,6 +220,13 @@
     <string name="tool_tape">Hiding tape</string>
     <string name="sticky_show_all">Show all on this page</string>
     <string name="sticky_hide_all">Cover all on this page</string>
+    <!-- The prints hiding tape can have, as short names under pictures in the tape tool's card. -->
+    <string name="tape_plain">Plain</string>
+    <string name="tape_dots">Dots</string>
+    <string name="tape_triangles">Triangles</string>
+    <string name="tape_stripes">Stripes</string>
+    <string name="tape_xoxo">XOXO</string>
+    <string name="tape_checks">Checks</string>
     <string name="layers_title">Layers</string>
     <string name="layer_default_name">Layer %1$d</string>
     <string name="layer_add">Add a layer</string>

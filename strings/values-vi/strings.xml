@@ -202,6 +202,12 @@
     <string name="tool_tape">Băng che</string>
     <string name="sticky_show_all">Hiện tất cả trên trang này</string>
     <string name="sticky_hide_all">Che tất cả trên trang này</string>
+    <string name="tape_plain">Trơn</string>
+    <string name="tape_dots">Chấm bi</string>
+    <string name="tape_triangles">Tam giác</string>
+    <string name="tape_stripes">Kẻ sọc</string>
+    <string name="tape_xoxo">XOXO</string>
+    <string name="tape_checks">Ca rô</string>
     <string name="layers_title">Lớp</string>
     <string name="layer_default_name">Lớp %1$d</string>
     <string name="layer_add">Thêm lớp</string>

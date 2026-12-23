@@ -208,6 +208,12 @@
     <string name="tool_tape">Abdeckband</string>
     <string name="sticky_show_all">Alle auf dieser Seite aufdecken</string>
     <string name="sticky_hide_all">Alle auf dieser Seite zudecken</string>
+    <string name="tape_plain">Einfarbig</string>
+    <string name="tape_dots">Punkte</string>
+    <string name="tape_triangles">Dreiecke</string>
+    <string name="tape_stripes">Streifen</string>
+    <string name="tape_xoxo">XOXO</string>
+    <string name="tape_checks">Karo</string>
     <string name="layers_title">Ebenen</string>
     <string name="layer_default_name">Ebene %1$d</string>
     <string name="layer_add">Ebene hinzufügen</string>

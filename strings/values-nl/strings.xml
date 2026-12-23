@@ -208,6 +208,12 @@
     <string name="tool_tape">Afdektape</string>
     <string name="sticky_show_all">Alles op deze pagina tonen</string>
     <string name="sticky_hide_all">Alles op deze pagina afdekken</string>
+    <string name="tape_plain">Effen</string>
+    <string name="tape_dots">Stippen</string>
+    <string name="tape_triangles">Driehoeken</string>
+    <string name="tape_stripes">Strepen</string>
+    <string name="tape_xoxo">XOXO</string>
+    <string name="tape_checks">Ruiten</string>
     <string name="layers_title">Lagen</string>
     <string name="layer_default_name">Laag %1$d</string>
     <string name="layer_add">Laag toevoegen</string>

@@ -202,6 +202,12 @@
     <string name="tool_tape">隠しテープ</string>
     <string name="sticky_show_all">このページの付箋をすべて表示</string>
     <string name="sticky_hide_all">このページの付箋をすべて隠す</string>
+    <string name="tape_plain">無地</string>
+    <string name="tape_dots">ドット</string>
+    <string name="tape_triangles">三角</string>
+    <string name="tape_stripes">ストライプ</string>
+    <string name="tape_xoxo">XOXO</string>
+    <string name="tape_checks">チェック</string>
     <string name="layers_title">レイヤー</string>
     <string name="layer_default_name">レイヤー %1$d</string>
     <string name="layer_add">レイヤーを追加</string>
