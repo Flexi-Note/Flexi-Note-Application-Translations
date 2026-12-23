@@ -674,6 +674,15 @@
     <string name="template_delete_title">要刪除此範本嗎？</string>
     <string name="template_delete_desc">用它建立的頁面會保持原樣。</string>
     <string name="template_pdf_sheet">PDF 頁</string>
+    <string name="insert_record">錄音…</string>
+    <string name="recording">錄音中</string>
+    <string name="recording_pause">暫停</string>
+    <string name="recording_resume">繼續</string>
+    <string name="recording_stop">結束</string>
+    <string name="kind_audio">錄音</string>
+    <string name="mic_needed">要錄音，請允許使用麥克風。</string>
+    <string name="audio_failed">無法儲存錄音。</string>
+    <string name="audio_missing">此錄音的檔案已遺失。</string>
     <string name="action_unbookmark">移除書籤</string>
     <string name="action_move_to_note">移到其他筆記</string>
     <string name="action_full_screen">全螢幕</string>

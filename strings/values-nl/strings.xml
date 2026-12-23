@@ -687,6 +687,15 @@
     <string name="template_delete_title">Dit sjabloon verwijderen?</string>
     <string name="template_delete_desc">Pagina\'s die ermee zijn gemaakt houden wat ze hebben.</string>
     <string name="template_pdf_sheet">Pdf-blad</string>
+    <string name="insert_record">Audio opnemen…</string>
+    <string name="recording">Opname</string>
+    <string name="recording_pause">Pauze</string>
+    <string name="recording_resume">Doorgaan</string>
+    <string name="recording_stop">Stoppen</string>
+    <string name="kind_audio">Opnames</string>
+    <string name="mic_needed">Sta de microfoon toe om op te nemen.</string>
+    <string name="audio_failed">De opname kon niet worden bewaard.</string>
+    <string name="audio_missing">Het bestand van deze opname is weg.</string>
     <string name="action_unbookmark">Bladwijzer verwijderen</string>
     <string name="action_move_to_note">Naar een andere notitie verplaatsen</string>
     <string name="action_full_screen">Volledig scherm</string>

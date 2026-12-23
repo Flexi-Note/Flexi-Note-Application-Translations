@@ -710,6 +710,15 @@
     <string name="template_delete_title">Delete this template?</string>
     <string name="template_delete_desc">Pages made with it keep what they have.</string>
     <string name="template_pdf_sheet">PDF sheet</string>
+    <string name="insert_record">Record audio…</string>
+    <string name="recording">Recording</string>
+    <string name="recording_pause">Pause</string>
+    <string name="recording_resume">Go on</string>
+    <string name="recording_stop">Stop</string>
+    <string name="kind_audio">Recordings</string>
+    <string name="mic_needed">To record, allow the microphone.</string>
+    <string name="audio_failed">The recording could not be kept.</string>
+    <string name="audio_missing">The file of this recording is gone.</string>
     <string name="action_unbookmark">Remove bookmark</string>
     <string name="action_move_to_note">Move to another note</string>
     <string name="action_full_screen">Full screen</string>

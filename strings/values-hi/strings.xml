@@ -687,6 +687,15 @@
     <string name="template_delete_title">यह टेम्पलेट हटाएँ?</string>
     <string name="template_delete_desc">इससे बने पन्ने जैसे हैं वैसे रहेंगे।</string>
     <string name="template_pdf_sheet">PDF शीट</string>
+    <string name="insert_record">रिकॉर्ड करें…</string>
+    <string name="recording">रिकॉर्डिंग</string>
+    <string name="recording_pause">रोकें</string>
+    <string name="recording_resume">जारी रखें</string>
+    <string name="recording_stop">समाप्त</string>
+    <string name="kind_audio">रिकॉर्डिंग</string>
+    <string name="mic_needed">रिकॉर्ड करने के लिए माइक्रोफ़ोन की अनुमति दें।</string>
+    <string name="audio_failed">रिकॉर्डिंग सहेजी नहीं जा सकी।</string>
+    <string name="audio_missing">इस रिकॉर्डिंग की फ़ाइल नहीं रही।</string>
     <string name="action_unbookmark">बुकमार्क हटाएं</string>
     <string name="action_move_to_note">दूसरे नोट में ले जाएं</string>
     <string name="action_full_screen">फ़ुल स्क्रीन</string>

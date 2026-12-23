@@ -674,6 +674,15 @@
     <string name="template_delete_title">要删除此模板吗？</string>
     <string name="template_delete_desc">用它创建的页面会保持原样。</string>
     <string name="template_pdf_sheet">PDF 页</string>
+    <string name="insert_record">录音…</string>
+    <string name="recording">录音中</string>
+    <string name="recording_pause">暂停</string>
+    <string name="recording_resume">继续</string>
+    <string name="recording_stop">结束</string>
+    <string name="kind_audio">录音</string>
+    <string name="mic_needed">要录音，请允许使用麦克风。</string>
+    <string name="audio_failed">无法保存录音。</string>
+    <string name="audio_missing">此录音的文件已丢失。</string>
     <string name="action_unbookmark">移除书签</string>
     <string name="action_move_to_note">移到其他笔记</string>
     <string name="action_full_screen">全屏</string>

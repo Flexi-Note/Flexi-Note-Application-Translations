@@ -674,6 +674,15 @@
     <string name="template_delete_title">Hapus templat ini?</string>
     <string name="template_delete_desc">Halaman yang dibuat dengannya tetap seperti adanya.</string>
     <string name="template_pdf_sheet">Lembar PDF</string>
+    <string name="insert_record">Rekam audio…</string>
+    <string name="recording">Merekam</string>
+    <string name="recording_pause">Jeda</string>
+    <string name="recording_resume">Lanjutkan</string>
+    <string name="recording_stop">Selesai</string>
+    <string name="kind_audio">Rekaman</string>
+    <string name="mic_needed">Untuk merekam, izinkan mikrofon.</string>
+    <string name="audio_failed">Rekaman tidak dapat disimpan.</string>
+    <string name="audio_missing">File rekaman ini sudah hilang.</string>
     <string name="action_unbookmark">Hapus bookmark</string>
     <string name="action_move_to_note">Pindahkan ke catatan lain</string>
     <string name="action_full_screen">Layar penuh</string>

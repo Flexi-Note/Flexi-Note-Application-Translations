@@ -674,6 +674,15 @@
     <string name="template_delete_title">Xóa mẫu này?</string>
     <string name="template_delete_desc">Các trang đã tạo bằng mẫu này giữ nguyên.</string>
     <string name="template_pdf_sheet">Trang PDF</string>
+    <string name="insert_record">Ghi âm…</string>
+    <string name="recording">Đang ghi âm</string>
+    <string name="recording_pause">Tạm dừng</string>
+    <string name="recording_resume">Tiếp tục</string>
+    <string name="recording_stop">Kết thúc</string>
+    <string name="kind_audio">Bản ghi âm</string>
+    <string name="mic_needed">Để ghi âm, hãy cho phép dùng micrô.</string>
+    <string name="audio_failed">Không thể lưu bản ghi âm.</string>
+    <string name="audio_missing">Tệp của bản ghi âm này đã mất.</string>
     <string name="action_unbookmark">Bỏ dấu trang</string>
     <string name="action_move_to_note">Chuyển sang ghi chú khác</string>
     <string name="action_full_screen">Toàn màn hình</string>

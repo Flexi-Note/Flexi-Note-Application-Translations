@@ -700,6 +700,15 @@
     <string name="template_delete_title">¿Eliminar esta plantilla?</string>
     <string name="template_delete_desc">Las páginas hechas con ella conservan lo que tienen.</string>
     <string name="template_pdf_sheet">Hoja PDF</string>
+    <string name="insert_record">Grabar audio…</string>
+    <string name="recording">Grabando</string>
+    <string name="recording_pause">Pausa</string>
+    <string name="recording_resume">Seguir</string>
+    <string name="recording_stop">Terminar</string>
+    <string name="kind_audio">Grabaciones</string>
+    <string name="mic_needed">Para grabar, permite el micrófono.</string>
+    <string name="audio_failed">No se pudo guardar la grabación.</string>
+    <string name="audio_missing">El archivo de esta grabación ya no está.</string>
     <string name="action_unbookmark">Quitar marcador</string>
     <string name="action_move_to_note">Mover a otra nota</string>
     <string name="action_full_screen">Pantalla completa</string>

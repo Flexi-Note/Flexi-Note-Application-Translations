@@ -713,6 +713,15 @@
     <string name="template_delete_title">Удалить этот шаблон?</string>
     <string name="template_delete_desc">Страницы, сделанные с ним, остаются как есть.</string>
     <string name="template_pdf_sheet">Лист PDF</string>
+    <string name="insert_record">Записать звук…</string>
+    <string name="recording">Запись</string>
+    <string name="recording_pause">Пауза</string>
+    <string name="recording_resume">Продолжить</string>
+    <string name="recording_stop">Закончить</string>
+    <string name="kind_audio">Записи</string>
+    <string name="mic_needed">Чтобы записывать, разрешите микрофон.</string>
+    <string name="audio_failed">Запись не удалось сохранить.</string>
+    <string name="audio_missing">Файл этой записи пропал.</string>
     <string name="action_unbookmark">Убрать закладку</string>
     <string name="action_move_to_note">Переместить в другую заметку</string>
     <string name="action_full_screen">Во весь экран</string>

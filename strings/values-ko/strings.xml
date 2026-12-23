@@ -679,6 +679,15 @@
     <string name="template_delete_title">이 서식을 삭제할까요?</string>
     <string name="template_delete_desc">이 서식으로 만든 쪽은 그대로 남습니다.</string>
     <string name="template_pdf_sheet">PDF 장</string>
+    <string name="insert_record">녹음…</string>
+    <string name="recording">녹음 중</string>
+    <string name="recording_pause">잠시 멈춤</string>
+    <string name="recording_resume">계속</string>
+    <string name="recording_stop">끝내기</string>
+    <string name="kind_audio">녹음</string>
+    <string name="mic_needed">녹음하려면 마이크 사용을 허용해 주세요.</string>
+    <string name="audio_failed">녹음을 저장하지 못했습니다.</string>
+    <string name="audio_missing">이 녹음의 파일이 없어졌습니다.</string>
     <string name="action_unbookmark">책갈피 떼기</string>
     <string name="action_move_to_note">다른 노트로 옮기기</string>
     <string name="action_full_screen">전체 화면</string>

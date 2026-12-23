@@ -674,6 +674,15 @@
     <string name="template_delete_title">ลบเทมเพลตนี้หรือไม่</string>
     <string name="template_delete_desc">หน้าที่สร้างด้วยเทมเพลตนี้จะคงอยู่ตามเดิม</string>
     <string name="template_pdf_sheet">แผ่น PDF</string>
+    <string name="insert_record">บันทึกเสียง…</string>
+    <string name="recording">กำลังบันทึก</string>
+    <string name="recording_pause">หยุดชั่วคราว</string>
+    <string name="recording_resume">บันทึกต่อ</string>
+    <string name="recording_stop">จบ</string>
+    <string name="kind_audio">เสียงที่บันทึก</string>
+    <string name="mic_needed">หากต้องการบันทึกเสียง โปรดอนุญาตไมโครโฟน</string>
+    <string name="audio_failed">ไม่สามารถเก็บการบันทึกได้</string>
+    <string name="audio_missing">ไฟล์ของการบันทึกนี้หายไปแล้ว</string>
     <string name="action_unbookmark">นำบุ๊กมาร์กออก</string>
     <string name="action_move_to_note">ย้ายไปโน้ตอื่น</string>
     <string name="action_full_screen">เต็มหน้าจอ</string>

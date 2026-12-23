@@ -700,6 +700,15 @@
     <string name="template_delete_title">Eliminare questo modello?</string>
     <string name="template_delete_desc">Le pagine fatte con esso restano come sono.</string>
     <string name="template_pdf_sheet">Foglio PDF</string>
+    <string name="insert_record">Registra audio…</string>
+    <string name="recording">Registrazione</string>
+    <string name="recording_pause">Pausa</string>
+    <string name="recording_resume">Continua</string>
+    <string name="recording_stop">Termina</string>
+    <string name="kind_audio">Registrazioni</string>
+    <string name="mic_needed">Per registrare, consenti il microfono.</string>
+    <string name="audio_failed">La registrazione non è stata salvata.</string>
+    <string name="audio_missing">Il file di questa registrazione non c\'è più.</string>
     <string name="action_unbookmark">Rimuovi segnalibro</string>
     <string name="action_move_to_note">Sposta in un\'altra nota</string>
     <string name="action_full_screen">Schermo intero</string>

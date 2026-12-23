@@ -687,6 +687,15 @@
     <string name="template_delete_title">Bu şablon silinsin mi?</string>
     <string name="template_delete_desc">Onunla yapılan sayfalar olduğu gibi kalır.</string>
     <string name="template_pdf_sheet">PDF sayfası</string>
+    <string name="insert_record">Ses kaydet…</string>
+    <string name="recording">Kayıt</string>
+    <string name="recording_pause">Duraklat</string>
+    <string name="recording_resume">Devam et</string>
+    <string name="recording_stop">Bitir</string>
+    <string name="kind_audio">Kayıtlar</string>
+    <string name="mic_needed">Kaydetmek için mikrofona izin verin.</string>
+    <string name="audio_failed">Kayıt saklanamadı.</string>
+    <string name="audio_missing">Bu kaydın dosyası yok olmuş.</string>
     <string name="action_unbookmark">Yer imini kaldır</string>
     <string name="action_move_to_note">Başka nota taşı</string>
     <string name="action_full_screen">Tam ekran</string>

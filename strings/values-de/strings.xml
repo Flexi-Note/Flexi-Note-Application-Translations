@@ -687,6 +687,15 @@
     <string name="template_delete_title">Diese Vorlage löschen?</string>
     <string name="template_delete_desc">Damit erstellte Seiten behalten, was sie haben.</string>
     <string name="template_pdf_sheet">PDF-Blatt</string>
+    <string name="insert_record">Aufnehmen…</string>
+    <string name="recording">Aufnahme</string>
+    <string name="recording_pause">Pause</string>
+    <string name="recording_resume">Weiter</string>
+    <string name="recording_stop">Beenden</string>
+    <string name="kind_audio">Aufnahmen</string>
+    <string name="mic_needed">Zum Aufnehmen das Mikrofon erlauben.</string>
+    <string name="audio_failed">Die Aufnahme konnte nicht behalten werden.</string>
+    <string name="audio_missing">Die Datei dieser Aufnahme ist weg.</string>
     <string name="action_unbookmark">Lesezeichen entfernen</string>
     <string name="action_move_to_note">In andere Notiz verschieben</string>
     <string name="action_full_screen">Vollbild</string>
