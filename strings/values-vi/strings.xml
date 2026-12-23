@@ -293,7 +293,7 @@
     <string name="insert_photo_page">Chụp ảnh làm trang…</string>
     <string name="insert_pdf">Chèn PDF…</string>
     <string name="insert_scan">Quét tài liệu…</string>
-    <string name="insert_image">Ảnh từ bộ sưu tập…</string>
+    <string name="insert_image">Ảnh hoặc video từ bộ sưu tập…</string>
     <string name="insert_photo">Chụp ảnh…</string>
     <string name="insert_graph">Đồ thị…</string>
     <string name="graph_title">Đồ thị mới</string>
@@ -703,6 +703,9 @@
     <string name="mic_needed">Để ghi âm, hãy cho phép dùng micrô.</string>
     <string name="audio_failed">Không thể lưu bản ghi âm.</string>
     <string name="audio_missing">Tệp của bản ghi âm này đã mất.</string>
+    <string name="video_failed">Không thêm được video đó.</string>
+    <string name="video_too_large">Không thể thêm video lớn hơn %1$d MB.</string>
+    <string name="video_missing">Tệp của video này đã mất.</string>
     <string name="action_timer">Hẹn giờ…</string>
     <string name="timer_title">Hẹn giờ</string>
     <string name="timer_stopwatch">Bấm giờ</string>

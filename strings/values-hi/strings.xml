@@ -298,7 +298,7 @@
     <string name="insert_photo_page">फ़ोटो खींचकर पेज बनाएं…</string>
     <string name="insert_pdf">PDF डालें…</string>
     <string name="insert_scan">दस्तावेज़ स्कैन करें…</string>
-    <string name="insert_image">गैलरी से इमेज…</string>
+    <string name="insert_image">गैलरी से इमेज या वीडियो…</string>
     <string name="insert_photo">फ़ोटो खींचें…</string>
     <string name="insert_graph">ग्राफ़…</string>
     <string name="graph_title">नया ग्राफ़</string>
@@ -716,6 +716,9 @@
     <string name="mic_needed">रिकॉर्ड करने के लिए माइक्रोफ़ोन की अनुमति दें।</string>
     <string name="audio_failed">रिकॉर्डिंग सहेजी नहीं जा सकी।</string>
     <string name="audio_missing">इस रिकॉर्डिंग की फ़ाइल नहीं रही।</string>
+    <string name="video_failed">वह वीडियो नहीं जोड़ा जा सका।</string>
+    <string name="video_too_large">%1$d MB से बड़ा वीडियो नहीं जोड़ा जा सकता।</string>
+    <string name="video_missing">इस वीडियो की फ़ाइल नहीं रही।</string>
     <string name="action_timer">टाइमर…</string>
     <string name="timer_title">टाइमर</string>
     <string name="timer_stopwatch">स्टॉपवॉच</string>

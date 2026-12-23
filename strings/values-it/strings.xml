@@ -303,7 +303,7 @@
     <string name="insert_photo_page">Scatta una foto come pagina…</string>
     <string name="insert_pdf">Inserisci un PDF…</string>
     <string name="insert_scan">Scansiona un documento…</string>
-    <string name="insert_image">Immagine dalla galleria…</string>
+    <string name="insert_image">Immagine o video dalla galleria…</string>
     <string name="insert_photo">Scatta una foto…</string>
     <string name="insert_graph">Grafico…</string>
     <string name="graph_title">Nuovo grafico</string>
@@ -729,6 +729,9 @@
     <string name="mic_needed">Per registrare, consenti il microfono.</string>
     <string name="audio_failed">La registrazione non è stata salvata.</string>
     <string name="audio_missing">Il file di questa registrazione non c\'è più.</string>
+    <string name="video_failed">Impossibile aggiungere il video.</string>
+    <string name="video_too_large">Non si può aggiungere un video più grande di %1$d MB.</string>
+    <string name="video_missing">Il file di questo video non c\'è più.</string>
     <string name="action_timer">Timer…</string>
     <string name="timer_title">Timer</string>
     <string name="timer_stopwatch">Cronometro</string>

@@ -293,7 +293,7 @@
     <string name="insert_photo_page">ถ่ายภาพเป็นหน้า…</string>
     <string name="insert_pdf">แทรก PDF…</string>
     <string name="insert_scan">สแกนเอกสาร…</string>
-    <string name="insert_image">รูปภาพจากแกลเลอรี…</string>
+    <string name="insert_image">รูปภาพหรือวิดีโอจากแกลเลอรี…</string>
     <string name="insert_photo">ถ่ายภาพ…</string>
     <string name="insert_graph">กราฟ…</string>
     <string name="graph_title">กราฟใหม่</string>
@@ -703,6 +703,9 @@
     <string name="mic_needed">หากต้องการบันทึกเสียง โปรดอนุญาตไมโครโฟน</string>
     <string name="audio_failed">ไม่สามารถเก็บการบันทึกได้</string>
     <string name="audio_missing">ไฟล์ของการบันทึกนี้หายไปแล้ว</string>
+    <string name="video_failed">เพิ่มวิดีโอนั้นไม่ได้</string>
+    <string name="video_too_large">เพิ่มวิดีโอที่ใหญ่กว่า %1$d MB ไม่ได้</string>
+    <string name="video_missing">ไฟล์ของวิดีโอนี้หายไปแล้ว</string>
     <string name="action_timer">ตัวจับเวลา…</string>
     <string name="timer_title">ตัวจับเวลา</string>
     <string name="timer_stopwatch">นาฬิกาจับเวลา</string>

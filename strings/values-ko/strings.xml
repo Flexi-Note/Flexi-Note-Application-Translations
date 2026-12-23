@@ -295,7 +295,7 @@
     <string name="insert_photo_page">사진 찍어 페이지로…</string>
     <string name="insert_pdf">PDF 끼워 넣기…</string>
     <string name="insert_scan">문서 스캔…</string>
-    <string name="insert_image">그림(사진첩)…</string>
+    <string name="insert_image">그림이나 영상(사진첩)…</string>
     <string name="insert_photo">사진 찍기…</string>
     <string name="insert_graph">그래프…</string>
     <string name="graph_title">새 그래프</string>
@@ -708,6 +708,9 @@
     <string name="mic_needed">녹음하려면 마이크 사용을 허용해 주세요.</string>
     <string name="audio_failed">녹음을 저장하지 못했습니다.</string>
     <string name="audio_missing">이 녹음의 파일이 없어졌습니다.</string>
+    <string name="video_failed">영상을 넣지 못했습니다.</string>
+    <string name="video_too_large">%1$d MB가 넘는 영상은 넣을 수 없습니다.</string>
+    <string name="video_missing">이 영상의 파일이 없어졌습니다.</string>
     <string name="action_timer">타이머…</string>
     <string name="timer_title">타이머</string>
     <string name="timer_stopwatch">스톱워치</string>

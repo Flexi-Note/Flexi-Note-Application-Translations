@@ -293,7 +293,7 @@
     <string name="insert_photo_page">Ambil foto sebagai halaman…</string>
     <string name="insert_pdf">Sisipkan PDF…</string>
     <string name="insert_scan">Pindai dokumen…</string>
-    <string name="insert_image">Gambar dari galeri…</string>
+    <string name="insert_image">Gambar atau video dari galeri…</string>
     <string name="insert_photo">Ambil foto…</string>
     <string name="insert_graph">Grafik…</string>
     <string name="graph_title">Grafik baru</string>
@@ -703,6 +703,9 @@
     <string name="mic_needed">Untuk merekam, izinkan mikrofon.</string>
     <string name="audio_failed">Rekaman tidak dapat disimpan.</string>
     <string name="audio_missing">File rekaman ini sudah hilang.</string>
+    <string name="video_failed">Video itu tidak dapat ditambahkan.</string>
+    <string name="video_too_large">Video yang lebih besar dari %1$d MB tidak dapat ditambahkan.</string>
+    <string name="video_missing">File video ini sudah hilang.</string>
     <string name="action_timer">Timer…</string>
     <string name="timer_title">Timer</string>
     <string name="timer_stopwatch">Stopwatch</string>

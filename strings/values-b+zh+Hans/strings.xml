@@ -293,7 +293,7 @@
     <string name="insert_photo_page">拍照作为页面…</string>
     <string name="insert_pdf">插入 PDF…</string>
     <string name="insert_scan">扫描文档…</string>
-    <string name="insert_image">图库中的图片…</string>
+    <string name="insert_image">图库中的图片或视频…</string>
     <string name="insert_photo">拍照…</string>
     <string name="insert_graph">函数图…</string>
     <string name="graph_title">新建函数图</string>
@@ -703,6 +703,9 @@
     <string name="mic_needed">要录音，请允许使用麦克风。</string>
     <string name="audio_failed">无法保存录音。</string>
     <string name="audio_missing">此录音的文件已丢失。</string>
+    <string name="video_failed">无法添加该视频。</string>
+    <string name="video_too_large">无法添加大于 %1$d MB 的视频。</string>
+    <string name="video_missing">此视频的文件已丢失。</string>
     <string name="action_timer">计时器…</string>
     <string name="timer_title">计时器</string>
     <string name="timer_stopwatch">秒表</string>

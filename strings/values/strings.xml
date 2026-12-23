@@ -312,7 +312,7 @@
     <string name="insert_photo_page">Take a photo as a page…</string>
     <string name="insert_pdf">Insert a PDF…</string>
     <string name="insert_scan">Scan a document…</string>
-    <string name="insert_image">Image from gallery…</string>
+    <string name="insert_image">Image or video from gallery…</string>
     <string name="insert_photo">Take a photo…</string>
     <string name="insert_graph">Graph…</string>
     <string name="graph_title">New graph</string>
@@ -739,6 +739,9 @@
     <string name="mic_needed">To record, allow the microphone.</string>
     <string name="audio_failed">The recording could not be kept.</string>
     <string name="audio_missing">The file of this recording is gone.</string>
+    <string name="video_failed">That video could not be added.</string>
+    <string name="video_too_large">A video larger than %1$d MB cannot be added.</string>
+    <string name="video_missing">The file of this video is gone.</string>
     <string name="action_timer">Timer…</string>
     <string name="timer_title">Timer</string>
     <string name="timer_stopwatch">Stopwatch</string>

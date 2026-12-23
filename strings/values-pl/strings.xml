@@ -308,7 +308,7 @@
     <string name="insert_photo_page">Zrób zdjęcie jako stronę…</string>
     <string name="insert_pdf">Wstaw PDF…</string>
     <string name="insert_scan">Zeskanuj dokument…</string>
-    <string name="insert_image">Obraz z galerii…</string>
+    <string name="insert_image">Obraz lub film z galerii…</string>
     <string name="insert_photo">Zrób zdjęcie…</string>
     <string name="insert_graph">Wykres…</string>
     <string name="graph_title">Nowy wykres</string>
@@ -742,6 +742,9 @@
     <string name="mic_needed">Aby nagrywać, zezwól na mikrofon.</string>
     <string name="audio_failed">Nie udało się zachować nagrania.</string>
     <string name="audio_missing">Plik tego nagrania zniknął.</string>
+    <string name="video_failed">Nie udało się dodać tego filmu.</string>
+    <string name="video_too_large">Nie można dodać filmu większego niż %1$d MB.</string>
+    <string name="video_missing">Plik tego filmu zniknął.</string>
     <string name="action_timer">Minutnik…</string>
     <string name="timer_title">Minutnik</string>
     <string name="timer_stopwatch">Stoper</string>

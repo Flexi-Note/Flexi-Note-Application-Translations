@@ -298,7 +298,7 @@
     <string name="insert_photo_page">Sayfa olarak fotoğraf çek…</string>
     <string name="insert_pdf">PDF ekle…</string>
     <string name="insert_scan">Belge tara…</string>
-    <string name="insert_image">Galeriden resim…</string>
+    <string name="insert_image">Galeriden resim veya video…</string>
     <string name="insert_photo">Fotoğraf çek…</string>
     <string name="insert_graph">Grafik…</string>
     <string name="graph_title">Yeni grafik</string>
@@ -716,6 +716,9 @@
     <string name="mic_needed">Kaydetmek için mikrofona izin verin.</string>
     <string name="audio_failed">Kayıt saklanamadı.</string>
     <string name="audio_missing">Bu kaydın dosyası yok olmuş.</string>
+    <string name="video_failed">Bu video eklenemedi.</string>
+    <string name="video_too_large">%1$d MB\'tan büyük bir video eklenemez.</string>
+    <string name="video_missing">Bu videonun dosyası yok olmuş.</string>
     <string name="action_timer">Zamanlayıcı…</string>
     <string name="timer_title">Zamanlayıcı</string>
     <string name="timer_stopwatch">Kronometre</string>

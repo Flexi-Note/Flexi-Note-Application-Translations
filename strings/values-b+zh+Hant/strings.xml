@@ -293,7 +293,7 @@
     <string name="insert_photo_page">拍照作為頁面…</string>
     <string name="insert_pdf">插入 PDF…</string>
     <string name="insert_scan">掃描文件…</string>
-    <string name="insert_image">從圖庫選取圖片…</string>
+    <string name="insert_image">從圖庫選取圖片或影片…</string>
     <string name="insert_photo">拍照…</string>
     <string name="insert_graph">函數圖…</string>
     <string name="graph_title">新函數圖</string>
@@ -703,6 +703,9 @@
     <string name="mic_needed">要錄音，請允許使用麥克風。</string>
     <string name="audio_failed">無法儲存錄音。</string>
     <string name="audio_missing">此錄音的檔案已遺失。</string>
+    <string name="video_failed">無法加入這段影片。</string>
+    <string name="video_too_large">無法加入大於 %1$d MB 的影片。</string>
+    <string name="video_missing">此影片的檔案已遺失。</string>
     <string name="action_timer">計時器…</string>
     <string name="timer_title">計時器</string>
     <string name="timer_stopwatch">碼錶</string>

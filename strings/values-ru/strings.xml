@@ -308,7 +308,7 @@
     <string name="insert_photo_page">Снять фото как страницу…</string>
     <string name="insert_pdf">Вставить PDF…</string>
     <string name="insert_scan">Сканировать документ…</string>
-    <string name="insert_image">Изображение из галереи…</string>
+    <string name="insert_image">Изображение или видео из галереи…</string>
     <string name="insert_photo">Снять фото…</string>
     <string name="insert_graph">График…</string>
     <string name="graph_title">Новый график</string>
@@ -742,6 +742,9 @@
     <string name="mic_needed">Чтобы записывать, разрешите микрофон.</string>
     <string name="audio_failed">Запись не удалось сохранить.</string>
     <string name="audio_missing">Файл этой записи пропал.</string>
+    <string name="video_failed">Не удалось добавить это видео.</string>
+    <string name="video_too_large">Видео больше %1$d МБ добавить нельзя.</string>
+    <string name="video_missing">Файл этого видео пропал.</string>
     <string name="action_timer">Таймер…</string>
     <string name="timer_title">Таймер</string>
     <string name="timer_stopwatch">Секундомер</string>

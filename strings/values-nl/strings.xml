@@ -298,7 +298,7 @@
     <string name="insert_photo_page">Foto maken als pagina…</string>
     <string name="insert_pdf">Een PDF invoegen…</string>
     <string name="insert_scan">Een document scannen…</string>
-    <string name="insert_image">Afbeelding uit galerij…</string>
+    <string name="insert_image">Afbeelding of video uit galerij…</string>
     <string name="insert_photo">Foto maken…</string>
     <string name="insert_graph">Grafiek…</string>
     <string name="graph_title">Nieuwe grafiek</string>
@@ -716,6 +716,9 @@
     <string name="mic_needed">Sta de microfoon toe om op te nemen.</string>
     <string name="audio_failed">De opname kon niet worden bewaard.</string>
     <string name="audio_missing">Het bestand van deze opname is weg.</string>
+    <string name="video_failed">Die video kon niet worden toegevoegd.</string>
+    <string name="video_too_large">Een video groter dan %1$d MB kan niet worden toegevoegd.</string>
+    <string name="video_missing">Het bestand van deze video is weg.</string>
     <string name="action_timer">Timer…</string>
     <string name="timer_title">Timer</string>
     <string name="timer_stopwatch">Stopwatch</string>

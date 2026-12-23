@@ -293,7 +293,7 @@
     <string name="insert_photo_page">写真を撮ってページに…</string>
     <string name="insert_pdf">PDF を挿入…</string>
     <string name="insert_scan">書類をスキャン…</string>
-    <string name="insert_image">ギャラリーの画像…</string>
+    <string name="insert_image">ギャラリーの画像や動画…</string>
     <string name="insert_photo">写真を撮る…</string>
     <string name="insert_graph">グラフ…</string>
     <string name="graph_title">新しいグラフ</string>
@@ -703,6 +703,9 @@
     <string name="mic_needed">録音するにはマイクの使用を許可してください。</string>
     <string name="audio_failed">録音を保存できませんでした。</string>
     <string name="audio_missing">この録音のファイルがなくなっています。</string>
+    <string name="video_failed">その動画を追加できませんでした。</string>
+    <string name="video_too_large">%1$d MB を超える動画は追加できません。</string>
+    <string name="video_missing">この動画のファイルがなくなっています。</string>
     <string name="action_timer">タイマー…</string>
     <string name="timer_title">タイマー</string>
     <string name="timer_stopwatch">ストップウォッチ</string>
