@@ -321,6 +321,10 @@
     <string name="settings_library_root">Bố cục thư viện</string>
     <string name="settings_show_dates">Hiện ngày trong thư viện</string>
     <string name="settings_show_dates_desc">Dưới tên mỗi ghi chú, lần sửa gần nhất.</string>
+    <string name="settings_back_to_library">Quay lại về thư viện</string>
+    <string name="settings_back_to_library_desc">Trong ghi chú hoặc AI, nút Quay lại và mũi tên ở góc trên bên trái sẽ hiện thư viện, không phải thẻ đã xem trước đó. Trong thư viện, Quay lại sẽ thoát ứng dụng.</string>
+    <string name="settings_full_screen_desc">Khi ghi chú đang mở, đồng hồ và các nút ở mép màn hình được ẩn đi. Vuốt từ mép để chúng hiện lại trong giây lát.</string>
+    <string name="settings_customize_toolbar_desc">Những công cụ nào nằm trên thanh công cụ và theo thứ tự nào.</string>
     <string name="settings_side_notes">Hiện ghi chú trong danh sách bên</string>
     <string name="settings_side_notes_desc">Ghi chú hiện trong danh sách bên trái dưới các thư mục, không chỉ trong lưới.</string>
     <string name="settings_diagnostics">Chẩn đoán</string>

@@ -326,6 +326,10 @@
     <string name="settings_library_root">Aufbau der Bibliothek</string>
     <string name="settings_show_dates">Daten in der Bibliothek anzeigen</string>
     <string name="settings_show_dates_desc">Unter dem Namen jeder Notiz, wann sie zuletzt geändert wurde.</string>
+    <string name="settings_back_to_library">Zurück führt zur Bibliothek</string>
+    <string name="settings_back_to_library_desc">In einer Notiz oder der KI zeigen Zurück und der Pfeil oben links die Bibliothek, nicht den zuvor angesehenen Tab. In der Bibliothek verlässt Zurück die App.</string>
+    <string name="settings_full_screen_desc">Solange eine Notiz offen ist, werden Uhr und Tasten am Rand des Bildschirms ausgeblendet. Ein Wischen vom Rand holt sie kurz zurück.</string>
+    <string name="settings_customize_toolbar_desc">Welche Werkzeuge in welcher Reihenfolge auf der Werkzeugleiste liegen.</string>
     <string name="settings_side_notes">Notizen in der Seitenleiste anzeigen</string>
     <string name="settings_side_notes_desc">Notizen stehen links in der Liste unter den Ordnern, nicht nur im Raster.</string>
     <string name="settings_diagnostics">Diagnose</string>

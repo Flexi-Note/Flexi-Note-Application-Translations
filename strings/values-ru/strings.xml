@@ -336,6 +336,10 @@
     <string name="settings_library_root">Вид библиотеки</string>
     <string name="settings_show_dates">Показывать даты в библиотеке</string>
     <string name="settings_show_dates_desc">Под именем каждой заметки — когда её меняли в последний раз.</string>
+    <string name="settings_back_to_library">Назад ведёт в библиотеку</string>
+    <string name="settings_back_to_library_desc">В заметке или ИИ кнопка Назад и стрелка слева вверху показывают библиотеку, а не вкладку, открытую до этого. В библиотеке Назад закрывает приложение.</string>
+    <string name="settings_full_screen_desc">Пока заметка открыта, часы и кнопки у краёв экрана скрыты. Свайп от края ненадолго возвращает их.</string>
+    <string name="settings_customize_toolbar_desc">Какие инструменты лежат на панели и в каком порядке.</string>
     <string name="settings_side_notes">Показывать заметки в боковом списке</string>
     <string name="settings_side_notes_desc">Заметки видны в списке слева под папками, а не только в сетке.</string>
     <string name="settings_diagnostics">Диагностика</string>

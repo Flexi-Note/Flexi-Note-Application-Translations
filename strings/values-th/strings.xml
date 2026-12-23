@@ -321,6 +321,10 @@
     <string name="settings_library_root">เลย์เอาต์ไลบรารี</string>
     <string name="settings_show_dates">แสดงวันที่ในไลบรารี</string>
     <string name="settings_show_dates_desc">แสดงเวลาที่แก้ไขล่าสุดไว้ใต้ชื่อโน้ตแต่ละรายการ</string>
+    <string name="settings_back_to_library">ย้อนกลับไปที่คลัง</string>
+    <string name="settings_back_to_library_desc">ในโน้ตหรือ AI ปุ่มย้อนกลับและลูกศรมุมซ้ายบนจะแสดงคลัง ไม่ใช่แท็บที่ดูก่อนหน้า ในคลัง ปุ่มย้อนกลับจะออกจากแอป</string>
+    <string name="settings_full_screen_desc">ขณะเปิดโน้ต นาฬิกาและปุ่มที่ขอบหน้าจอจะถูกซ่อน ปัดจากขอบเพื่อให้แสดงชั่วครู่</string>
+    <string name="settings_customize_toolbar_desc">เครื่องมือใดอยู่บนแถบเครื่องมือ และเรียงอย่างไร</string>
     <string name="settings_side_notes">แสดงโน้ตในรายการด้านข้าง</string>
     <string name="settings_side_notes_desc">โน้ตจะแสดงในรายการด้านซ้ายใต้โฟลเดอร์ด้วย ไม่ใช่แค่ในตาราง</string>
     <string name="settings_diagnostics">การวินิจฉัย</string>

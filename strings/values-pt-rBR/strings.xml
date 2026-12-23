@@ -331,6 +331,10 @@
     <string name="settings_library_root">Layout da biblioteca</string>
     <string name="settings_show_dates">Mostrar datas na biblioteca</string>
     <string name="settings_show_dates_desc">Abaixo do nome de cada nota, quando ela foi alterada pela última vez.</string>
+    <string name="settings_back_to_library">Voltar leva à biblioteca</string>
+    <string name="settings_back_to_library_desc">Em uma nota ou na IA, Voltar e a seta no canto superior esquerdo mostram a biblioteca, não a aba vista antes. Na biblioteca, Voltar sai do app.</string>
+    <string name="settings_full_screen_desc">Enquanto uma nota está aberta, o relógio e os botões nas bordas da tela ficam escondidos. Deslizar da borda os traz por um momento.</string>
+    <string name="settings_customize_toolbar_desc">Quais ferramentas ficam na barra e em que ordem.</string>
     <string name="settings_side_notes">Mostrar notas na lista lateral</string>
     <string name="settings_side_notes_desc">As notas aparecem na lista à esquerda, abaixo das pastas, não só na grade.</string>
     <string name="settings_diagnostics">Diagnóstico</string>

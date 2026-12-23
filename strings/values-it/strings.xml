@@ -331,6 +331,10 @@
     <string name="settings_library_root">Layout della libreria</string>
     <string name="settings_show_dates">Mostra le date nella libreria</string>
     <string name="settings_show_dates_desc">Sotto il nome di ogni nota, la data della sua ultima modifica.</string>
+    <string name="settings_back_to_library">Indietro porta alla libreria</string>
+    <string name="settings_back_to_library_desc">In una nota o nell\'IA, Indietro e la freccia in alto a sinistra mostrano la libreria, non la scheda vista prima. Nella libreria, Indietro esce dall\'app.</string>
+    <string name="settings_full_screen_desc">Mentre una nota è aperta, l\'orologio e i pulsanti ai bordi dello schermo sono nascosti. Uno scorrimento dal bordo li riporta per un momento.</string>
+    <string name="settings_customize_toolbar_desc">Quali strumenti stanno nella barra e in che ordine.</string>
     <string name="settings_side_notes">Mostra le note nell\'elenco laterale</string>
     <string name="settings_side_notes_desc">Le note compaiono nella lista a sinistra, sotto le cartelle, non solo nella griglia.</string>
     <string name="settings_diagnostics">Diagnostica</string>

@@ -336,6 +336,10 @@
     <string name="settings_library_root">Układ biblioteki</string>
     <string name="settings_show_dates">Pokazuj daty w bibliotece</string>
     <string name="settings_show_dates_desc">Pod nazwą każdej notatki, kiedy była ostatnio zmieniana.</string>
+    <string name="settings_back_to_library">Wstecz prowadzi do biblioteki</string>
+    <string name="settings_back_to_library_desc">W notatce lub AI Wstecz i strzałka w lewym górnym rogu pokazują bibliotekę, a nie wcześniej oglądaną kartę. W bibliotece Wstecz zamyka aplikację.</string>
+    <string name="settings_full_screen_desc">Gdy notatka jest otwarta, zegar i przyciski przy krawędziach ekranu są ukryte. Przesunięcie od krawędzi przywraca je na chwilę.</string>
+    <string name="settings_customize_toolbar_desc">Które narzędzia są na pasku narzędzi i w jakiej kolejności.</string>
     <string name="settings_side_notes">Pokazuj notatki na liście bocznej</string>
     <string name="settings_side_notes_desc">Notatki są na liście po lewej pod folderami, nie tylko w siatce.</string>
     <string name="settings_diagnostics">Diagnostyka</string>
