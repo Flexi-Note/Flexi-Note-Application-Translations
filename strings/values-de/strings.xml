@@ -201,6 +201,7 @@
     <string name="md_numbered">Nummerierte Liste</string>
     <string name="md_check">Checkliste</string>
     <string name="tool_sticky">Haftnotiz</string>
+    <string name="tool_tape">Abdeckband</string>
     <string name="sticky_show_all">Alle auf dieser Seite aufdecken</string>
     <string name="sticky_hide_all">Alle auf dieser Seite zudecken</string>
     <string name="layers_title">Ebenen</string>
@@ -239,6 +240,7 @@
     <string name="highlight_straight">Gerade</string>
     <string name="option_erase_part">Nur radieren, wo der Radierer entlangfährt</string>
     <string name="option_erase_highlights_only">Nur Textmarker radieren</string>
+    <string name="option_erase_tape_only">Nur Band löschen</string>
     <string name="option_eraser_goes_back">Nach dem Radieren zurück zum letzten Werkzeug</string>
     <string name="erase_whole">Ganzer Strich</string>
     <string name="erase_part">Nur unter dem Radierer</string>
@@ -253,6 +255,7 @@
     <string name="kind_images">Bilder</string>
     <string name="kind_graphs">Graphen</string>
     <string name="kind_stickies">Haftnotizen</string>
+    <string name="kind_tape">Band</string>
     <string name="action_paste">Einfügen</string>
     <string name="action_copy">Kopieren</string>
     <string name="action_cut">Ausschneiden</string>
@@ -453,7 +456,7 @@
     <string name="ai_use_as_solution">Als Lösung zum Bewerten verwenden</string>
     <string name="ai_use_as_problem">Als Aufgabe hinzufügen</string>
     <string name="quick_memorize_name">Zum Abfragen abdecken</string>
-    <string name="quick_memorize_prompt">Verdecke die Schlüsselbegriffe, Antworten und Fakten in diesem Teil mit Haftnotizen, eine für jede Sache, die ich mir merken soll, damit ich mich selbst abfragen kann.</string>
+    <string name="quick_memorize_prompt">Verdecke die Schlüsselbegriffe, Antworten und Fakten in diesem Teil mit Abdeckband, ein Streifen für jede Sache, die ich mir merken soll, damit ich mich selbst abfragen kann.</string>
     <string name="quick_picture_name">Zeichne es</string>
     <string name="quick_picture_prompt">Zeichne ein klares Bild, das mir hilft, das zu verstehen, und setze es auf eine freie Stelle in der Notiz.</string>
     <string name="quick_explain_name">Erklären</string>

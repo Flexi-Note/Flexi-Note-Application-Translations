@@ -207,6 +207,7 @@
     <string name="md_numbered">Lista numerada</string>
     <string name="md_check">Lista de tareas</string>
     <string name="tool_sticky">Nota adhesiva</string>
+    <string name="tool_tape">Cinta para tapar</string>
     <string name="sticky_show_all">Mostrar todas en esta página</string>
     <string name="sticky_hide_all">Tapar todas en esta página</string>
     <string name="layers_title">Capas</string>
@@ -245,6 +246,7 @@
     <string name="highlight_straight">Recta</string>
     <string name="option_erase_part">Borrar solo por donde pasa el borrador</string>
     <string name="option_erase_highlights_only">Borrar solo el resaltador</string>
+    <string name="option_erase_tape_only">Borrar solo la cinta</string>
     <string name="option_eraser_goes_back">Volver a la última herramienta después de borrar</string>
     <string name="erase_whole">Trazo entero</string>
     <string name="erase_part">Solo bajo el borrador</string>
@@ -259,6 +261,7 @@
     <string name="kind_images">Imágenes</string>
     <string name="kind_graphs">Gráficas</string>
     <string name="kind_stickies">Notas adhesivas</string>
+    <string name="kind_tape">Cinta</string>
     <string name="action_paste">Pegar</string>
     <string name="action_copy">Copiar</string>
     <string name="action_cut">Cortar</string>
@@ -459,7 +462,7 @@
     <string name="ai_use_as_solution">Usar como la solución a calificar</string>
     <string name="ai_use_as_problem">Añadir como el problema</string>
     <string name="quick_memorize_name">Tapar para repasar</string>
-    <string name="quick_memorize_prompt">Tapa con notas adhesivas los términos clave, las respuestas y los datos de esta parte, una por cada cosa que deba recordar, para que pueda ponerme a prueba.</string>
+    <string name="quick_memorize_prompt">Tapa con cinta los términos clave, las respuestas y los datos de esta parte, una tira por cada cosa que deba recordar, para que pueda ponerme a prueba.</string>
     <string name="quick_picture_name">Dibújalo</string>
     <string name="quick_picture_prompt">Dibuja una imagen clara que me ayude a entender esto y ponla en un espacio vacío de la nota.</string>
     <string name="quick_explain_name">Explicar</string>

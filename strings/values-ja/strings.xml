@@ -195,6 +195,7 @@
     <string name="md_numbered">番号付きリスト</string>
     <string name="md_check">チェックリスト</string>
     <string name="tool_sticky">付箋</string>
+    <string name="tool_tape">隠しテープ</string>
     <string name="sticky_show_all">このページの付箋をすべて表示</string>
     <string name="sticky_hide_all">このページの付箋をすべて隠す</string>
     <string name="layers_title">レイヤー</string>
@@ -233,6 +234,7 @@
     <string name="highlight_straight">まっすぐ</string>
     <string name="option_erase_part">消しゴムが通った部分だけ消す</string>
     <string name="option_erase_highlights_only">蛍光ペンだけ消す</string>
+    <string name="option_erase_tape_only">テープだけ消す</string>
     <string name="option_eraser_goes_back">消した後に前のツールに戻る</string>
     <string name="erase_whole">ストローク全体</string>
     <string name="erase_part">通った部分だけ</string>
@@ -247,6 +249,7 @@
     <string name="kind_images">画像</string>
     <string name="kind_graphs">グラフ</string>
     <string name="kind_stickies">付箋</string>
+    <string name="kind_tape">テープ</string>
     <string name="action_paste">貼り付け</string>
     <string name="action_copy">コピー</string>
     <string name="action_cut">切り取り</string>
@@ -447,7 +450,7 @@
     <string name="ai_use_as_solution">採点する解答にする</string>
     <string name="ai_use_as_problem">問題として追加</string>
     <string name="quick_memorize_name">暗記用に隠す</string>
-    <string name="quick_memorize_prompt">この部分の重要な用語、答え、事実を、覚えるもの 1 つにつき 1 枚の付箋で隠して。自分でテストできるようにしたい。</string>
+    <string name="quick_memorize_prompt">この部分の重要な用語、答え、事実を、覚えるもの 1 つにつき 1 本の隠しテープで隠して。自分でテストできるようにしたい。</string>
     <string name="quick_picture_name">絵にする</string>
     <string name="quick_picture_prompt">この内容の理解に役立つ分かりやすい絵を 1 枚描いて、ノートの空いている場所に置いて。</string>
     <string name="quick_explain_name">説明</string>

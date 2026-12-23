@@ -201,6 +201,7 @@
     <string name="md_numbered">क्रमांकित सूची</string>
     <string name="md_check">चेकलिस्ट</string>
     <string name="tool_sticky">स्टिकी नोट</string>
+    <string name="tool_tape">छिपाने वाला टेप</string>
     <string name="sticky_show_all">इस पेज पर सभी दिखाएं</string>
     <string name="sticky_hide_all">इस पेज पर सभी ढकें</string>
     <string name="layers_title">परतें</string>
@@ -239,6 +240,7 @@
     <string name="highlight_straight">सीधी</string>
     <string name="option_erase_part">सिर्फ़ वहीं मिटाएं जहां इरेज़र गुज़रे</string>
     <string name="option_erase_highlights_only">सिर्फ़ हाइलाइटर मिटाएं</string>
+    <string name="option_erase_tape_only">सिर्फ़ टेप मिटाएँ</string>
     <string name="option_eraser_goes_back">मिटाने के बाद पिछले टूल पर लौटें</string>
     <string name="erase_whole">पूरा स्ट्रोक</string>
     <string name="erase_part">सिर्फ़ रबर के नीचे</string>
@@ -253,6 +255,7 @@
     <string name="kind_images">इमेज</string>
     <string name="kind_graphs">ग्राफ़</string>
     <string name="kind_stickies">स्टिकी नोट</string>
+    <string name="kind_tape">टेप</string>
     <string name="action_paste">चिपकाएं</string>
     <string name="action_copy">कॉपी करें</string>
     <string name="action_cut">काटें</string>
@@ -453,7 +456,7 @@
     <string name="ai_use_as_solution">जांच के लिए हल मानें</string>
     <string name="ai_use_as_problem">सवाल के रूप में जोड़ें</string>
     <string name="quick_memorize_name">याद करने के लिए ढकें</string>
-    <string name="quick_memorize_prompt">इस हिस्से के मुख्य शब्दों, जवाबों और तथ्यों को स्टिकी नोट से ढक दो, याद करने वाली हर चीज़ के लिए एक, ताकि मैं खुद को परख सकूं।</string>
+    <string name="quick_memorize_prompt">इस हिस्से के मुख्य शब्दों, जवाबों और तथ्यों को छिपाने वाले टेप से ढक दो, याद करने वाली हर चीज़ के लिए एक पट्टी, ताकि मैं खुद को परख सकूं।</string>
     <string name="quick_picture_name">चित्र बनाओ</string>
     <string name="quick_picture_prompt">एक साफ़ चित्र बनाओ जो मुझे इसे समझने में मदद करे, और उसे नोट की खाली जगह पर रख दो।</string>
     <string name="quick_explain_name">समझाएं</string>

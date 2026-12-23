@@ -195,6 +195,7 @@
     <string name="md_numbered">Danh sách đánh số</string>
     <string name="md_check">Danh sách kiểm</string>
     <string name="tool_sticky">Giấy nhớ</string>
+    <string name="tool_tape">Băng che</string>
     <string name="sticky_show_all">Hiện tất cả trên trang này</string>
     <string name="sticky_hide_all">Che tất cả trên trang này</string>
     <string name="layers_title">Lớp</string>
@@ -233,6 +234,7 @@
     <string name="highlight_straight">Thẳng</string>
     <string name="option_erase_part">Chỉ tẩy chỗ tẩy đi qua</string>
     <string name="option_erase_highlights_only">Chỉ tẩy bút dạ quang</string>
+    <string name="option_erase_tape_only">Chỉ xóa băng che</string>
     <string name="option_eraser_goes_back">Quay lại công cụ trước sau khi tẩy</string>
     <string name="erase_whole">Cả nét</string>
     <string name="erase_part">Chỉ dưới cục tẩy</string>
@@ -247,6 +249,7 @@
     <string name="kind_images">Ảnh</string>
     <string name="kind_graphs">Đồ thị</string>
     <string name="kind_stickies">Giấy nhớ</string>
+    <string name="kind_tape">Băng che</string>
     <string name="action_paste">Dán</string>
     <string name="action_copy">Sao chép</string>
     <string name="action_cut">Cắt</string>
@@ -447,7 +450,7 @@
     <string name="ai_use_as_solution">Dùng làm lời giải cần chấm</string>
     <string name="ai_use_as_problem">Thêm làm đề bài</string>
     <string name="quick_memorize_name">Che để ôn bài</string>
-    <string name="quick_memorize_prompt">Hãy che các thuật ngữ, đáp án và dữ kiện quan trọng trong phần này bằng giấy nhớ, mỗi mục cần nhớ một tờ, để tôi tự kiểm tra.</string>
+    <string name="quick_memorize_prompt">Hãy che các thuật ngữ, đáp án và dữ kiện quan trọng trong phần này bằng băng che, mỗi mục cần nhớ một dải, để tôi tự kiểm tra.</string>
     <string name="quick_picture_name">Vẽ hình</string>
     <string name="quick_picture_prompt">Hãy vẽ một hình rõ ràng giúp tôi hiểu nội dung này và đặt vào chỗ trống trong ghi chú.</string>
     <string name="quick_explain_name">Giải thích</string>

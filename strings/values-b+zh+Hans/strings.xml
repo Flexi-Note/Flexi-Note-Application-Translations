@@ -195,6 +195,7 @@
     <string name="md_numbered">编号列表</string>
     <string name="md_check">核对清单</string>
     <string name="tool_sticky">便利贴</string>
+    <string name="tool_tape">遮挡胶带</string>
     <string name="sticky_show_all">显示此页上的全部</string>
     <string name="sticky_hide_all">遮住此页上的全部</string>
     <string name="layers_title">图层</string>
@@ -233,6 +234,7 @@
     <string name="highlight_straight">画直线</string>
     <string name="option_erase_part">只擦除橡皮经过的部分</string>
     <string name="option_erase_highlights_only">只擦除荧光笔</string>
+    <string name="option_erase_tape_only">只擦除胶带</string>
     <string name="option_eraser_goes_back">擦除后返回上一个工具</string>
     <string name="erase_whole">整条笔画</string>
     <string name="erase_part">仅擦过的部分</string>
@@ -247,6 +249,7 @@
     <string name="kind_images">图片</string>
     <string name="kind_graphs">函数图</string>
     <string name="kind_stickies">便利贴</string>
+    <string name="kind_tape">胶带</string>
     <string name="action_paste">粘贴</string>
     <string name="action_copy">复制</string>
     <string name="action_cut">剪切</string>
@@ -447,7 +450,7 @@
     <string name="ai_use_as_solution">用作要批改的解答</string>
     <string name="ai_use_as_problem">添加为题目</string>
     <string name="quick_memorize_name">遮盖记忆</string>
-    <string name="quick_memorize_prompt">把这部分里的关键术语、答案和要点用便利贴遮住，每个要记的内容一张，让我可以自测。</string>
+    <string name="quick_memorize_prompt">把这部分里的关键术语、答案和要点用遮挡胶带遮住，每个要记的内容一条，让我可以自测。</string>
     <string name="quick_picture_name">画出来</string>
     <string name="quick_picture_prompt">画一幅清晰的图帮助我理解这部分内容，并放在笔记的空白处。</string>
     <string name="quick_explain_name">讲解</string>

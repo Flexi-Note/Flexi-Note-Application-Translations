@@ -213,6 +213,7 @@
     <string name="md_numbered">Нумерованный список</string>
     <string name="md_check">Список с флажками</string>
     <string name="tool_sticky">Стикер</string>
+    <string name="tool_tape">Скрывающая лента</string>
     <string name="sticky_show_all">Открыть все на этой странице</string>
     <string name="sticky_hide_all">Закрыть все на этой странице</string>
     <string name="layers_title">Слои</string>
@@ -251,6 +252,7 @@
     <string name="highlight_straight">Прямо</string>
     <string name="option_erase_part">Стирать только там, где проходит ластик</string>
     <string name="option_erase_highlights_only">Стирать только маркер</string>
+    <string name="option_erase_tape_only">Стирать только ленту</string>
     <string name="option_eraser_goes_back">После стирания возвращаться к прошлому инструменту</string>
     <string name="erase_whole">Весь штрих</string>
     <string name="erase_part">Только под ластиком</string>
@@ -265,6 +267,7 @@
     <string name="kind_images">Изображения</string>
     <string name="kind_graphs">Графики</string>
     <string name="kind_stickies">Стикеры</string>
+    <string name="kind_tape">Лента</string>
     <string name="action_paste">Вставить</string>
     <string name="action_copy">Копировать</string>
     <string name="action_cut">Вырезать</string>
@@ -465,7 +468,7 @@
     <string name="ai_use_as_solution">Проверить как решение</string>
     <string name="ai_use_as_problem">Добавить как задачу</string>
     <string name="quick_memorize_name">Закрыть для повторения</string>
-    <string name="quick_memorize_prompt">Закрой стикерами ключевые термины, ответы и факты в этой части, по одному стикеру на каждую вещь, которую нужно запомнить, чтобы можно было проверить себя.</string>
+    <string name="quick_memorize_prompt">Закрой скрывающей лентой ключевые термины, ответы и факты в этой части, по одной полоске на каждую вещь, которую нужно запомнить, чтобы можно было проверить себя.</string>
     <string name="quick_picture_name">Нарисовать</string>
     <string name="quick_picture_prompt">Нарисуй одну понятную картинку, которая поможет мне это понять, и помести её на свободное место в заметке.</string>
     <string name="quick_explain_name">Объяснить</string>

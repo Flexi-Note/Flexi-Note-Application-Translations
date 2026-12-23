@@ -195,6 +195,7 @@
     <string name="md_numbered">編號清單</string>
     <string name="md_check">核取清單</string>
     <string name="tool_sticky">便利貼</string>
+    <string name="tool_tape">遮蔽膠帶</string>
     <string name="sticky_show_all">顯示這一頁的全部便利貼</string>
     <string name="sticky_hide_all">蓋上這一頁的全部便利貼</string>
     <string name="layers_title">圖層</string>
@@ -233,6 +234,7 @@
     <string name="highlight_straight">畫直線</string>
     <string name="option_erase_part">只擦除橡皮擦經過的部分</string>
     <string name="option_erase_highlights_only">只擦除螢光筆</string>
+    <string name="option_erase_tape_only">只擦除膠帶</string>
     <string name="option_eraser_goes_back">擦除後回到上一個工具</string>
     <string name="erase_whole">整條筆畫</string>
     <string name="erase_part">僅擦過的部分</string>
@@ -247,6 +249,7 @@
     <string name="kind_images">圖片</string>
     <string name="kind_graphs">函數圖</string>
     <string name="kind_stickies">便利貼</string>
+    <string name="kind_tape">膠帶</string>
     <string name="action_paste">貼上</string>
     <string name="action_copy">複製</string>
     <string name="action_cut">剪下</string>
@@ -447,7 +450,7 @@
     <string name="ai_use_as_solution">作為要批改的解答</string>
     <string name="ai_use_as_problem">作為題目加入</string>
     <string name="quick_memorize_name">遮住背誦</string>
-    <string name="quick_memorize_prompt">用便利貼遮住這部分的關鍵詞、答案和重要事實，每一項各用一張，讓我可以自我測驗。</string>
+    <string name="quick_memorize_prompt">用遮蔽膠帶遮住這部分的關鍵詞、答案和重要事實，每一項各用一條，讓我可以自我測驗。</string>
     <string name="quick_picture_name">畫出來</string>
     <string name="quick_picture_prompt">畫一張清楚的圖幫助我理解這段內容，並放在筆記的空白處。</string>
     <string name="quick_explain_name">解說</string>

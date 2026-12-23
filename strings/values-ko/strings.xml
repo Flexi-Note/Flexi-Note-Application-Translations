@@ -197,6 +197,7 @@
     <string name="md_numbered">번호 목록</string>
     <string name="md_check">체크리스트</string>
     <string name="tool_sticky">스티키 노트</string>
+    <string name="tool_tape">가림 테이프</string>
     <string name="sticky_show_all">이 쪽 모두 보이기</string>
     <string name="sticky_hide_all">이 쪽 모두 가리기</string>
     <string name="layers_title">레이어</string>
@@ -235,6 +236,7 @@
     <string name="highlight_straight">곧게</string>
     <string name="option_erase_part">부분 지우기</string>
     <string name="option_erase_highlights_only">형광펜만 지우기</string>
+    <string name="option_erase_tape_only">테이프만 지우기</string>
     <string name="option_eraser_goes_back">지운 뒤 쓰던 도구로 돌아가기</string>
     <string name="erase_whole">획 전체</string>
     <string name="erase_part">지나간 부분만</string>
@@ -249,6 +251,7 @@
     <string name="kind_images">그림</string>
     <string name="kind_graphs">그래프</string>
     <string name="kind_stickies">스티키 노트</string>
+    <string name="kind_tape">테이프</string>
     <string name="action_paste">붙여넣기</string>
     <string name="action_copy">복사</string>
     <string name="action_cut">잘라내기</string>
@@ -450,7 +453,7 @@
     <string name="ai_use_as_solution">채점할 풀이로</string>
     <string name="ai_use_as_problem">문제로 추가</string>
     <string name="quick_memorize_name">암기 가리개</string>
-    <string name="quick_memorize_prompt">이 부분에서 외워야 할 핵심 낱말, 답, 사실을 하나씩 스티키 노트로 가려 줘. 스스로 시험해 볼 수 있게.</string>
+    <string name="quick_memorize_prompt">이 부분에서 외워야 할 핵심 낱말, 답, 사실을 하나씩 가림 테이프로 가려 줘. 스스로 시험해 볼 수 있게.</string>
     <string name="quick_picture_name">그림으로</string>
     <string name="quick_picture_prompt">이 내용을 이해하기 쉽게 그림 한 장으로 그려서 노트의 빈 곳에 넣어 줘.</string>
     <string name="quick_explain_name">설명</string>

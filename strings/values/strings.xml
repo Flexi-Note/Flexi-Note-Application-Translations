@@ -213,6 +213,7 @@
     <string name="md_numbered">Numbered list</string>
     <string name="md_check">Checklist</string>
     <string name="tool_sticky">Sticky note</string>
+    <string name="tool_tape">Hiding tape</string>
     <string name="sticky_show_all">Show all on this page</string>
     <string name="sticky_hide_all">Cover all on this page</string>
     <string name="layers_title">Layers</string>
@@ -252,6 +253,7 @@
     <string name="highlight_straight">Straight</string>
     <string name="option_erase_part">Erase only where the eraser passes</string>
     <string name="option_erase_highlights_only">Erase highlighter only</string>
+    <string name="option_erase_tape_only">Erase tape only</string>
     <string name="option_eraser_goes_back">Go back to the last tool after erasing</string>
     <!-- The two choices of the eraser's panel, as short names under pictures: the whole stroke goes, or only what was under the eraser. -->
     <string name="erase_whole">Whole stroke</string>
@@ -267,6 +269,7 @@
     <string name="kind_images">Images</string>
     <string name="kind_graphs">Graphs</string>
     <string name="kind_stickies">Sticky notes</string>
+    <string name="kind_tape">Tape</string>
     <string name="action_paste">Paste</string>
     <string name="action_copy">Copy</string>
     <string name="action_cut">Cut</string>
@@ -472,7 +475,7 @@
     <string name="ai_use_as_solution">Use as the solution to grade</string>
     <string name="ai_use_as_problem">Add as the problem</string>
     <string name="quick_memorize_name">Cover for recall</string>
-    <string name="quick_memorize_prompt">Hide the key terms, answers and facts in this part with sticky notes, one for each thing to recall, so I can test myself.</string>
+    <string name="quick_memorize_prompt">Hide the key terms, answers and facts in this part with hiding tape, one strip for each thing to recall, so I can test myself.</string>
     <string name="quick_picture_name">Draw it</string>
     <string name="quick_picture_prompt">Draw one clear picture that helps me understand this, and put it on empty space in the note.</string>
     <string name="quick_explain_name">Explain</string>

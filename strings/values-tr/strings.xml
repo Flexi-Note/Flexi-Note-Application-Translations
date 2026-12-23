@@ -201,6 +201,7 @@
     <string name="md_numbered">Numaralı liste</string>
     <string name="md_check">Kontrol listesi</string>
     <string name="tool_sticky">Yapışkan not</string>
+    <string name="tool_tape">Gizleme bandı</string>
     <string name="sticky_show_all">Bu sayfadakilerin tümünü göster</string>
     <string name="sticky_hide_all">Bu sayfadakilerin tümünü kapat</string>
     <string name="layers_title">Katmanlar</string>
@@ -239,6 +240,7 @@
     <string name="highlight_straight">Düz</string>
     <string name="option_erase_part">Yalnızca silginin geçtiği yeri sil</string>
     <string name="option_erase_highlights_only">Yalnızca fosforlu kalemi sil</string>
+    <string name="option_erase_tape_only">Yalnızca bandı sil</string>
     <string name="option_eraser_goes_back">Sildikten sonra önceki araca dön</string>
     <string name="erase_whole">Tüm çizgi</string>
     <string name="erase_part">Yalnızca silginin altı</string>
@@ -253,6 +255,7 @@
     <string name="kind_images">Resimler</string>
     <string name="kind_graphs">Grafikler</string>
     <string name="kind_stickies">Yapışkan notlar</string>
+    <string name="kind_tape">Bant</string>
     <string name="action_paste">Yapıştır</string>
     <string name="action_copy">Kopyala</string>
     <string name="action_cut">Kes</string>
@@ -453,7 +456,7 @@
     <string name="ai_use_as_solution">Puanlanacak çözüm olarak kullan</string>
     <string name="ai_use_as_problem">Soru olarak ekle</string>
     <string name="quick_memorize_name">Ezber için kapat</string>
-    <string name="quick_memorize_prompt">Bu bölümdeki anahtar terimleri, yanıtları ve bilgileri, hatırlanacak her şey için bir tane olacak şekilde yapışkan notlarla gizle; böylece kendimi sınayabileyim.</string>
+    <string name="quick_memorize_prompt">Bu bölümdeki anahtar terimleri, yanıtları ve bilgileri, hatırlanacak her şey için bir şerit olacak şekilde gizleme bandıyla gizle; böylece kendimi sınayabileyim.</string>
     <string name="quick_picture_name">Çiz</string>
     <string name="quick_picture_prompt">Bunu anlamama yardımcı olacak tek bir açık resim çiz ve notun boş bir yerine koy.</string>
     <string name="quick_explain_name">Açıkla</string>

@@ -207,6 +207,7 @@
     <string name="md_numbered">Liste numérotée</string>
     <string name="md_check">Cases à cocher</string>
     <string name="tool_sticky">Pense-bête</string>
+    <string name="tool_tape">Ruban cache</string>
     <string name="sticky_show_all">Tout afficher sur cette page</string>
     <string name="sticky_hide_all">Tout recouvrir sur cette page</string>
     <string name="layers_title">Calques</string>
@@ -245,6 +246,7 @@
     <string name="highlight_straight">Droit</string>
     <string name="option_erase_part">Effacer seulement là où passe la gomme</string>
     <string name="option_erase_highlights_only">Effacer uniquement le surligneur</string>
+    <string name="option_erase_tape_only">Effacer seulement le ruban</string>
     <string name="option_eraser_goes_back">Revenir au dernier outil après avoir effacé</string>
     <string name="erase_whole">Trait entier</string>
     <string name="erase_part">Sous la gomme seulement</string>
@@ -259,6 +261,7 @@
     <string name="kind_images">Images</string>
     <string name="kind_graphs">Graphiques</string>
     <string name="kind_stickies">Pense-bêtes</string>
+    <string name="kind_tape">Ruban</string>
     <string name="action_paste">Coller</string>
     <string name="action_copy">Copier</string>
     <string name="action_cut">Couper</string>
@@ -459,7 +462,7 @@
     <string name="ai_use_as_solution">Utiliser comme solution à corriger</string>
     <string name="ai_use_as_problem">Ajouter comme énoncé</string>
     <string name="quick_memorize_name">Cacher pour réviser</string>
-    <string name="quick_memorize_prompt">Cache les termes clés, les réponses et les faits de cette partie avec des pense-bêtes, un par élément à retenir, pour que je puisse m\'interroger.</string>
+    <string name="quick_memorize_prompt">Cache les termes clés, les réponses et les faits de cette partie avec du ruban cache, une bande par élément à retenir, pour que je puisse m\'interroger.</string>
     <string name="quick_picture_name">Dessine-le</string>
     <string name="quick_picture_prompt">Dessine une image claire qui m\'aide à comprendre ceci, et place-la dans un espace vide de la note.</string>
     <string name="quick_explain_name">Expliquer</string>

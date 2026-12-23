@@ -195,6 +195,7 @@
     <string name="md_numbered">รายการลำดับเลข</string>
     <string name="md_check">รายการตรวจสอบ</string>
     <string name="tool_sticky">สติกกี้โน้ต</string>
+    <string name="tool_tape">เทปปิดบัง</string>
     <string name="sticky_show_all">แสดงทั้งหมดในหน้านี้</string>
     <string name="sticky_hide_all">บังทั้งหมดในหน้านี้</string>
     <string name="layers_title">เลเยอร์</string>
@@ -233,6 +234,7 @@
     <string name="highlight_straight">เส้นตรง</string>
     <string name="option_erase_part">ลบเฉพาะส่วนที่ยางลบผ่าน</string>
     <string name="option_erase_highlights_only">ลบเฉพาะปากกาเน้นข้อความ</string>
+    <string name="option_erase_tape_only">ลบเฉพาะเทป</string>
     <string name="option_eraser_goes_back">กลับไปใช้เครื่องมือเดิมหลังลบ</string>
     <string name="erase_whole">ทั้งเส้น</string>
     <string name="erase_part">เฉพาะส่วนที่ยางลบผ่าน</string>
@@ -247,6 +249,7 @@
     <string name="kind_images">รูปภาพ</string>
     <string name="kind_graphs">กราฟ</string>
     <string name="kind_stickies">สติกกี้โน้ต</string>
+    <string name="kind_tape">เทป</string>
     <string name="action_paste">วาง</string>
     <string name="action_copy">คัดลอก</string>
     <string name="action_cut">ตัด</string>
@@ -447,7 +450,7 @@
     <string name="ai_use_as_solution">ใช้เป็นวิธีทำที่จะตรวจ</string>
     <string name="ai_use_as_problem">เพิ่มเป็นโจทย์</string>
     <string name="quick_memorize_name">บังเพื่อท่องจำ</string>
-    <string name="quick_memorize_prompt">ซ่อนคำสำคัญ คำตอบ และข้อเท็จจริงในส่วนนี้ด้วยสติกกี้โน้ต หนึ่งแผ่นต่อหนึ่งสิ่งที่ต้องจำ เพื่อให้ฉันทดสอบตัวเองได้</string>
+    <string name="quick_memorize_prompt">ซ่อนคำสำคัญ คำตอบ และข้อเท็จจริงในส่วนนี้ด้วยเทปปิดบัง หนึ่งแถบต่อหนึ่งสิ่งที่ต้องจำ เพื่อให้ฉันทดสอบตัวเองได้</string>
     <string name="quick_picture_name">วาดรูป</string>
     <string name="quick_picture_prompt">วาดรูปที่ชัดเจนหนึ่งรูปที่ช่วยให้ฉันเข้าใจเรื่องนี้ แล้ววางไว้ในพื้นที่ว่างของโน้ต</string>
     <string name="quick_explain_name">อธิบาย</string>

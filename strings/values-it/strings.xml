@@ -207,6 +207,7 @@
     <string name="md_numbered">Elenco numerato</string>
     <string name="md_check">Checklist</string>
     <string name="tool_sticky">Nota adesiva</string>
+    <string name="tool_tape">Nastro copri</string>
     <string name="sticky_show_all">Mostra tutte in questa pagina</string>
     <string name="sticky_hide_all">Copri tutte in questa pagina</string>
     <string name="layers_title">Livelli</string>
@@ -245,6 +246,7 @@
     <string name="highlight_straight">Dritta</string>
     <string name="option_erase_part">Cancella solo dove passa la gomma</string>
     <string name="option_erase_highlights_only">Cancella solo l\'evidenziatore</string>
+    <string name="option_erase_tape_only">Cancella solo il nastro</string>
     <string name="option_eraser_goes_back">Torna all\'ultimo strumento dopo aver cancellato</string>
     <string name="erase_whole">Tratto intero</string>
     <string name="erase_part">Solo sotto la gomma</string>
@@ -259,6 +261,7 @@
     <string name="kind_images">Immagini</string>
     <string name="kind_graphs">Grafici</string>
     <string name="kind_stickies">Note adesive</string>
+    <string name="kind_tape">Nastro</string>
     <string name="action_paste">Incolla</string>
     <string name="action_copy">Copia</string>
     <string name="action_cut">Taglia</string>
@@ -459,7 +462,7 @@
     <string name="ai_use_as_solution">Usa come soluzione da correggere</string>
     <string name="ai_use_as_problem">Aggiungi come problema</string>
     <string name="quick_memorize_name">Copri per ripassare</string>
-    <string name="quick_memorize_prompt">Nascondi i termini chiave, le risposte e i fatti di questa parte con note adesive, una per ogni cosa da ricordare, così posso mettermi alla prova.</string>
+    <string name="quick_memorize_prompt">Nascondi i termini chiave, le risposte e i fatti di questa parte con il nastro copri, una striscia per ogni cosa da ricordare, così posso mettermi alla prova.</string>
     <string name="quick_picture_name">Disegnalo</string>
     <string name="quick_picture_prompt">Disegna un\'immagine chiara che mi aiuti a capire questo e mettila in uno spazio vuoto della nota.</string>
     <string name="quick_explain_name">Spiega</string>

@@ -213,6 +213,7 @@
     <string name="md_numbered">Lista numerowana</string>
     <string name="md_check">Lista kontrolna</string>
     <string name="tool_sticky">Karteczka</string>
+    <string name="tool_tape">Taśma zakrywająca</string>
     <string name="sticky_show_all">Pokaż wszystkie na tej stronie</string>
     <string name="sticky_hide_all">Zakryj wszystkie na tej stronie</string>
     <string name="layers_title">Warstwy</string>
@@ -251,6 +252,7 @@
     <string name="highlight_straight">Prosto</string>
     <string name="option_erase_part">Wymazuj tylko tam, gdzie przejdzie gumka</string>
     <string name="option_erase_highlights_only">Wymazuj tylko zakreślacz</string>
+    <string name="option_erase_tape_only">Wymazuj tylko taśmę</string>
     <string name="option_eraser_goes_back">Po wymazaniu wróć do poprzedniego narzędzia</string>
     <string name="erase_whole">Cała kreska</string>
     <string name="erase_part">Tylko pod gumką</string>
@@ -265,6 +267,7 @@
     <string name="kind_images">Obrazy</string>
     <string name="kind_graphs">Wykresy</string>
     <string name="kind_stickies">Karteczki</string>
+    <string name="kind_tape">Taśma</string>
     <string name="action_paste">Wklej</string>
     <string name="action_copy">Kopiuj</string>
     <string name="action_cut">Wytnij</string>
@@ -465,7 +468,7 @@
     <string name="ai_use_as_solution">Użyj jako rozwiązania do oceny</string>
     <string name="ai_use_as_problem">Dodaj jako zadanie</string>
     <string name="quick_memorize_name">Zakryj do powtórki</string>
-    <string name="quick_memorize_prompt">Zakryj karteczkami kluczowe pojęcia, odpowiedzi i fakty w tym fragmencie, po jednej na każdą rzecz do zapamiętania, żeby można było się sprawdzić.</string>
+    <string name="quick_memorize_prompt">Zakryj taśmą kluczowe pojęcia, odpowiedzi i fakty w tym fragmencie, po jednym pasku na każdą rzecz do zapamiętania, żeby można było się sprawdzić.</string>
     <string name="quick_picture_name">Narysuj</string>
     <string name="quick_picture_prompt">Narysuj jeden czytelny obrazek, który pomoże mi to zrozumieć, i umieść go w pustym miejscu notatki.</string>
     <string name="quick_explain_name">Wyjaśnij</string>

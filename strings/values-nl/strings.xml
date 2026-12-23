@@ -201,6 +201,7 @@
     <string name="md_numbered">Genummerde lijst</string>
     <string name="md_check">Checklist</string>
     <string name="tool_sticky">Plaknotitie</string>
+    <string name="tool_tape">Afdektape</string>
     <string name="sticky_show_all">Alles op deze pagina tonen</string>
     <string name="sticky_hide_all">Alles op deze pagina afdekken</string>
     <string name="layers_title">Lagen</string>
@@ -239,6 +240,7 @@
     <string name="highlight_straight">Recht</string>
     <string name="option_erase_part">Alleen wissen waar de gum langskomt</string>
     <string name="option_erase_highlights_only">Alleen markeerstift wissen</string>
+    <string name="option_erase_tape_only">Alleen tape wissen</string>
     <string name="option_eraser_goes_back">Na het wissen terug naar het vorige gereedschap</string>
     <string name="erase_whole">Hele streek</string>
     <string name="erase_part">Alleen onder de gum</string>
@@ -253,6 +255,7 @@
     <string name="kind_images">Afbeeldingen</string>
     <string name="kind_graphs">Grafieken</string>
     <string name="kind_stickies">Plaknotities</string>
+    <string name="kind_tape">Tape</string>
     <string name="action_paste">Plakken</string>
     <string name="action_copy">Kopiëren</string>
     <string name="action_cut">Knippen</string>
@@ -453,7 +456,7 @@
     <string name="ai_use_as_solution">Gebruiken als uitwerking om na te kijken</string>
     <string name="ai_use_as_problem">Toevoegen als opgave</string>
     <string name="quick_memorize_name">Afdekken om te leren</string>
-    <string name="quick_memorize_prompt">Verberg de kernbegrippen, antwoorden en feiten in dit deel met plaknotities, één voor elk ding om te onthouden, zodat ik mezelf kan overhoren.</string>
+    <string name="quick_memorize_prompt">Verberg de kernbegrippen, antwoorden en feiten in dit deel met afdektape, één strook voor elk ding om te onthouden, zodat ik mezelf kan overhoren.</string>
     <string name="quick_picture_name">Teken het</string>
     <string name="quick_picture_prompt">Teken één duidelijke afbeelding die me helpt dit te begrijpen, en zet die op een lege plek in de notitie.</string>
     <string name="quick_explain_name">Uitleggen</string>
