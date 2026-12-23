@@ -330,8 +330,11 @@
     <string name="settings_language">语言</string>
     <string name="settings_translate">帮助翻译此应用</string>
     <string name="settings_writing">书写</string>
-    <string name="settings_pen_button">按住笔侧键时擦除</string>
-    <string name="settings_pen_button_desc">按住笔侧键时，任何工具都会擦除。</string>
+    <string name="settings_pen_button">笔按钮</string>
+    <string name="settings_pen_button_desc">按住时擦除，或在笔悬停于屏幕上时按一下，在笔尖旁打开一张小工具卡。在 Galaxy 上，请先关闭用笔按钮打开浮窗指令。</string>
+    <string name="pen_button_none">无</string>
+    <string name="pen_button_erase">按住时擦除</string>
+    <string name="pen_button_tools">悬停按一下显示工具</string>
     <string name="settings_library_root">笔记库布局</string>
     <string name="settings_show_dates">在笔记库中显示日期</string>
     <string name="settings_show_dates_desc">在笔记名称下方显示最后修改时间。</string>

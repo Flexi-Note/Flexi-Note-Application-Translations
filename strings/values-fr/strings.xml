@@ -342,8 +342,11 @@
     <string name="settings_language">Langue</string>
     <string name="settings_translate">Aider à traduire l\'application</string>
     <string name="settings_writing">Écriture</string>
-    <string name="settings_pen_button">Gommer tant que le bouton du stylet est enfoncé</string>
-    <string name="settings_pen_button_desc">Tant que le bouton du stylet est maintenu, tout outil efface.</string>
+    <string name="settings_pen_button">Bouton du stylet</string>
+    <string name="settings_pen_button_desc">Efface tant qu\'il est maintenu, ou ouvre une petite carte d\'outils près de la pointe quand on clique avec le stylet en survol. Sur un Galaxy, désactivez d\'abord l\'ouverture d\'Air command avec le bouton du stylet.</string>
+    <string name="pen_button_none">Rien</string>
+    <string name="pen_button_erase">Efface tant qu\'il est maintenu</string>
+    <string name="pen_button_tools">Affiche les outils sur un clic en l\'air</string>
     <string name="settings_library_root">Disposition de la bibliothèque</string>
     <string name="settings_show_dates">Afficher les dates dans la bibliothèque</string>
     <string name="settings_show_dates_desc">Sous le nom de chaque note, la date de sa dernière modification.</string>

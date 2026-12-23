@@ -330,8 +330,11 @@
     <string name="settings_language">Ngôn ngữ</string>
     <string name="settings_translate">Giúp dịch ứng dụng</string>
     <string name="settings_writing">Viết</string>
-    <string name="settings_pen_button">Tẩy khi giữ nút bút</string>
-    <string name="settings_pen_button_desc">Khi giữ nút trên bút, công cụ nào cũng tẩy.</string>
+    <string name="settings_pen_button">Nút bút</string>
+    <string name="settings_pen_button_desc">Xóa khi giữ, hoặc mở một thẻ công cụ nhỏ cạnh đầu bút khi bấm một lần lúc bút lơ lửng trên màn hình. Trên Galaxy, hãy tắt mở Air command bằng nút bút trước.</string>
+    <string name="pen_button_none">Không làm gì</string>
+    <string name="pen_button_erase">Xóa khi giữ</string>
+    <string name="pen_button_tools">Hiện công cụ khi bấm trên không</string>
     <string name="settings_library_root">Bố cục thư viện</string>
     <string name="settings_show_dates">Hiện ngày trong thư viện</string>
     <string name="settings_show_dates_desc">Dưới tên mỗi ghi chú, lần sửa gần nhất.</string>

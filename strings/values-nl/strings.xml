@@ -336,8 +336,11 @@
     <string name="settings_language">Taal</string>
     <string name="settings_translate">Help mee de app te vertalen</string>
     <string name="settings_writing">Schrijven</string>
-    <string name="settings_pen_button">Wissen terwijl de penknop ingedrukt is</string>
-    <string name="settings_pen_button_desc">Zolang de knop op de pen ingedrukt is, gumt elk gereedschap.</string>
+    <string name="settings_pen_button">Penknop</string>
+    <string name="settings_pen_button_desc">Gumt zolang hij ingedrukt is, of opent een klein kaartje met gereedschap naast de punt bij een klik terwijl de pen boven het scherm zweeft. Zet op een Galaxy eerst het openen van Air command met de penknop uit.</string>
+    <string name="pen_button_none">Niets</string>
+    <string name="pen_button_erase">Gumt zolang ingedrukt</string>
+    <string name="pen_button_tools">Toont gereedschap bij een klik in de lucht</string>
     <string name="settings_library_root">Indeling van de bibliotheek</string>
     <string name="settings_show_dates">Datums tonen in de bibliotheek</string>
     <string name="settings_show_dates_desc">Onder de naam van elke notitie, wanneer die voor het laatst is gewijzigd.</string>

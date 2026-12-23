@@ -336,8 +336,11 @@
     <string name="settings_language">Sprache</string>
     <string name="settings_translate">Beim Übersetzen der App helfen</string>
     <string name="settings_writing">Schreiben</string>
-    <string name="settings_pen_button">Radieren, solange die Stifttaste gedrückt ist</string>
-    <string name="settings_pen_button_desc">Solange die Taste am Stift gedrückt ist, radiert jedes Werkzeug.</string>
+    <string name="settings_pen_button">Stifttaste</string>
+    <string name="settings_pen_button_desc">Radiert, solange sie gehalten wird, oder öffnet bei einem Klick mit schwebendem Stift eine kleine Werkzeugkarte neben der Spitze. Auf einem Galaxy zuerst das Öffnen von Air Command mit der Stifttaste ausschalten.</string>
+    <string name="pen_button_none">Nichts</string>
+    <string name="pen_button_erase">Radiert, solange gehalten</string>
+    <string name="pen_button_tools">Zeigt Werkzeuge bei Klick in der Luft</string>
     <string name="settings_library_root">Aufbau der Bibliothek</string>
     <string name="settings_show_dates">Daten in der Bibliothek anzeigen</string>
     <string name="settings_show_dates_desc">Unter dem Namen jeder Notiz, wann sie zuletzt geändert wurde.</string>

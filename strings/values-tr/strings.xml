@@ -336,8 +336,11 @@
     <string name="settings_language">Dil</string>
     <string name="settings_translate">Uygulamayı çevirmeye yardım edin</string>
     <string name="settings_writing">Yazma</string>
-    <string name="settings_pen_button">Kalem düğmesi basılıyken sil</string>
-    <string name="settings_pen_button_desc">Kalemin düğmesi basılı tutulduğu sürece her araç siler.</string>
+    <string name="settings_pen_button">Kalem düğmesi</string>
+    <string name="settings_pen_button_desc">Basılı tutulduğunda siler ya da kalem ekranın üzerinde havadayken bir kez basıldığında ucun yanında küçük bir araç kartı açar. Galaxy\'de önce kalem düğmesiyle Air command açmayı kapatın.</string>
+    <string name="pen_button_none">Hiçbir şey</string>
+    <string name="pen_button_erase">Basılı tutulduğunda siler</string>
+    <string name="pen_button_tools">Havada basınca araçları gösterir</string>
     <string name="settings_library_root">Kitaplık düzeni</string>
     <string name="settings_show_dates">Kitaplıkta tarihleri göster</string>
     <string name="settings_show_dates_desc">Her notun adının altında en son ne zaman değiştirildiği.</string>

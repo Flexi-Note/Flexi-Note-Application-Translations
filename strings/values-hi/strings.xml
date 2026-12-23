@@ -336,8 +336,11 @@
     <string name="settings_language">भाषा</string>
     <string name="settings_translate">ऐप का अनुवाद करने में मदद करें</string>
     <string name="settings_writing">लिखना</string>
-    <string name="settings_pen_button">पेन का बटन दबाए रखने पर मिटाएं</string>
-    <string name="settings_pen_button_desc">पेन का बटन दबाए रखने पर कोई भी टूल मिटाता है।</string>
+    <string name="settings_pen_button">पेन बटन</string>
+    <string name="settings_pen_button_desc">दबाए रखने पर मिटाता है, या पेन को स्क्रीन के ऊपर उठाए हुए एक बार दबाने पर नोक के पास औज़ारों का छोटा कार्ड खोलता है। Galaxy पर पहले पेन बटन से Air command खोलना बंद करें।</string>
+    <string name="pen_button_none">कुछ नहीं</string>
+    <string name="pen_button_erase">दबाए रखने पर मिटाए</string>
+    <string name="pen_button_tools">हवा में दबाने पर औज़ार दिखाए</string>
     <string name="settings_library_root">लाइब्रेरी का लेआउट</string>
     <string name="settings_show_dates">लाइब्रेरी में तारीखें दिखाएं</string>
     <string name="settings_show_dates_desc">हर नोट के नाम के नीचे, उसे आख़िरी बार कब बदला गया।</string>

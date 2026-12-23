@@ -330,8 +330,11 @@
     <string name="settings_language">Bahasa</string>
     <string name="settings_translate">Bantu menerjemahkan aplikasi</string>
     <string name="settings_writing">Menulis</string>
-    <string name="settings_pen_button">Hapus selagi tombol pena ditekan</string>
-    <string name="settings_pen_button_desc">Selama tombol pena ditahan, alat apa pun menghapus.</string>
+    <string name="settings_pen_button">Tombol pena</string>
+    <string name="settings_pen_button_desc">Menghapus selama ditahan, atau membuka kartu alat kecil di dekat ujung pena saat ditekan dengan pena melayang di atas layar. Di Galaxy, matikan dulu membuka Air command dengan tombol pena.</string>
+    <string name="pen_button_none">Tidak ada</string>
+    <string name="pen_button_erase">Menghapus selama ditahan</string>
+    <string name="pen_button_tools">Menampilkan alat saat ditekan di udara</string>
     <string name="settings_library_root">Tata letak perpustakaan</string>
     <string name="settings_show_dates">Tampilkan tanggal di perpustakaan</string>
     <string name="settings_show_dates_desc">Di bawah nama setiap catatan, kapan terakhir diubah.</string>
