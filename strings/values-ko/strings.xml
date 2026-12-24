@@ -342,11 +342,6 @@
     <string name="settings_language">언어</string>
     <string name="settings_translate">앱 번역에 참여</string>
     <string name="settings_writing">필기</string>
-    <string name="settings_pen_button">펜 버튼</string>
-    <string name="settings_pen_button_desc">누르고 있는 동안 지우거나, 펜을 화면 위에 띄운 채 한 번 누르면 펜 끝 옆에 작은 도구 카드를 엽니다. 갤럭시에서는 먼저 펜 버튼으로 에어 커맨드 열기를 꺼 주세요.</string>
-    <string name="pen_button_none">아무것도 안 함</string>
-    <string name="pen_button_erase">누르고 있는 동안 지우기</string>
-    <string name="pen_button_tools">띄운 채 누르면 도구 보기</string>
     <string name="settings_library_root">서재 표시 방식</string>
     <string name="settings_show_dates">서재에 날짜 보이기</string>
     <string name="settings_show_dates_desc">노트 이름 아래에 마지막으로 고친 때를 보여 줍니다.</string>

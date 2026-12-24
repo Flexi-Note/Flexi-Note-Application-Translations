@@ -362,13 +362,6 @@
     <!-- A row under the language choice that opens the public repository of the translations, where anyone can correct or add a language. -->
     <string name="settings_translate">Help translate the app</string>
     <string name="settings_writing">Writing</string>
-    <string name="settings_pen_button">Pen button</string>
-    <!-- The line under the pen-button switch in the settings. -->
-    <string name="settings_pen_button_desc">Erases while held, or opens a small card of tools by the pen\'s tip when clicked with the pen hovering. On a Galaxy, turn off opening Air command with the pen button first.</string>
-    <!-- The three things the pen button can do, in the settings' choice. -->
-    <string name="pen_button_none">Nothing</string>
-    <string name="pen_button_erase">Erases while held</string>
-    <string name="pen_button_tools">Shows tools on a click in the air</string>
     <string name="settings_library_root">Library layout</string>
     <string name="settings_show_dates">Show dates in the library</string>
     <!-- The line under the switch for dates in the library. -->

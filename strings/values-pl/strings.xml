@@ -358,11 +358,6 @@
     <string name="settings_language">Język</string>
     <string name="settings_translate">Pomóż tłumaczyć aplikację</string>
     <string name="settings_writing">Pisanie</string>
-    <string name="settings_pen_button">Przycisk rysika</string>
-    <string name="settings_pen_button_desc">Wymazuje, gdy jest przytrzymany, lub otwiera małą kartę narzędzi przy końcówce po kliknięciu z rysikiem uniesionym nad ekranem. Na Galaxy wyłącz najpierw otwieranie Air command przyciskiem rysika.</string>
-    <string name="pen_button_none">Nic</string>
-    <string name="pen_button_erase">Wymazuje, gdy przytrzymany</string>
-    <string name="pen_button_tools">Pokazuje narzędzia po kliknięciu w powietrzu</string>
     <string name="settings_library_root">Układ biblioteki</string>
     <string name="settings_show_dates">Pokazuj daty w bibliotece</string>
     <string name="settings_show_dates_desc">Pod nazwą każdej notatki, kiedy była ostatnio zmieniana.</string>

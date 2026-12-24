@@ -340,11 +340,6 @@
     <string name="settings_language">語言</string>
     <string name="settings_translate">協助翻譯這個應用程式</string>
     <string name="settings_writing">書寫</string>
-    <string name="settings_pen_button">筆按鈕</string>
-    <string name="settings_pen_button_desc">按住時擦除，或在筆懸停於螢幕上時按一下，在筆尖旁開啟一張小工具卡。在 Galaxy 上，請先關閉用筆按鈕開啟懸浮指令。</string>
-    <string name="pen_button_none">無</string>
-    <string name="pen_button_erase">按住時擦除</string>
-    <string name="pen_button_tools">懸停按一下顯示工具</string>
     <string name="settings_library_root">書庫版面</string>
     <string name="settings_show_dates">在書庫顯示日期</string>
     <string name="settings_show_dates_desc">在筆記名稱下方顯示最後修改時間。</string>

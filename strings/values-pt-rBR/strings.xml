@@ -352,11 +352,6 @@
     <string name="settings_language">Idioma</string>
     <string name="settings_translate">Ajude a traduzir o app</string>
     <string name="settings_writing">Escrita</string>
-    <string name="settings_pen_button">Botão da caneta</string>
-    <string name="settings_pen_button_desc">Apaga enquanto é segurado, ou abre um pequeno cartão de ferramentas junto à ponta ao clicar com a caneta pairando sobre a tela. Em um Galaxy, desative antes a abertura do Air command com o botão da caneta.</string>
-    <string name="pen_button_none">Nada</string>
-    <string name="pen_button_erase">Apaga enquanto segurado</string>
-    <string name="pen_button_tools">Mostra ferramentas ao clicar no ar</string>
     <string name="settings_library_root">Layout da biblioteca</string>
     <string name="settings_show_dates">Mostrar datas na biblioteca</string>
     <string name="settings_show_dates_desc">Abaixo do nome de cada nota, quando ela foi alterada pela última vez.</string>

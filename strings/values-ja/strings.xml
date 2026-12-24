@@ -340,11 +340,6 @@
     <string name="settings_language">言語</string>
     <string name="settings_translate">アプリの翻訳に協力する</string>
     <string name="settings_writing">手書き</string>
-    <string name="settings_pen_button">ペンボタン</string>
-    <string name="settings_pen_button_desc">押している間は消しゴムになるか、ペンを画面に浮かせたまま一度押すとペン先のそばに小さなツールカードを開きます。Galaxy では先にペンボタンでエアコマンドを開く設定をオフにしてください。</string>
-    <string name="pen_button_none">何もしない</string>
-    <string name="pen_button_erase">押している間は消す</string>
-    <string name="pen_button_tools">浮かせて押すとツールを表示</string>
     <string name="settings_library_root">ライブラリの表示</string>
     <string name="settings_show_dates">ライブラリに日付を表示</string>
     <string name="settings_show_dates_desc">ノート名の下に、最後に変更した日時を表示します。</string>

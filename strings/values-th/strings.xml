@@ -340,11 +340,6 @@
     <string name="settings_language">ภาษา</string>
     <string name="settings_translate">ช่วยแปลแอป</string>
     <string name="settings_writing">การเขียน</string>
-    <string name="settings_pen_button">ปุ่มปากกา</string>
-    <string name="settings_pen_button_desc">ลบขณะกดค้าง หรือเปิดการ์ดเครื่องมือเล็ก ๆ ข้างปลายปากกาเมื่อกดหนึ่งครั้งขณะปากกาลอยเหนือหน้าจอ บน Galaxy ให้ปิดการเปิด Air command ด้วยปุ่มปากกาก่อน</string>
-    <string name="pen_button_none">ไม่ทำอะไร</string>
-    <string name="pen_button_erase">ลบขณะกดค้าง</string>
-    <string name="pen_button_tools">แสดงเครื่องมือเมื่อกดกลางอากาศ</string>
     <string name="settings_library_root">เลย์เอาต์ไลบรารี</string>
     <string name="settings_show_dates">แสดงวันที่ในไลบรารี</string>
     <string name="settings_show_dates_desc">แสดงเวลาที่แก้ไขล่าสุดไว้ใต้ชื่อโน้ตแต่ละรายการ</string>

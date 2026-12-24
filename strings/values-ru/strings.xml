@@ -358,11 +358,6 @@
     <string name="settings_language">Язык</string>
     <string name="settings_translate">Помочь с переводом приложения</string>
     <string name="settings_writing">Письмо</string>
-    <string name="settings_pen_button">Кнопка пера</string>
-    <string name="settings_pen_button_desc">Стирает, пока удерживается, или открывает маленькую карточку инструментов у кончика при нажатии, когда перо парит над экраном. На Galaxy сначала отключите открытие Air command кнопкой пера.</string>
-    <string name="pen_button_none">Ничего</string>
-    <string name="pen_button_erase">Стирает, пока удерживается</string>
-    <string name="pen_button_tools">Показывает инструменты при нажатии в воздухе</string>
     <string name="settings_library_root">Вид библиотеки</string>
     <string name="settings_show_dates">Показывать даты в библиотеке</string>
     <string name="settings_show_dates_desc">Под именем каждой заметки — когда её меняли в последний раз.</string>

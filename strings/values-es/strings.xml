@@ -352,11 +352,6 @@
     <string name="settings_language">Idioma</string>
     <string name="settings_translate">Ayuda a traducir la aplicación</string>
     <string name="settings_writing">Escritura</string>
-    <string name="settings_pen_button">Botón del lápiz</string>
-    <string name="settings_pen_button_desc">Borra mientras se mantiene pulsado, o abre una pequeña tarjeta de herramientas junto a la punta al pulsarlo con el lápiz en el aire. En un Galaxy, desactiva antes abrir Air command con el botón del lápiz.</string>
-    <string name="pen_button_none">Nada</string>
-    <string name="pen_button_erase">Borra mientras se mantiene</string>
-    <string name="pen_button_tools">Muestra herramientas al pulsar en el aire</string>
     <string name="settings_library_root">Diseño de la biblioteca</string>
     <string name="settings_show_dates">Mostrar fechas en la biblioteca</string>
     <string name="settings_show_dates_desc">Debajo del nombre de cada nota, cuándo se cambió por última vez.</string>

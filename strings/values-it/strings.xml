@@ -352,11 +352,6 @@
     <string name="settings_language">Lingua</string>
     <string name="settings_translate">Aiuta a tradurre l\'app</string>
     <string name="settings_writing">Scrittura</string>
-    <string name="settings_pen_button">Pulsante della penna</string>
-    <string name="settings_pen_button_desc">Cancella finché è premuto, oppure apre una piccola scheda di strumenti vicino alla punta quando lo si preme con la penna sollevata sullo schermo. Su un Galaxy, disattiva prima l\'apertura di Air command con il pulsante della penna.</string>
-    <string name="pen_button_none">Niente</string>
-    <string name="pen_button_erase">Cancella finché è premuto</string>
-    <string name="pen_button_tools">Mostra gli strumenti con un clic in aria</string>
     <string name="settings_library_root">Layout della libreria</string>
     <string name="settings_show_dates">Mostra le date nella libreria</string>
     <string name="settings_show_dates_desc">Sotto il nome di ogni nota, la data della sua ultima modifica.</string>
