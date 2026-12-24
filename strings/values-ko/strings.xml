@@ -182,6 +182,7 @@
     <string name="tool_laser">레이저 포인터</string>
     <string name="option_laser_fades">바로 사라짐</string>
     <string name="option_laser_stays">네온처럼 남음</string>
+    <string name="option_laser_dot">점</string>
     <string name="action_clear_laser">레이저 자국 지우기</string>
     <string name="tool_text">글상자</string>
     <string name="text_style">글자 모양</string>
@@ -245,8 +246,7 @@
     <string name="highlight_free">손 가는 대로</string>
     <string name="highlight_straight">곧게</string>
     <string name="option_erase_part">부분 지우기</string>
-    <string name="option_erase_highlights_only">형광펜만 지우기</string>
-    <string name="option_erase_tape_only">테이프만 지우기</string>
+    <string name="eraser_takes">지우개로 지울 것</string>
     <string name="option_eraser_goes_back">지운 뒤 쓰던 도구로 돌아가기</string>
     <string name="erase_whole">획 전체</string>
     <string name="erase_part">지나간 부분만</string>
@@ -389,6 +389,9 @@
     <!-- AI (docs/product-spec.md, sections 6 and 7) -->
     <string name="tab_ai">AI</string>
     <string name="tool_ai">AI</string>
+    <string name="tool_record">녹음</string>
+    <string name="tool_timer">타이머</string>
+    <string name="tool_screen_record">화면 녹화</string>
     <string name="action_save">저장</string>
     <string name="action_edit">고치기</string>
     <string name="ai_target">AI가 다루는 노트</string>
@@ -406,6 +409,8 @@
     <string name="ai_send">보내기</string>
     <string name="ai_stop">멈추기</string>
     <string name="ai_painting">그림을 그리는 중…</string>
+    <string name="ai_searching">웹에서 찾는 중…</string>
+    <string name="ai_fetching">웹에서 파일을 가져오는 중…</string>
     <string name="ai_waiting">답을 기다리는 중…</string>
     <string name="ai_waiting_long">오래 걸리고 있습니다.</string>
     <string name="ai_tokens">쓴 토큰: 입력 %1$d · 출력 %2$d</string>
@@ -456,6 +461,8 @@
     <string name="grading_mark_in_note">노트에 표시 남기기</string>
     <string name="quick_insert">결과를 노트에 넣기</string>
     <string name="ai_apply_now">AI 조작을 바로 적용</string>
+    <string name="ai_use_web">AI가 웹을 쓰게 하기</string>
+    <string name="ai_use_web_note">웹에서 찾아보고, 그림·영상·소리를 노트에 가져올 수 있습니다. 찾는 말은 AI 회사와 위키미디어 공용으로 보내집니다.</string>
     <string name="scope_region">%1$s %2$d쪽의 고른 부분</string>
     <string name="scope_page">%1$s %2$d쪽</string>
     <string name="scope_current_page">지금 쪽</string>
@@ -773,6 +780,20 @@
     <string name="screen_record_saved_text">“%1$s”이(가) 기기의 동영상과 함께 Movies/Flexi-Note에 있습니다.</string>
     <string name="screen_record_share">공유</string>
     <string name="screen_record_failed">화면을 녹화하지 못했습니다.</string>
+    <string name="share_screen">화면 공유…</string>
+    <string name="screen_share_title">화면 공유</string>
+    <string name="screen_share_none">연결된 TV나 모니터가 없습니다. Smart View(Miracast)나 케이블로 연결하면 여기에 나타납니다.</string>
+    <string name="screen_share_connect">화면 연결</string>
+    <string name="screen_share_no_way">이 기기에는 열 수 있는 무선 디스플레이 설정이 없습니다.</string>
+    <string name="screen_share_onto">보낼 화면</string>
+    <string name="screen_share_area">보여 줄 범위</string>
+    <string name="screen_share_hint">다른 화면에는 노트만 나옵니다. 알림, 다른 앱, 메뉴, 대화 상자는 나오지 않습니다. 공유를 시작하기 전과 끝낸 뒤에는 평소처럼 기기 화면 전체가 나옵니다.</string>
+    <string name="screen_share_running">화면 공유 중</string>
+    <string name="screen_share_held">공유 잠시 멈춤</string>
+    <string name="screen_share_hold">화면 멈추기</string>
+    <string name="screen_share_resume">공유 계속</string>
+    <string name="screen_share_stop">공유 끝내기</string>
+    <string name="screen_share_failed">화면을 공유하지 못했습니다.</string>
     <string name="action_unbookmark">책갈피 떼기</string>
     <string name="action_move_to_note">다른 노트로 옮기기</string>
     <string name="action_full_screen">전체 화면</string>

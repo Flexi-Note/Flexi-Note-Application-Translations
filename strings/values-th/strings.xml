@@ -180,6 +180,7 @@
     <string name="tool_laser">เลเซอร์พอยน์เตอร์</string>
     <string name="option_laser_fades">จางหายทันที</string>
     <string name="option_laser_stays">ค้างไว้แบบไฟนีออน</string>
+    <string name="option_laser_dot">จุด</string>
     <string name="action_clear_laser">ล้างรอยเลเซอร์</string>
     <string name="tool_text">กล่องข้อความ</string>
     <string name="text_style">รูปแบบข้อความ</string>
@@ -243,8 +244,7 @@
     <string name="highlight_free">ตามมือ</string>
     <string name="highlight_straight">เส้นตรง</string>
     <string name="option_erase_part">ลบเฉพาะส่วนที่ยางลบผ่าน</string>
-    <string name="option_erase_highlights_only">ลบเฉพาะปากกาเน้นข้อความ</string>
-    <string name="option_erase_tape_only">ลบเฉพาะเทป</string>
+    <string name="eraser_takes">ยางลบลบ</string>
     <string name="option_eraser_goes_back">กลับไปใช้เครื่องมือเดิมหลังลบ</string>
     <string name="erase_whole">ทั้งเส้น</string>
     <string name="erase_part">เฉพาะส่วนที่ยางลบผ่าน</string>
@@ -386,6 +386,9 @@
 
     <string name="tab_ai">AI</string>
     <string name="tool_ai">AI</string>
+    <string name="tool_record">บันทึกเสียง</string>
+    <string name="tool_timer">ตัวจับเวลา</string>
+    <string name="tool_screen_record">บันทึกหน้าจอ</string>
     <string name="action_save">บันทึก</string>
     <string name="action_edit">แก้ไข</string>
     <string name="ai_target">โน้ตที่ AI ใช้งาน</string>
@@ -403,6 +406,8 @@
     <string name="ai_send">ส่ง</string>
     <string name="ai_stop">หยุด</string>
     <string name="ai_painting">กำลังวาดรูป…</string>
+    <string name="ai_searching">กำลังค้นหาบนเว็บ…</string>
+    <string name="ai_fetching">กำลังนำไฟล์มาจากเว็บ…</string>
     <string name="ai_waiting">กำลังรอคำตอบ…</string>
     <string name="ai_waiting_long">ใช้เวลานานกว่าปกติ</string>
     <string name="ai_tokens">โทเค็นที่ใช้: เข้า %1$d · ออก %2$d</string>
@@ -453,6 +458,8 @@
     <string name="grading_mark_in_note">ทำเครื่องหมายไว้ในโน้ต</string>
     <string name="quick_insert">ใส่ผลลัพธ์ลงในโน้ต</string>
     <string name="ai_apply_now">นำการแก้ไขของ AI ไปใช้ทันที</string>
+    <string name="ai_use_web">ให้ AI ใช้เว็บได้</string>
+    <string name="ai_use_web_note">AI ค้นหาข้อมูลและนำรูปภาพ วิดีโอ และเสียงมาใส่ในโน้ตได้ คำที่ค้นหาจะถูกส่งไปยังบริษัท AI และ Wikimedia Commons</string>
     <string name="scope_region">%1$s, ส่วนหนึ่งของหน้า %2$d</string>
     <string name="scope_page">%1$s, หน้า %2$d</string>
     <string name="scope_current_page">หน้าที่กำลังดู</string>
@@ -768,6 +775,20 @@
     <string name="screen_record_saved_text">“%1$s” อยู่ใน Movies/Flexi-Note ร่วมกับวิดีโอของอุปกรณ์</string>
     <string name="screen_record_share">แชร์</string>
     <string name="screen_record_failed">บันทึกหน้าจอไม่ได้</string>
+    <string name="share_screen">แชร์หน้าจอ…</string>
+    <string name="screen_share_title">แชร์หน้าจอ</string>
+    <string name="screen_share_none">ยังไม่ได้เชื่อมต่อทีวีหรือจอภาพ เชื่อมต่อด้วย Smart View (Miracast) หรือสาย แล้วจอนั้นจะปรากฏที่นี่</string>
+    <string name="screen_share_connect">เชื่อมต่อจอ</string>
+    <string name="screen_share_no_way">อุปกรณ์นี้ไม่มีการตั้งค่าจอแสดงผลไร้สายให้เปิด</string>
+    <string name="screen_share_onto">แสดงบน</string>
+    <string name="screen_share_area">สิ่งที่แสดง</string>
+    <string name="screen_share_hint">อีกจอหนึ่งจะแสดงเฉพาะโน้ต ไม่มีการแจ้งเตือน แอปอื่น เมนู หรือกล่องโต้ตอบ ก่อนเริ่มแชร์และหลังหยุดแชร์ จอนั้นจะแสดงทั้งหน้าจอของอุปกรณ์ตามปกติ</string>
+    <string name="screen_share_running">กำลังแชร์หน้าจอ</string>
+    <string name="screen_share_held">หยุดแชร์ชั่วคราว</string>
+    <string name="screen_share_hold">ค้างภาพไว้</string>
+    <string name="screen_share_resume">แชร์ต่อ</string>
+    <string name="screen_share_stop">หยุดแชร์</string>
+    <string name="screen_share_failed">ไม่สามารถแชร์หน้าจอได้</string>
     <string name="action_unbookmark">นำบุ๊กมาร์กออก</string>
     <string name="action_move_to_note">ย้ายไปโน้ตอื่น</string>
     <string name="action_full_screen">เต็มหน้าจอ</string>

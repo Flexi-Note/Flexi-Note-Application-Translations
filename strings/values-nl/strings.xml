@@ -186,6 +186,7 @@
     <string name="tool_laser">Laserpointer</string>
     <string name="option_laser_fades">Vervaagt meteen</string>
     <string name="option_laser_stays">Blijft staan, als neon</string>
+    <string name="option_laser_dot">Stip</string>
     <string name="action_clear_laser">Lasersporen wissen</string>
     <string name="tool_text">Tekstvak</string>
     <string name="text_style">Tekststijl</string>
@@ -249,8 +250,7 @@
     <string name="highlight_free">Uit de hand</string>
     <string name="highlight_straight">Recht</string>
     <string name="option_erase_part">Alleen wissen waar de gum langskomt</string>
-    <string name="option_erase_highlights_only">Alleen markeerstift wissen</string>
-    <string name="option_erase_tape_only">Alleen tape wissen</string>
+    <string name="eraser_takes">De gum wist</string>
     <string name="option_eraser_goes_back">Na het wissen terug naar het vorige gereedschap</string>
     <string name="erase_whole">Hele streek</string>
     <string name="erase_part">Alleen onder de gum</string>
@@ -392,6 +392,9 @@
 
     <string name="tab_ai">AI</string>
     <string name="tool_ai">AI</string>
+    <string name="tool_record">Audio opnemen</string>
+    <string name="tool_timer">Timer</string>
+    <string name="tool_screen_record">Scherm opnemen</string>
     <string name="action_save">Opslaan</string>
     <string name="action_edit">Bewerken</string>
     <string name="ai_target">Notitie waar de AI mee werkt</string>
@@ -409,6 +412,8 @@
     <string name="ai_send">Verzenden</string>
     <string name="ai_stop">Stoppen</string>
     <string name="ai_painting">Tekening wordt gemaakt…</string>
+    <string name="ai_searching">Zoeken op het web…</string>
+    <string name="ai_fetching">Bestand van het web ophalen…</string>
     <string name="ai_waiting">Wachten op het antwoord…</string>
     <string name="ai_waiting_long">Dit duurt even.</string>
     <string name="ai_tokens">Gebruikte tokens: %1$d in · %2$d uit</string>
@@ -459,6 +464,8 @@
     <string name="grading_mark_in_note">Markeringen in de notitie achterlaten</string>
     <string name="quick_insert">Resultaat in de notitie zetten</string>
     <string name="ai_apply_now">AI-bewerkingen meteen toepassen</string>
+    <string name="ai_use_web">De AI het web laten gebruiken</string>
+    <string name="ai_use_web_note">De AI kan dingen opzoeken en afbeeldingen, video\'s en geluiden in de notitie zetten. Waar de AI naar zoekt, gaat naar het AI-bedrijf en naar Wikimedia Commons.</string>
     <string name="scope_region">%1$s, deel van pagina %2$d</string>
     <string name="scope_page">%1$s, pagina %2$d</string>
     <string name="scope_current_page">Pagina in beeld</string>
@@ -782,6 +789,20 @@
     <string name="screen_record_saved_text">“%1$s” staat in Movies/Flexi-Note, bij de video’s van het apparaat.</string>
     <string name="screen_record_share">Delen</string>
     <string name="screen_record_failed">Het scherm kon niet worden opgenomen.</string>
+    <string name="share_screen">Scherm delen…</string>
+    <string name="screen_share_title">Scherm delen</string>
+    <string name="screen_share_none">Er is geen tv of monitor verbonden. Verbind er een met Smart View (Miracast) of een kabel, dan verschijnt die hier.</string>
+    <string name="screen_share_connect">Scherm verbinden</string>
+    <string name="screen_share_no_way">Dit apparaat heeft geen instellingen voor draadloze schermen om te openen.</string>
+    <string name="screen_share_onto">Getoond op</string>
+    <string name="screen_share_area">Wat wordt getoond</string>
+    <string name="screen_share_hint">Het andere scherm toont alleen de notitie: geen meldingen, andere apps, menu’s of dialoogvensters. Voordat het delen begint en nadat het stopt, toont het zoals gewoonlijk het hele apparaat.</string>
+    <string name="screen_share_running">Scherm wordt gedeeld</string>
+    <string name="screen_share_held">Delen gepauzeerd</string>
+    <string name="screen_share_hold">Beeld stilzetten</string>
+    <string name="screen_share_resume">Verder delen</string>
+    <string name="screen_share_stop">Delen stoppen</string>
+    <string name="screen_share_failed">Het scherm kon niet worden gedeeld.</string>
     <string name="action_unbookmark">Bladwijzer verwijderen</string>
     <string name="action_move_to_note">Naar een andere notitie verplaatsen</string>
     <string name="action_full_screen">Volledig scherm</string>

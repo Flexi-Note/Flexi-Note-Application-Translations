@@ -186,6 +186,7 @@
     <string name="tool_laser">Lazer işaretçi</string>
     <string name="option_laser_fades">Hemen kaybolur</string>
     <string name="option_laser_stays">Neon gibi kalır</string>
+    <string name="option_laser_dot">Nokta</string>
     <string name="action_clear_laser">Lazer izlerini temizle</string>
     <string name="tool_text">Metin kutusu</string>
     <string name="text_style">Metin stili</string>
@@ -249,8 +250,7 @@
     <string name="highlight_free">Serbest</string>
     <string name="highlight_straight">Düz</string>
     <string name="option_erase_part">Yalnızca silginin geçtiği yeri sil</string>
-    <string name="option_erase_highlights_only">Yalnızca fosforlu kalemi sil</string>
-    <string name="option_erase_tape_only">Yalnızca bandı sil</string>
+    <string name="eraser_takes">Silginin sildikleri</string>
     <string name="option_eraser_goes_back">Sildikten sonra önceki araca dön</string>
     <string name="erase_whole">Tüm çizgi</string>
     <string name="erase_part">Yalnızca silginin altı</string>
@@ -392,6 +392,9 @@
 
     <string name="tab_ai">AI</string>
     <string name="tool_ai">AI</string>
+    <string name="tool_record">Ses kaydet</string>
+    <string name="tool_timer">Zamanlayıcı</string>
+    <string name="tool_screen_record">Ekranı kaydet</string>
     <string name="action_save">Kaydet</string>
     <string name="action_edit">Düzenle</string>
     <string name="ai_target">Yapay zekanın üzerinde çalıştığı not</string>
@@ -409,6 +412,8 @@
     <string name="ai_send">Gönder</string>
     <string name="ai_stop">Durdur</string>
     <string name="ai_painting">Resim çiziliyor…</string>
+    <string name="ai_searching">Web\'de aranıyor…</string>
+    <string name="ai_fetching">Web\'den dosya alınıyor…</string>
     <string name="ai_waiting">Yanıt bekleniyor…</string>
     <string name="ai_waiting_long">Bu biraz uzun sürüyor.</string>
     <string name="ai_tokens">Kullanılan jeton: %1$d giriş · %2$d çıkış</string>
@@ -459,6 +464,8 @@
     <string name="grading_mark_in_note">Notta işaret bırak</string>
     <string name="quick_insert">Sonucu nota ekle</string>
     <string name="ai_apply_now">AI düzenlemelerini hemen uygula</string>
+    <string name="ai_use_web">AI web\'i kullanabilsin</string>
+    <string name="ai_use_web_note">Bilgi arayabilir; resim, video ve sesleri nota getirebilir. Aradığı sözcükler AI şirketine ve Wikimedia Commons\'a gönderilir.</string>
     <string name="scope_region">%1$s, %2$d. sayfanın bir bölümü</string>
     <string name="scope_page">%1$s, sayfa %2$d</string>
     <string name="scope_current_page">Görünen sayfa</string>
@@ -782,6 +789,20 @@
     <string name="screen_record_saved_text">“%1$s” cihazın videolarıyla birlikte Movies/Flexi-Note içinde.</string>
     <string name="screen_record_share">Paylaş</string>
     <string name="screen_record_failed">Ekran kaydedilemedi.</string>
+    <string name="share_screen">Ekranı paylaş…</string>
+    <string name="screen_share_title">Ekranı paylaş</string>
+    <string name="screen_share_none">Bağlı bir televizyon ya da monitör yok. Smart View (Miracast) veya kabloyla bağlayın; burada görünür.</string>
+    <string name="screen_share_connect">Ekran bağla</string>
+    <string name="screen_share_no_way">Bu cihazda açılabilecek kablosuz ekran ayarı yok.</string>
+    <string name="screen_share_onto">Gösterileceği ekran</string>
+    <string name="screen_share_area">Ne gösterilecek</string>
+    <string name="screen_share_hint">Diğer ekranda yalnızca not görünür: bildirimler, diğer uygulamalar, menüler ve iletişim kutuları görünmez. Paylaşım başlamadan önce ve bittikten sonra her zamanki gibi cihazın tamamını gösterir.</string>
+    <string name="screen_share_running">Ekran paylaşılıyor</string>
+    <string name="screen_share_held">Paylaşım duraklatıldı</string>
+    <string name="screen_share_hold">Görüntüyü dondur</string>
+    <string name="screen_share_resume">Paylaşmayı sürdür</string>
+    <string name="screen_share_stop">Paylaşımı bitir</string>
+    <string name="screen_share_failed">Ekran paylaşılamadı.</string>
     <string name="action_unbookmark">Yer imini kaldır</string>
     <string name="action_move_to_note">Başka nota taşı</string>
     <string name="action_full_screen">Tam ekran</string>

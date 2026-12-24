@@ -180,6 +180,7 @@
     <string name="tool_laser">Penunjuk laser</string>
     <string name="option_laser_fades">Langsung memudar</string>
     <string name="option_laser_stays">Tetap ada, seperti neon</string>
+    <string name="option_laser_dot">Titik</string>
     <string name="action_clear_laser">Hapus jejak laser</string>
     <string name="tool_text">Kotak teks</string>
     <string name="text_style">Gaya teks</string>
@@ -243,8 +244,7 @@
     <string name="highlight_free">Bebas</string>
     <string name="highlight_straight">Lurus</string>
     <string name="option_erase_part">Hapus hanya bagian yang dilewati penghapus</string>
-    <string name="option_erase_highlights_only">Hapus stabilo saja</string>
-    <string name="option_erase_tape_only">Hapus selotip saja</string>
+    <string name="eraser_takes">Penghapus menghapus</string>
     <string name="option_eraser_goes_back">Kembali ke alat terakhir setelah menghapus</string>
     <string name="erase_whole">Seluruh goresan</string>
     <string name="erase_part">Hanya di bawah penghapus</string>
@@ -386,6 +386,9 @@
 
     <string name="tab_ai">AI</string>
     <string name="tool_ai">AI</string>
+    <string name="tool_record">Rekam audio</string>
+    <string name="tool_timer">Timer</string>
+    <string name="tool_screen_record">Rekam layar</string>
     <string name="action_save">Simpan</string>
     <string name="action_edit">Edit</string>
     <string name="ai_target">Catatan yang dikerjakan AI</string>
@@ -403,6 +406,8 @@
     <string name="ai_send">Kirim</string>
     <string name="ai_stop">Berhenti</string>
     <string name="ai_painting">Menggambar…</string>
+    <string name="ai_searching">Mencari di web…</string>
+    <string name="ai_fetching">Mengambil berkas dari web…</string>
     <string name="ai_waiting">Menunggu jawaban…</string>
     <string name="ai_waiting_long">Ini memakan waktu agak lama.</string>
     <string name="ai_tokens">Token terpakai: %1$d masuk · %2$d keluar</string>
@@ -453,6 +458,8 @@
     <string name="grading_mark_in_note">Tinggalkan tanda di catatan</string>
     <string name="quick_insert">Masukkan hasilnya ke catatan</string>
     <string name="ai_apply_now">Langsung terapkan edit AI</string>
+    <string name="ai_use_web">Izinkan AI memakai web</string>
+    <string name="ai_use_web_note">AI dapat mencari informasi serta membawa gambar, video, dan suara ke dalam catatan. Kata yang dicari dikirim ke perusahaan AI dan ke Wikimedia Commons.</string>
     <string name="scope_region">%1$s, bagian halaman %2$d</string>
     <string name="scope_page">%1$s, halaman %2$d</string>
     <string name="scope_current_page">Halaman yang dilihat</string>
@@ -768,6 +775,20 @@
     <string name="screen_record_saved_text">“%1$s” ada di Movies/Flexi-Note, bersama video perangkat.</string>
     <string name="screen_record_share">Bagikan</string>
     <string name="screen_record_failed">Layar tidak dapat direkam.</string>
+    <string name="share_screen">Bagikan layar…</string>
+    <string name="screen_share_title">Bagikan layar</string>
+    <string name="screen_share_none">Tidak ada TV atau monitor yang terhubung. Hubungkan dengan Smart View (Miracast) atau kabel, lalu layar itu muncul di sini.</string>
+    <string name="screen_share_connect">Hubungkan layar</string>
+    <string name="screen_share_no_way">Perangkat ini tidak punya pengaturan layar nirkabel yang bisa dibuka.</string>
+    <string name="screen_share_onto">Ditampilkan di</string>
+    <string name="screen_share_area">Yang ditampilkan</string>
+    <string name="screen_share_hint">Layar lain hanya menampilkan catatan: tanpa notifikasi, aplikasi lain, menu, atau dialog. Sebelum berbagi dimulai dan setelah berhenti, layar itu menampilkan seluruh perangkat seperti biasa.</string>
+    <string name="screen_share_running">Membagikan layar</string>
+    <string name="screen_share_held">Berbagi dijeda</string>
+    <string name="screen_share_hold">Tahan gambar</string>
+    <string name="screen_share_resume">Lanjutkan berbagi</string>
+    <string name="screen_share_stop">Berhenti berbagi</string>
+    <string name="screen_share_failed">Layar tidak dapat dibagikan.</string>
     <string name="action_unbookmark">Hapus bookmark</string>
     <string name="action_move_to_note">Pindahkan ke catatan lain</string>
     <string name="action_full_screen">Layar penuh</string>

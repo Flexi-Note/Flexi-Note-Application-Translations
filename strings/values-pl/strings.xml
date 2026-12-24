@@ -198,6 +198,7 @@
     <string name="tool_laser">Wskaźnik laserowy</string>
     <string name="option_laser_fades">Znika od razu</string>
     <string name="option_laser_stays">Zostaje jak neon</string>
+    <string name="option_laser_dot">Kropka</string>
     <string name="action_clear_laser">Wyczyść ślady lasera</string>
     <string name="tool_text">Pole tekstowe</string>
     <string name="text_style">Styl tekstu</string>
@@ -261,8 +262,7 @@
     <string name="highlight_free">Odręcznie</string>
     <string name="highlight_straight">Prosto</string>
     <string name="option_erase_part">Wymazuj tylko tam, gdzie przejdzie gumka</string>
-    <string name="option_erase_highlights_only">Wymazuj tylko zakreślacz</string>
-    <string name="option_erase_tape_only">Wymazuj tylko taśmę</string>
+    <string name="eraser_takes">Gumka wymazuje</string>
     <string name="option_eraser_goes_back">Po wymazaniu wróć do poprzedniego narzędzia</string>
     <string name="erase_whole">Cała kreska</string>
     <string name="erase_part">Tylko pod gumką</string>
@@ -404,6 +404,9 @@
 
     <string name="tab_ai">AI</string>
     <string name="tool_ai">AI</string>
+    <string name="tool_record">Nagraj dźwięk</string>
+    <string name="tool_timer">Minutnik</string>
+    <string name="tool_screen_record">Nagraj ekran</string>
     <string name="action_save">Zapisz</string>
     <string name="action_edit">Edytuj</string>
     <string name="ai_target">Notatka, nad którą pracuje AI</string>
@@ -421,6 +424,8 @@
     <string name="ai_send">Wyślij</string>
     <string name="ai_stop">Zatrzymaj</string>
     <string name="ai_painting">Rysowanie obrazka…</string>
+    <string name="ai_searching">Szukanie w sieci…</string>
+    <string name="ai_fetching">Pobieranie pliku z sieci…</string>
     <string name="ai_waiting">Oczekiwanie na odpowiedź…</string>
     <string name="ai_waiting_long">To trochę trwa.</string>
     <string name="ai_tokens">Użyte tokeny: %1$d wej. · %2$d wyj.</string>
@@ -471,6 +476,8 @@
     <string name="grading_mark_in_note">Zostaw oznaczenia w notatce</string>
     <string name="quick_insert">Wstaw wynik do notatki</string>
     <string name="ai_apply_now">Stosuj zmiany AI od razu</string>
+    <string name="ai_use_web">Pozwól AI korzystać z sieci</string>
+    <string name="ai_use_web_note">AI może wyszukiwać informacje oraz dodawać do notatki obrazy, filmy i dźwięki. To, czego szuka, trafia do firmy AI i do Wikimedia Commons.</string>
     <string name="scope_region">%1$s, fragment strony %2$d</string>
     <string name="scope_page">%1$s, strona %2$d</string>
     <string name="scope_current_page">Widoczna strona</string>
@@ -810,6 +817,20 @@
     <string name="screen_record_saved_text">„%1$s” jest w Movies/Flexi-Note, razem z filmami urządzenia.</string>
     <string name="screen_record_share">Udostępnij</string>
     <string name="screen_record_failed">Nie udało się nagrać ekranu.</string>
+    <string name="share_screen">Udostępnij ekran…</string>
+    <string name="screen_share_title">Udostępnij ekran</string>
+    <string name="screen_share_none">Nie podłączono telewizora ani monitora. Podłącz go przez Smart View (Miracast) lub kablem, a pojawi się tutaj.</string>
+    <string name="screen_share_connect">Podłącz ekran</string>
+    <string name="screen_share_no_way">To urządzenie nie ma ustawień ekranu bezprzewodowego, które można otworzyć.</string>
+    <string name="screen_share_onto">Pokazywane na</string>
+    <string name="screen_share_area">Co jest pokazywane</string>
+    <string name="screen_share_hint">Drugi ekran pokazuje tylko notatkę: bez powiadomień, innych aplikacji, menu i okien dialogowych. Zanim udostępnianie się zacznie i gdy się skończy, pokazuje jak zwykle całe urządzenie.</string>
+    <string name="screen_share_running">Udostępnianie ekranu</string>
+    <string name="screen_share_held">Udostępnianie wstrzymane</string>
+    <string name="screen_share_hold">Zatrzymaj obraz</string>
+    <string name="screen_share_resume">Udostępniaj dalej</string>
+    <string name="screen_share_stop">Zakończ udostępnianie</string>
+    <string name="screen_share_failed">Nie udało się udostępnić ekranu.</string>
     <string name="action_unbookmark">Usuń zakładkę</string>
     <string name="action_move_to_note">Przenieś do innej notatki</string>
     <string name="action_full_screen">Pełny ekran</string>

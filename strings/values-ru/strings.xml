@@ -198,6 +198,7 @@
     <string name="tool_laser">Лазерная указка</string>
     <string name="option_laser_fades">Сразу исчезает</string>
     <string name="option_laser_stays">Остаётся, как неон</string>
+    <string name="option_laser_dot">Точка</string>
     <string name="action_clear_laser">Стереть следы лазера</string>
     <string name="tool_text">Текст</string>
     <string name="text_style">Стиль текста</string>
@@ -261,8 +262,7 @@
     <string name="highlight_free">От руки</string>
     <string name="highlight_straight">Прямо</string>
     <string name="option_erase_part">Стирать только там, где проходит ластик</string>
-    <string name="option_erase_highlights_only">Стирать только маркер</string>
-    <string name="option_erase_tape_only">Стирать только ленту</string>
+    <string name="eraser_takes">Ластик стирает</string>
     <string name="option_eraser_goes_back">После стирания возвращаться к прошлому инструменту</string>
     <string name="erase_whole">Весь штрих</string>
     <string name="erase_part">Только под ластиком</string>
@@ -404,6 +404,9 @@
 
     <string name="tab_ai">AI</string>
     <string name="tool_ai">AI</string>
+    <string name="tool_record">Записать звук</string>
+    <string name="tool_timer">Таймер</string>
+    <string name="tool_screen_record">Записать экран</string>
     <string name="action_save">Сохранить</string>
     <string name="action_edit">Изменить</string>
     <string name="ai_target">Заметка, с которой работает AI</string>
@@ -421,6 +424,8 @@
     <string name="ai_send">Отправить</string>
     <string name="ai_stop">Остановить</string>
     <string name="ai_painting">Рисуем картинку…</string>
+    <string name="ai_searching">Поиск в интернете…</string>
+    <string name="ai_fetching">Загрузка файла из интернета…</string>
     <string name="ai_waiting">Ждём ответ…</string>
     <string name="ai_waiting_long">Ответ задерживается.</string>
     <string name="ai_tokens">Токенов: %1$d на вход · %2$d на выход</string>
@@ -471,6 +476,8 @@
     <string name="grading_mark_in_note">Оставлять отметки в заметке</string>
     <string name="quick_insert">Вставлять результат в заметку</string>
     <string name="ai_apply_now">Применять правки AI сразу</string>
+    <string name="ai_use_web">Разрешить AI пользоваться интернетом</string>
+    <string name="ai_use_web_note">AI может искать сведения и добавлять в заметку изображения, видео и звуки. То, что он ищет, отправляется компании AI и на Викисклад.</string>
     <string name="scope_region">%1$s, часть страницы %2$d</string>
     <string name="scope_page">%1$s, страница %2$d</string>
     <string name="scope_current_page">Страница на экране</string>
@@ -810,6 +817,20 @@
     <string name="screen_record_saved_text">«%1$s» лежит в Movies/Flexi-Note вместе с видео устройства.</string>
     <string name="screen_record_share">Поделиться</string>
     <string name="screen_record_failed">Не удалось записать экран.</string>
+    <string name="share_screen">Показать экран…</string>
+    <string name="screen_share_title">Показ экрана</string>
+    <string name="screen_share_none">Телевизор или монитор не подключён. Подключите его через Smart View (Miracast) или кабелем, и он появится здесь.</string>
+    <string name="screen_share_connect">Подключить экран</string>
+    <string name="screen_share_no_way">На этом устройстве нет настроек беспроводного экрана, которые можно открыть.</string>
+    <string name="screen_share_onto">Показывать на</string>
+    <string name="screen_share_area">Что показывать</string>
+    <string name="screen_share_hint">На другом экране видна только заметка: без уведомлений, других приложений, меню и диалогов. До начала показа и после его окончания на нём, как обычно, виден весь экран устройства.</string>
+    <string name="screen_share_running">Идёт показ экрана</string>
+    <string name="screen_share_held">Показ приостановлен</string>
+    <string name="screen_share_hold">Остановить картинку</string>
+    <string name="screen_share_resume">Продолжить показ</string>
+    <string name="screen_share_stop">Закончить показ</string>
+    <string name="screen_share_failed">Не удалось показать экран.</string>
     <string name="action_unbookmark">Убрать закладку</string>
     <string name="action_move_to_note">Переместить в другую заметку</string>
     <string name="action_full_screen">Во весь экран</string>

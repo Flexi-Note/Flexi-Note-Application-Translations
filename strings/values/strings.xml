@@ -198,6 +198,7 @@
     <string name="tool_laser">Laser pointer</string>
     <string name="option_laser_fades">Fades right away</string>
     <string name="option_laser_stays">Stays, like neon</string>
+    <string name="option_laser_dot">Dot</string>
     <string name="action_clear_laser">Clear the laser marks</string>
     <string name="tool_text">Text box</string>
     <string name="text_style">Text style</string>
@@ -263,8 +264,7 @@
     <string name="highlight_free">By hand</string>
     <string name="highlight_straight">Straight</string>
     <string name="option_erase_part">Erase only where the eraser passes</string>
-    <string name="option_erase_highlights_only">Erase highlighter only</string>
-    <string name="option_erase_tape_only">Erase tape only</string>
+    <string name="eraser_takes">Eraser erases</string>
     <string name="option_eraser_goes_back">Go back to the last tool after erasing</string>
     <!-- The two choices of the eraser's panel, as short names under pictures: the whole stroke goes, or only what was under the eraser. -->
     <string name="erase_whole">Whole stroke</string>
@@ -413,6 +413,9 @@
     <!-- AI (docs/product-spec.md, sections 6 and 7) -->
     <string name="tab_ai">AI</string>
     <string name="tool_ai">AI</string>
+    <string name="tool_record">Record audio</string>
+    <string name="tool_timer">Timer</string>
+    <string name="tool_screen_record">Record the screen</string>
     <string name="action_save">Save</string>
     <string name="action_edit">Edit</string>
     <string name="ai_target">Note the AI works on</string>
@@ -430,6 +433,8 @@
     <string name="ai_send">Send</string>
     <string name="ai_stop">Stop</string>
     <string name="ai_painting">Drawing a picture…</string>
+    <string name="ai_searching">Searching the web…</string>
+    <string name="ai_fetching">Getting a file from the web…</string>
     <string name="ai_waiting">Waiting for the answer…</string>
     <string name="ai_waiting_long">This is taking a while.</string>
     <string name="ai_tokens">Tokens used: %1$d in · %2$d out</string>
@@ -480,6 +485,8 @@
     <string name="grading_mark_in_note">Leave marks in the note</string>
     <string name="quick_insert">Put the result into the note</string>
     <string name="ai_apply_now">Apply AI edits right away</string>
+    <string name="ai_use_web">Let the AI use the web</string>
+    <string name="ai_use_web_note">It can look things up, and bring pictures, videos and sounds into the note. What it searches for goes to the AI company and to Wikimedia Commons.</string>
     <string name="scope_region">%1$s, part of page %2$d</string>
     <string name="scope_page">%1$s, page %2$d</string>
     <string name="scope_current_page">Page in view</string>
@@ -807,6 +814,20 @@
     <string name="screen_record_saved_text">“%1$s” is in Movies/Flexi-Note, with the device’s videos.</string>
     <string name="screen_record_share">Share</string>
     <string name="screen_record_failed">The screen could not be recorded.</string>
+    <string name="share_screen">Share the screen…</string>
+    <string name="screen_share_title">Share the screen</string>
+    <string name="screen_share_none">No television or monitor is connected. Connect one with Smart View (Miracast) or a cable, and it appears here.</string>
+    <string name="screen_share_connect">Connect a screen</string>
+    <string name="screen_share_no_way">This device has no wireless display settings to open.</string>
+    <string name="screen_share_onto">Shown on</string>
+    <string name="screen_share_area">What is shown</string>
+    <string name="screen_share_hint">The other screen shows only the note: no notifications, other apps, menus or dialogs. Before sharing starts and after it stops, it shows the whole device as usual.</string>
+    <string name="screen_share_running">Sharing the screen</string>
+    <string name="screen_share_held">Sharing paused</string>
+    <string name="screen_share_hold">Hold the picture</string>
+    <string name="screen_share_resume">Go on sharing</string>
+    <string name="screen_share_stop">Stop sharing</string>
+    <string name="screen_share_failed">The screen could not be shared.</string>
     <string name="action_unbookmark">Remove bookmark</string>
     <string name="action_move_to_note">Move to another note</string>
     <string name="action_full_screen">Full screen</string>

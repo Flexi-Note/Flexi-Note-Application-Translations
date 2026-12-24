@@ -186,6 +186,7 @@
     <string name="tool_laser">लेज़र पॉइंटर</string>
     <string name="option_laser_fades">तुरंत मिट जाए</string>
     <string name="option_laser_stays">नियॉन की तरह बना रहे</string>
+    <string name="option_laser_dot">बिंदु</string>
     <string name="action_clear_laser">लेज़र के निशान हटाएं</string>
     <string name="tool_text">टेक्स्ट बॉक्स</string>
     <string name="text_style">टेक्स्ट स्टाइल</string>
@@ -249,8 +250,7 @@
     <string name="highlight_free">हाथ से</string>
     <string name="highlight_straight">सीधी</string>
     <string name="option_erase_part">सिर्फ़ वहीं मिटाएं जहां इरेज़र गुज़रे</string>
-    <string name="option_erase_highlights_only">सिर्फ़ हाइलाइटर मिटाएं</string>
-    <string name="option_erase_tape_only">सिर्फ़ टेप मिटाएँ</string>
+    <string name="eraser_takes">इरेज़र क्या मिटाए</string>
     <string name="option_eraser_goes_back">मिटाने के बाद पिछले टूल पर लौटें</string>
     <string name="erase_whole">पूरा स्ट्रोक</string>
     <string name="erase_part">सिर्फ़ रबर के नीचे</string>
@@ -392,6 +392,9 @@
 
     <string name="tab_ai">AI</string>
     <string name="tool_ai">AI</string>
+    <string name="tool_record">ऑडियो रिकॉर्ड करें</string>
+    <string name="tool_timer">टाइमर</string>
+    <string name="tool_screen_record">स्क्रीन रिकॉर्ड करें</string>
     <string name="action_save">सेव करें</string>
     <string name="action_edit">बदलें</string>
     <string name="ai_target">वह नोट जिस पर AI काम करता है</string>
@@ -409,6 +412,8 @@
     <string name="ai_send">भेजें</string>
     <string name="ai_stop">रोकें</string>
     <string name="ai_painting">तस्वीर बनाई जा रही है…</string>
+    <string name="ai_searching">वेब पर खोजा जा रहा है…</string>
+    <string name="ai_fetching">वेब से फ़ाइल लाई जा रही है…</string>
     <string name="ai_waiting">जवाब का इंतज़ार है…</string>
     <string name="ai_waiting_long">इसमें थोड़ा समय लग रहा है।</string>
     <string name="ai_tokens">इस्तेमाल हुए टोकन: %1$d इन · %2$d आउट</string>
@@ -459,6 +464,8 @@
     <string name="grading_mark_in_note">नोट में निशान छोड़ें</string>
     <string name="quick_insert">नतीजा नोट में डालें</string>
     <string name="ai_apply_now">AI के बदलाव तुरंत लागू करें</string>
+    <string name="ai_use_web">AI को वेब इस्तेमाल करने दें</string>
+    <string name="ai_use_web_note">यह वेब पर जानकारी खोज सकता है और तस्वीरें, वीडियो और आवाज़ें नोट में ला सकता है। जो खोजा जाता है वह AI कंपनी और विकिमीडिया कॉमन्स को भेजा जाता है।</string>
     <string name="scope_region">%1$s, पेज %2$d का हिस्सा</string>
     <string name="scope_page">%1$s, पेज %2$d</string>
     <string name="scope_current_page">सामने वाला पेज</string>
@@ -782,6 +789,20 @@
     <string name="screen_record_saved_text">“%1$s” Movies/Flexi-Note में, डिवाइस के वीडियो के साथ है।</string>
     <string name="screen_record_share">साझा करें</string>
     <string name="screen_record_failed">स्क्रीन रिकॉर्ड नहीं हो सकी।</string>
+    <string name="share_screen">स्क्रीन साझा करें…</string>
+    <string name="screen_share_title">स्क्रीन साझा करें</string>
+    <string name="screen_share_none">कोई टीवी या मॉनिटर जुड़ा नहीं है। Smart View (Miracast) या केबल से जोड़ें, तो वह यहाँ दिखेगा।</string>
+    <string name="screen_share_connect">स्क्रीन जोड़ें</string>
+    <string name="screen_share_no_way">इस डिवाइस में खोलने के लिए वायरलेस डिस्प्ले की सेटिंग नहीं है।</string>
+    <string name="screen_share_onto">यहाँ दिखेगा</string>
+    <string name="screen_share_area">क्या दिखेगा</string>
+    <string name="screen_share_hint">दूसरी स्क्रीन पर सिर्फ़ नोट दिखता है: सूचनाएँ, दूसरे ऐप, मेनू या डायलॉग नहीं। साझा करना शुरू होने से पहले और रुकने के बाद उस पर हमेशा की तरह पूरा डिवाइस दिखता है।</string>
+    <string name="screen_share_running">स्क्रीन साझा हो रही है</string>
+    <string name="screen_share_held">साझा करना रुका है</string>
+    <string name="screen_share_hold">तस्वीर रोकें</string>
+    <string name="screen_share_resume">साझा करना जारी रखें</string>
+    <string name="screen_share_stop">साझा करना बंद करें</string>
+    <string name="screen_share_failed">स्क्रीन साझा नहीं हो सकी।</string>
     <string name="action_unbookmark">बुकमार्क हटाएं</string>
     <string name="action_move_to_note">दूसरे नोट में ले जाएं</string>
     <string name="action_full_screen">फ़ुल स्क्रीन</string>

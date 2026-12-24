@@ -180,6 +180,7 @@
     <string name="tool_laser">雷射筆</string>
     <string name="option_laser_fades">立即消失</string>
     <string name="option_laser_stays">像霓虹燈一樣留下</string>
+    <string name="option_laser_dot">圓點</string>
     <string name="action_clear_laser">清除雷射筆跡</string>
     <string name="tool_text">文字框</string>
     <string name="text_style">文字樣式</string>
@@ -243,8 +244,7 @@
     <string name="highlight_free">隨手畫</string>
     <string name="highlight_straight">畫直線</string>
     <string name="option_erase_part">只擦除橡皮擦經過的部分</string>
-    <string name="option_erase_highlights_only">只擦除螢光筆</string>
-    <string name="option_erase_tape_only">只擦除膠帶</string>
+    <string name="eraser_takes">橡皮擦可擦除</string>
     <string name="option_eraser_goes_back">擦除後回到上一個工具</string>
     <string name="erase_whole">整條筆畫</string>
     <string name="erase_part">僅擦過的部分</string>
@@ -386,6 +386,9 @@
 
     <string name="tab_ai">AI</string>
     <string name="tool_ai">AI</string>
+    <string name="tool_record">錄音</string>
+    <string name="tool_timer">計時器</string>
+    <string name="tool_screen_record">錄製畫面</string>
     <string name="action_save">儲存</string>
     <string name="action_edit">編輯</string>
     <string name="ai_target">AI 處理的筆記</string>
@@ -403,6 +406,8 @@
     <string name="ai_send">傳送</string>
     <string name="ai_stop">停止</string>
     <string name="ai_painting">正在畫圖…</string>
+    <string name="ai_searching">正在搜尋網路…</string>
+    <string name="ai_fetching">正在從網路取得檔案…</string>
     <string name="ai_waiting">正在等待回答…</string>
     <string name="ai_waiting_long">這次花的時間比較久。</string>
     <string name="ai_tokens">使用的 Token：輸入 %1$d · 輸出 %2$d</string>
@@ -453,6 +458,8 @@
     <string name="grading_mark_in_note">在筆記中留下標記</string>
     <string name="quick_insert">將結果放入筆記</string>
     <string name="ai_apply_now">立即套用 AI 的編輯</string>
+    <string name="ai_use_web">允許 AI 使用網路</string>
+    <string name="ai_use_web_note">AI 可以上網查找，並把圖片、影片和聲音放進筆記。搜尋的字詞會傳送給 AI 公司和維基共享資源。</string>
     <string name="scope_region">%1$s，第 %2$d 頁的一部分</string>
     <string name="scope_page">%1$s，第 %2$d 頁</string>
     <string name="scope_current_page">目前頁面</string>
@@ -768,6 +775,20 @@
     <string name="screen_record_saved_text">「%1$s」已存在 Movies/Flexi-Note，與裝置的影片放在一起。</string>
     <string name="screen_record_share">分享</string>
     <string name="screen_record_failed">無法錄製畫面。</string>
+    <string name="share_screen">分享螢幕…</string>
+    <string name="screen_share_title">分享螢幕</string>
+    <string name="screen_share_none">沒有連接電視或顯示器。用 Smart View（Miracast）或線材連接後，它會出現在這裡。</string>
+    <string name="screen_share_connect">連接螢幕</string>
+    <string name="screen_share_no_way">此裝置沒有可開啟的無線顯示設定。</string>
+    <string name="screen_share_onto">顯示到</string>
+    <string name="screen_share_area">顯示的範圍</string>
+    <string name="screen_share_hint">另一個螢幕上只顯示筆記：不顯示通知、其他應用程式、選單和對話框。開始分享之前和結束之後，它照常顯示整個裝置的畫面。</string>
+    <string name="screen_share_running">正在分享螢幕</string>
+    <string name="screen_share_held">分享已暫停</string>
+    <string name="screen_share_hold">定住畫面</string>
+    <string name="screen_share_resume">繼續分享</string>
+    <string name="screen_share_stop">停止分享</string>
+    <string name="screen_share_failed">無法分享螢幕。</string>
     <string name="action_unbookmark">移除書籤</string>
     <string name="action_move_to_note">移到其他筆記</string>
     <string name="action_full_screen">全螢幕</string>

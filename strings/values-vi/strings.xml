@@ -180,6 +180,7 @@
     <string name="tool_laser">Bút laser</string>
     <string name="option_laser_fades">Mờ dần ngay</string>
     <string name="option_laser_stays">Giữ lại như đèn neon</string>
+    <string name="option_laser_dot">Chấm</string>
     <string name="action_clear_laser">Xóa vết laser</string>
     <string name="tool_text">Hộp văn bản</string>
     <string name="text_style">Kiểu chữ</string>
@@ -243,8 +244,7 @@
     <string name="highlight_free">Vẽ tay</string>
     <string name="highlight_straight">Thẳng</string>
     <string name="option_erase_part">Chỉ tẩy chỗ tẩy đi qua</string>
-    <string name="option_erase_highlights_only">Chỉ tẩy bút dạ quang</string>
-    <string name="option_erase_tape_only">Chỉ xóa băng che</string>
+    <string name="eraser_takes">Tẩy xóa</string>
     <string name="option_eraser_goes_back">Quay lại công cụ trước sau khi tẩy</string>
     <string name="erase_whole">Cả nét</string>
     <string name="erase_part">Chỉ dưới cục tẩy</string>
@@ -386,6 +386,9 @@
 
     <string name="tab_ai">AI</string>
     <string name="tool_ai">AI</string>
+    <string name="tool_record">Ghi âm</string>
+    <string name="tool_timer">Hẹn giờ</string>
+    <string name="tool_screen_record">Quay màn hình</string>
     <string name="action_save">Lưu</string>
     <string name="action_edit">Chỉnh sửa</string>
     <string name="ai_target">Ghi chú AI đang xử lý</string>
@@ -403,6 +406,8 @@
     <string name="ai_send">Gửi</string>
     <string name="ai_stop">Dừng</string>
     <string name="ai_painting">Đang vẽ hình…</string>
+    <string name="ai_searching">Đang tìm trên web…</string>
+    <string name="ai_fetching">Đang lấy tệp từ web…</string>
     <string name="ai_waiting">Đang chờ câu trả lời…</string>
     <string name="ai_waiting_long">Việc này đang mất khá nhiều thời gian.</string>
     <string name="ai_tokens">Token đã dùng: %1$d vào · %2$d ra</string>
@@ -453,6 +458,8 @@
     <string name="grading_mark_in_note">Để lại dấu chấm trong ghi chú</string>
     <string name="quick_insert">Chèn kết quả vào ghi chú</string>
     <string name="ai_apply_now">Áp dụng ngay các chỉnh sửa của AI</string>
+    <string name="ai_use_web">Cho phép AI dùng web</string>
+    <string name="ai_use_web_note">AI có thể tra cứu và đưa hình ảnh, video, âm thanh vào ghi chú. Những gì AI tìm kiếm được gửi đến công ty AI và Wikimedia Commons.</string>
     <string name="scope_region">%1$s, một phần của trang %2$d</string>
     <string name="scope_page">%1$s, trang %2$d</string>
     <string name="scope_current_page">Trang đang xem</string>
@@ -768,6 +775,20 @@
     <string name="screen_record_saved_text">“%1$s” nằm trong Movies/Flexi-Note, cùng các video của thiết bị.</string>
     <string name="screen_record_share">Chia sẻ</string>
     <string name="screen_record_failed">Không thể quay màn hình.</string>
+    <string name="share_screen">Chia sẻ màn hình…</string>
+    <string name="screen_share_title">Chia sẻ màn hình</string>
+    <string name="screen_share_none">Chưa có TV hay màn hình nào được kết nối. Hãy kết nối bằng Smart View (Miracast) hoặc cáp, nó sẽ hiện ở đây.</string>
+    <string name="screen_share_connect">Kết nối màn hình</string>
+    <string name="screen_share_no_way">Thiết bị này không có cài đặt màn hình không dây để mở.</string>
+    <string name="screen_share_onto">Hiển thị trên</string>
+    <string name="screen_share_area">Hiển thị gì</string>
+    <string name="screen_share_hint">Màn hình kia chỉ hiện ghi chú: không có thông báo, ứng dụng khác, menu hay hộp thoại. Trước khi bắt đầu chia sẻ và sau khi dừng, nó hiện toàn bộ thiết bị như thường lệ.</string>
+    <string name="screen_share_running">Đang chia sẻ màn hình</string>
+    <string name="screen_share_held">Đã tạm dừng chia sẻ</string>
+    <string name="screen_share_hold">Giữ nguyên hình</string>
+    <string name="screen_share_resume">Tiếp tục chia sẻ</string>
+    <string name="screen_share_stop">Dừng chia sẻ</string>
+    <string name="screen_share_failed">Không thể chia sẻ màn hình.</string>
     <string name="action_unbookmark">Bỏ dấu trang</string>
     <string name="action_move_to_note">Chuyển sang ghi chú khác</string>
     <string name="action_full_screen">Toàn màn hình</string>

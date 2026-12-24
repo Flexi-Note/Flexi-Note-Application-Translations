@@ -180,6 +180,7 @@
     <string name="tool_laser">レーザーポインター</string>
     <string name="option_laser_fades">すぐに消える</string>
     <string name="option_laser_stays">ネオンのように残る</string>
+    <string name="option_laser_dot">点</string>
     <string name="action_clear_laser">レーザーの跡を消す</string>
     <string name="tool_text">テキストボックス</string>
     <string name="text_style">文字のスタイル</string>
@@ -243,8 +244,7 @@
     <string name="highlight_free">手書きのまま</string>
     <string name="highlight_straight">まっすぐ</string>
     <string name="option_erase_part">消しゴムが通った部分だけ消す</string>
-    <string name="option_erase_highlights_only">蛍光ペンだけ消す</string>
-    <string name="option_erase_tape_only">テープだけ消す</string>
+    <string name="eraser_takes">消しゴムで消すもの</string>
     <string name="option_eraser_goes_back">消した後に前のツールに戻る</string>
     <string name="erase_whole">ストローク全体</string>
     <string name="erase_part">通った部分だけ</string>
@@ -386,6 +386,9 @@
 
     <string name="tab_ai">AI</string>
     <string name="tool_ai">AI</string>
+    <string name="tool_record">録音</string>
+    <string name="tool_timer">タイマー</string>
+    <string name="tool_screen_record">画面を録画</string>
     <string name="action_save">保存</string>
     <string name="action_edit">編集</string>
     <string name="ai_target">AI が扱うノート</string>
@@ -403,6 +406,8 @@
     <string name="ai_send">送信</string>
     <string name="ai_stop">停止</string>
     <string name="ai_painting">絵を描いています…</string>
+    <string name="ai_searching">ウェブを検索しています…</string>
+    <string name="ai_fetching">ウェブからファイルを取得しています…</string>
     <string name="ai_waiting">回答を待っています…</string>
     <string name="ai_waiting_long">時間がかかっています。</string>
     <string name="ai_tokens">使用トークン: 入力 %1$d · 出力 %2$d</string>
@@ -453,6 +458,8 @@
     <string name="grading_mark_in_note">ノートに印を残す</string>
     <string name="quick_insert">結果をノートに入れる</string>
     <string name="ai_apply_now">AI の編集をすぐに適用</string>
+    <string name="ai_use_web">AI にウェブを使わせる</string>
+    <string name="ai_use_web_note">ウェブで調べたり、画像・動画・音声をノートに取り込んだりできます。検索する言葉は AI の会社とウィキメディア・コモンズに送られます。</string>
     <string name="scope_region">%1$s、%2$d ページの一部</string>
     <string name="scope_page">%1$s、%2$d ページ</string>
     <string name="scope_current_page">表示中のページ</string>
@@ -768,6 +775,20 @@
     <string name="screen_record_saved_text">「%1$s」は Movies/Flexi-Note に、端末の動画と一緒にあります。</string>
     <string name="screen_record_share">共有</string>
     <string name="screen_record_failed">画面を録画できませんでした。</string>
+    <string name="share_screen">画面を共有…</string>
+    <string name="screen_share_title">画面を共有</string>
+    <string name="screen_share_none">テレビやモニターが接続されていません。Smart View（Miracast）またはケーブルで接続すると、ここに表示されます。</string>
+    <string name="screen_share_connect">画面を接続</string>
+    <string name="screen_share_no_way">この端末には開けるワイヤレスディスプレイの設定がありません。</string>
+    <string name="screen_share_onto">表示する画面</string>
+    <string name="screen_share_area">表示する範囲</string>
+    <string name="screen_share_hint">もう一方の画面にはノートだけが映ります。通知、ほかのアプリ、メニュー、ダイアログは映りません。共有を始める前と終えた後は、いつもどおり端末の画面全体が映ります。</string>
+    <string name="screen_share_running">画面を共有中</string>
+    <string name="screen_share_held">共有を一時停止中</string>
+    <string name="screen_share_hold">画面を止める</string>
+    <string name="screen_share_resume">共有を続ける</string>
+    <string name="screen_share_stop">共有を終了</string>
+    <string name="screen_share_failed">画面を共有できませんでした。</string>
     <string name="action_unbookmark">ブックマークを削除</string>
     <string name="action_move_to_note">別のノートに移動</string>
     <string name="action_full_screen">全画面</string>

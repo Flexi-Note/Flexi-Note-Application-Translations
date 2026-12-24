@@ -192,6 +192,7 @@
     <string name="tool_laser">Puntatore laser</string>
     <string name="option_laser_fades">Svanisce subito</string>
     <string name="option_laser_stays">Resta, come un neon</string>
+    <string name="option_laser_dot">Punto</string>
     <string name="action_clear_laser">Cancella i tratti laser</string>
     <string name="tool_text">Casella di testo</string>
     <string name="text_style">Stile del testo</string>
@@ -255,8 +256,7 @@
     <string name="highlight_free">A mano libera</string>
     <string name="highlight_straight">Dritta</string>
     <string name="option_erase_part">Cancella solo dove passa la gomma</string>
-    <string name="option_erase_highlights_only">Cancella solo l\'evidenziatore</string>
-    <string name="option_erase_tape_only">Cancella solo il nastro</string>
+    <string name="eraser_takes">La gomma cancella</string>
     <string name="option_eraser_goes_back">Torna all\'ultimo strumento dopo aver cancellato</string>
     <string name="erase_whole">Tratto intero</string>
     <string name="erase_part">Solo sotto la gomma</string>
@@ -398,6 +398,9 @@
 
     <string name="tab_ai">AI</string>
     <string name="tool_ai">AI</string>
+    <string name="tool_record">Registra audio</string>
+    <string name="tool_timer">Timer</string>
+    <string name="tool_screen_record">Registra lo schermo</string>
     <string name="action_save">Salva</string>
     <string name="action_edit">Modifica</string>
     <string name="ai_target">Nota su cui lavora l\'AI</string>
@@ -415,6 +418,8 @@
     <string name="ai_send">Invia</string>
     <string name="ai_stop">Interrompi</string>
     <string name="ai_painting">Disegno in corso…</string>
+    <string name="ai_searching">Ricerca sul web…</string>
+    <string name="ai_fetching">Recupero di un file dal web…</string>
     <string name="ai_waiting">In attesa della risposta…</string>
     <string name="ai_waiting_long">Ci sta mettendo un po\'.</string>
     <string name="ai_tokens">Token usati: %1$d in entrata · %2$d in uscita</string>
@@ -465,6 +470,8 @@
     <string name="grading_mark_in_note">Lascia i segni nella nota</string>
     <string name="quick_insert">Inserisci il risultato nella nota</string>
     <string name="ai_apply_now">Applica subito le modifiche dell\'AI</string>
+    <string name="ai_use_web">Consenti all\'AI di usare il web</string>
+    <string name="ai_use_web_note">Può cercare informazioni e portare immagini, video e suoni nella nota. Ciò che cerca viene inviato alla società dell\'AI e a Wikimedia Commons.</string>
     <string name="scope_region">%1$s, parte della pagina %2$d</string>
     <string name="scope_page">%1$s, pagina %2$d</string>
     <string name="scope_current_page">Pagina visualizzata</string>
@@ -796,6 +803,20 @@
     <string name="screen_record_saved_text">“%1$s” è in Movies/Flexi-Note, con i video del dispositivo.</string>
     <string name="screen_record_share">Condividi</string>
     <string name="screen_record_failed">Non è stato possibile registrare lo schermo.</string>
+    <string name="share_screen">Condividi lo schermo…</string>
+    <string name="screen_share_title">Condividi lo schermo</string>
+    <string name="screen_share_none">Nessun televisore o monitor è collegato. Collegane uno con Smart View (Miracast) o con un cavo e comparirà qui.</string>
+    <string name="screen_share_connect">Collega uno schermo</string>
+    <string name="screen_share_no_way">Questo dispositivo non ha impostazioni di schermo wireless da aprire.</string>
+    <string name="screen_share_onto">Mostrato su</string>
+    <string name="screen_share_area">Che cosa si mostra</string>
+    <string name="screen_share_hint">L’altro schermo mostra solo la nota: niente notifiche, altre app, menu o finestre di dialogo. Prima che la condivisione inizi e dopo che è finita, mostra tutto il dispositivo come sempre.</string>
+    <string name="screen_share_running">Condivisione dello schermo</string>
+    <string name="screen_share_held">Condivisione in pausa</string>
+    <string name="screen_share_hold">Ferma l’immagine</string>
+    <string name="screen_share_resume">Riprendi la condivisione</string>
+    <string name="screen_share_stop">Interrompi la condivisione</string>
+    <string name="screen_share_failed">Non è stato possibile condividere lo schermo.</string>
     <string name="action_unbookmark">Rimuovi segnalibro</string>
     <string name="action_move_to_note">Sposta in un\'altra nota</string>
     <string name="action_full_screen">Schermo intero</string>

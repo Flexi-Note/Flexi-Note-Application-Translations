@@ -186,6 +186,7 @@
     <string name="tool_laser">Laserpointer</string>
     <string name="option_laser_fades">Verblasst sofort</string>
     <string name="option_laser_stays">Bleibt, wie Neon</string>
+    <string name="option_laser_dot">Punkt</string>
     <string name="action_clear_laser">Laserspuren löschen</string>
     <string name="tool_text">Textfeld</string>
     <string name="text_style">Textstil</string>
@@ -249,8 +250,7 @@
     <string name="highlight_free">Freihand</string>
     <string name="highlight_straight">Gerade</string>
     <string name="option_erase_part">Nur radieren, wo der Radierer entlangfährt</string>
-    <string name="option_erase_highlights_only">Nur Textmarker radieren</string>
-    <string name="option_erase_tape_only">Nur Band löschen</string>
+    <string name="eraser_takes">Radierer löscht</string>
     <string name="option_eraser_goes_back">Nach dem Radieren zurück zum letzten Werkzeug</string>
     <string name="erase_whole">Ganzer Strich</string>
     <string name="erase_part">Nur unter dem Radierer</string>
@@ -392,6 +392,9 @@
 
     <string name="tab_ai">KI</string>
     <string name="tool_ai">KI</string>
+    <string name="tool_record">Ton aufnehmen</string>
+    <string name="tool_timer">Timer</string>
+    <string name="tool_screen_record">Bildschirm aufnehmen</string>
     <string name="action_save">Speichern</string>
     <string name="action_edit">Bearbeiten</string>
     <string name="ai_target">Notiz, an der die KI arbeitet</string>
@@ -409,6 +412,8 @@
     <string name="ai_send">Senden</string>
     <string name="ai_stop">Stopp</string>
     <string name="ai_painting">Bild wird gezeichnet…</string>
+    <string name="ai_searching">Suche im Web…</string>
+    <string name="ai_fetching">Datei wird aus dem Web geholt…</string>
     <string name="ai_waiting">Warten auf die Antwort…</string>
     <string name="ai_waiting_long">Das dauert gerade etwas länger.</string>
     <string name="ai_tokens">Verbrauchte Tokens: %1$d Eingabe · %2$d Ausgabe</string>
@@ -459,6 +464,8 @@
     <string name="grading_mark_in_note">Markierungen in der Notiz lassen</string>
     <string name="quick_insert">Ergebnis in die Notiz einfügen</string>
     <string name="ai_apply_now">KI-Änderungen sofort übernehmen</string>
+    <string name="ai_use_web">Die KI das Web nutzen lassen</string>
+    <string name="ai_use_web_note">Sie kann im Web nachschlagen und Bilder, Videos und Töne in die Notiz holen. Wonach sie sucht, geht an den KI-Anbieter und an Wikimedia Commons.</string>
     <string name="scope_region">%1$s, Teil von Seite %2$d</string>
     <string name="scope_page">%1$s, Seite %2$d</string>
     <string name="scope_current_page">Sichtbare Seite</string>
@@ -782,6 +789,20 @@
     <string name="screen_record_saved_text">„%1$s“ liegt in Movies/Flexi-Note bei den Videos des Geräts.</string>
     <string name="screen_record_share">Teilen</string>
     <string name="screen_record_failed">Der Bildschirm konnte nicht aufgenommen werden.</string>
+    <string name="share_screen">Bildschirm teilen…</string>
+    <string name="screen_share_title">Bildschirm teilen</string>
+    <string name="screen_share_none">Kein Fernseher oder Monitor ist verbunden. Verbinde einen mit Smart View (Miracast) oder einem Kabel, dann erscheint er hier.</string>
+    <string name="screen_share_connect">Bildschirm verbinden</string>
+    <string name="screen_share_no_way">Dieses Gerät hat keine Einstellungen für drahtlose Bildschirme, die sich öffnen lassen.</string>
+    <string name="screen_share_onto">Anzeigen auf</string>
+    <string name="screen_share_area">Was gezeigt wird</string>
+    <string name="screen_share_hint">Der andere Bildschirm zeigt nur die Notiz: keine Benachrichtigungen, anderen Apps, Menüs oder Dialoge. Bevor das Teilen beginnt und nachdem es endet, zeigt er wie gewohnt das ganze Gerät.</string>
+    <string name="screen_share_running">Bildschirm wird geteilt</string>
+    <string name="screen_share_held">Teilen angehalten</string>
+    <string name="screen_share_hold">Bild anhalten</string>
+    <string name="screen_share_resume">Weiter teilen</string>
+    <string name="screen_share_stop">Teilen beenden</string>
+    <string name="screen_share_failed">Der Bildschirm konnte nicht geteilt werden.</string>
     <string name="action_unbookmark">Lesezeichen entfernen</string>
     <string name="action_move_to_note">In andere Notiz verschieben</string>
     <string name="action_full_screen">Vollbild</string>

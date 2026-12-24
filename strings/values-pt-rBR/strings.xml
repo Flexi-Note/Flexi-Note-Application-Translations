@@ -192,6 +192,7 @@
     <string name="tool_laser">Ponteiro laser</string>
     <string name="option_laser_fades">Some na hora</string>
     <string name="option_laser_stays">Fica, como neon</string>
+    <string name="option_laser_dot">Ponto</string>
     <string name="action_clear_laser">Apagar as marcas do laser</string>
     <string name="tool_text">Caixa de texto</string>
     <string name="text_style">Estilo do texto</string>
@@ -255,8 +256,7 @@
     <string name="highlight_free">À mão livre</string>
     <string name="highlight_straight">Reta</string>
     <string name="option_erase_part">Apagar só por onde a borracha passa</string>
-    <string name="option_erase_highlights_only">Apagar só o marca-texto</string>
-    <string name="option_erase_tape_only">Apagar só a fita</string>
+    <string name="eraser_takes">A borracha apaga</string>
     <string name="option_eraser_goes_back">Voltar à última ferramenta depois de apagar</string>
     <string name="erase_whole">Traço inteiro</string>
     <string name="erase_part">Só sob a borracha</string>
@@ -398,6 +398,9 @@
 
     <string name="tab_ai">IA</string>
     <string name="tool_ai">IA</string>
+    <string name="tool_record">Gravar áudio</string>
+    <string name="tool_timer">Temporizador</string>
+    <string name="tool_screen_record">Gravar a tela</string>
     <string name="action_save">Salvar</string>
     <string name="action_edit">Editar</string>
     <string name="ai_target">Nota em que a IA trabalha</string>
@@ -415,6 +418,8 @@
     <string name="ai_send">Enviar</string>
     <string name="ai_stop">Parar</string>
     <string name="ai_painting">Desenhando uma imagem…</string>
+    <string name="ai_searching">Pesquisando na web…</string>
+    <string name="ai_fetching">Buscando um arquivo na web…</string>
     <string name="ai_waiting">Aguardando a resposta…</string>
     <string name="ai_waiting_long">Isso está demorando.</string>
     <string name="ai_tokens">Tokens usados: %1$d de entrada · %2$d de saída</string>
@@ -465,6 +470,8 @@
     <string name="grading_mark_in_note">Deixar marcas na nota</string>
     <string name="quick_insert">Inserir o resultado na nota</string>
     <string name="ai_apply_now">Aplicar edições da IA na hora</string>
+    <string name="ai_use_web">Permitir que a IA use a web</string>
+    <string name="ai_use_web_note">Ela pode pesquisar informações e trazer imagens, vídeos e sons para a nota. O que ela pesquisa é enviado à empresa da IA e ao Wikimedia Commons.</string>
     <string name="scope_region">%1$s, parte da página %2$d</string>
     <string name="scope_page">%1$s, página %2$d</string>
     <string name="scope_current_page">Página em exibição</string>
@@ -796,6 +803,20 @@
     <string name="screen_record_saved_text">“%1$s” está em Movies/Flexi-Note, com os vídeos do aparelho.</string>
     <string name="screen_record_share">Compartilhar</string>
     <string name="screen_record_failed">Não foi possível gravar a tela.</string>
+    <string name="share_screen">Compartilhar a tela…</string>
+    <string name="screen_share_title">Compartilhar a tela</string>
+    <string name="screen_share_none">Nenhuma TV ou monitor está conectado. Conecte um com o Smart View (Miracast) ou com um cabo, e ele aparece aqui.</string>
+    <string name="screen_share_connect">Conectar uma tela</string>
+    <string name="screen_share_no_way">Este aparelho não tem configurações de tela sem fio para abrir.</string>
+    <string name="screen_share_onto">Mostrado em</string>
+    <string name="screen_share_area">O que é mostrado</string>
+    <string name="screen_share_hint">A outra tela mostra só a nota: sem notificações, outros apps, menus ou caixas de diálogo. Antes de o compartilhamento começar e depois de terminar, ela mostra o aparelho inteiro, como sempre.</string>
+    <string name="screen_share_running">Compartilhando a tela</string>
+    <string name="screen_share_held">Compartilhamento em pausa</string>
+    <string name="screen_share_hold">Congelar a imagem</string>
+    <string name="screen_share_resume">Continuar compartilhando</string>
+    <string name="screen_share_stop">Parar de compartilhar</string>
+    <string name="screen_share_failed">Não foi possível compartilhar a tela.</string>
     <string name="action_unbookmark">Remover marcador</string>
     <string name="action_move_to_note">Mover para outra nota</string>
     <string name="action_full_screen">Tela cheia</string>
