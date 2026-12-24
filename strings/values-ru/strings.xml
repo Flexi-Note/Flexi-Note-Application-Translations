@@ -546,6 +546,7 @@
     <string name="ai_not_subscribed">AI доступен начиная с тарифа Plus.</string>
     <string name="ai_busy">Два ответа уже в пути. Дождитесь, пока один из них завершится.</string>
     <string name="ai_unavailable">Этот AI сейчас недоступен через Flexi-Note. Выберите другую компанию или повторите попытку позже.</string>
+    <string name="ai_overloaded">Серверы компании ИИ сейчас перегружены. Попробуйте ещё раз через минуту.</string>
     <string name="plan_title">Тарифы</string>
     <string name="plan_intro">До %1$d заметок бесплатно. Безлимитные заметки, синхронизация и AI начинаются с Plus; тариф AI включает AI-токены.</string>
     <string name="plan_free">Free</string>

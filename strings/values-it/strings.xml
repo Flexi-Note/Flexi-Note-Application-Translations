@@ -540,6 +540,7 @@
     <string name="ai_not_subscribed">L\'AI è disponibile dal piano Plus.</string>
     <string name="ai_busy">Due risposte sono già in arrivo. Aspetta che una finisca.</string>
     <string name="ai_unavailable">Questa AI al momento non è disponibile tramite Flexi-Note. Scegli un\'altra azienda o riprova più tardi.</string>
+    <string name="ai_overloaded">I server dell\'azienda di IA sono sovraccarichi al momento. Riprova tra un attimo.</string>
     <string name="plan_title">Piani</string>
     <string name="plan_intro">Fino a %1$d note sono gratuite. Note illimitate, sincronizzazione e AI iniziano con Plus; il piano AI include i token AI.</string>
     <string name="plan_free">Free</string>

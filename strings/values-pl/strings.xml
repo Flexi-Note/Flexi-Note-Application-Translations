@@ -546,6 +546,7 @@
     <string name="ai_not_subscribed">AI jest dostępna od planu Plus.</string>
     <string name="ai_busy">Dwie odpowiedzi są już w drodze. Poczekaj, aż jedna się skończy.</string>
     <string name="ai_unavailable">Ta AI nie jest teraz dostępna przez Flexi-Note. Wybierz inną firmę albo spróbuj ponownie później.</string>
+    <string name="ai_overloaded">Serwery firmy AI są teraz przeciążone. Spróbuj ponownie za chwilę.</string>
     <string name="plan_title">Plany</string>
     <string name="plan_intro">Do %1$d notatek jest bezpłatnych. Nieograniczona liczba notatek, synchronizacja i AI zaczynają się od planu Plus; plan AI zawiera tokeny AI.</string>
     <string name="plan_free">Free</string>
