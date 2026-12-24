@@ -296,7 +296,8 @@
     <string name="paste_cut_short">Le texte était trop long. Seul le début a été collé.</string>
     <string name="crop_title">Rogner l\'image</string>
     <string name="slot_color_title">Couleur</string>
-    <string name="slot_size_title">Épaisseur</string>
+    <string name="slot_size_title">Épaisseur</string>
+    <string name="tool_dial_back">Retour aux outils</string>
     <string name="slot_text_size_title">Taille du texte</string>
     <string name="slot_eraser_size_title">Taille de la gomme</string>
     <string name="colors_basic">Couleurs de base</string>

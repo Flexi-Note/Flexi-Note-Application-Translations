@@ -284,7 +284,8 @@
     <string name="paste_cut_short">ข้อความยาวเกินไป วางเฉพาะส่วนแรกเท่านั้น</string>
     <string name="crop_title">ครอบตัดรูปภาพ</string>
     <string name="slot_color_title">สี</string>
-    <string name="slot_size_title">ความหนา</string>
+    <string name="slot_size_title">ความหนา</string>
+    <string name="tool_dial_back">กลับไปที่เครื่องมือ</string>
     <string name="slot_text_size_title">ขนาดข้อความ</string>
     <string name="slot_eraser_size_title">ขนาดยางลบ</string>
     <string name="colors_basic">สีพื้นฐาน</string>

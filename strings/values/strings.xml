@@ -305,7 +305,9 @@
     <string name="paste_cut_short">The text was too long. Only the first part was pasted.</string>
     <string name="crop_title">Crop image</string>
     <string name="slot_color_title">Colour</string>
-    <string name="slot_size_title">Width</string>
+    <string name="slot_size_title">Width</string>
+    <!-- The hub of the pen's round tool menu while it shows colours or widths: tapping it shows the tools again. -->
+    <string name="tool_dial_back">Back to the tools</string>
     <string name="slot_text_size_title">Text size</string>
     <string name="slot_eraser_size_title">Eraser size</string>
     <string name="colors_basic">Basic colours</string>

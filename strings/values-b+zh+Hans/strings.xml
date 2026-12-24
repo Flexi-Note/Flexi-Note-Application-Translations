@@ -284,7 +284,8 @@
     <string name="paste_cut_short">文字太长，只粘贴了前面的部分。</string>
     <string name="crop_title">裁剪图片</string>
     <string name="slot_color_title">颜色</string>
-    <string name="slot_size_title">粗细</string>
+    <string name="slot_size_title">粗细</string>
+    <string name="tool_dial_back">返回工具</string>
     <string name="slot_text_size_title">文字大小</string>
     <string name="slot_eraser_size_title">橡皮擦大小</string>
     <string name="colors_basic">基本颜色</string>

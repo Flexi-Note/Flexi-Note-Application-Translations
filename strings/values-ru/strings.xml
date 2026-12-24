@@ -302,7 +302,8 @@
     <string name="paste_cut_short">Текст слишком длинный. Вставлена только первая часть.</string>
     <string name="crop_title">Обрезать изображение</string>
     <string name="slot_color_title">Цвет</string>
-    <string name="slot_size_title">Толщина</string>
+    <string name="slot_size_title">Толщина</string>
+    <string name="tool_dial_back">Назад к инструментам</string>
     <string name="slot_text_size_title">Размер текста</string>
     <string name="slot_eraser_size_title">Размер ластика</string>
     <string name="colors_basic">Основные цвета</string>

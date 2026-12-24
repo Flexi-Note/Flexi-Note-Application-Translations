@@ -284,7 +284,8 @@
     <string name="paste_cut_short">テキストが長すぎるため、先頭部分だけ貼り付けました。</string>
     <string name="crop_title">画像を切り抜く</string>
     <string name="slot_color_title">色</string>
-    <string name="slot_size_title">太さ</string>
+    <string name="slot_size_title">太さ</string>
+    <string name="tool_dial_back">ツールに戻る</string>
     <string name="slot_text_size_title">文字サイズ</string>
     <string name="slot_eraser_size_title">消しゴムのサイズ</string>
     <string name="colors_basic">基本の色</string>

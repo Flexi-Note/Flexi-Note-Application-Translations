@@ -296,7 +296,8 @@
     <string name="paste_cut_short">Il testo era troppo lungo. È stata incollata solo la prima parte.</string>
     <string name="crop_title">Ritaglia immagine</string>
     <string name="slot_color_title">Colore</string>
-    <string name="slot_size_title">Spessore</string>
+    <string name="slot_size_title">Spessore</string>
+    <string name="tool_dial_back">Torna agli strumenti</string>
     <string name="slot_text_size_title">Dimensione del testo</string>
     <string name="slot_eraser_size_title">Dimensione della gomma</string>
     <string name="colors_basic">Colori di base</string>

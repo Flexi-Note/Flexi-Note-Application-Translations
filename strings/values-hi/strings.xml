@@ -290,7 +290,8 @@
     <string name="paste_cut_short">टेक्स्ट बहुत लंबा था। सिर्फ़ शुरू का हिस्सा चिपकाया गया।</string>
     <string name="crop_title">इमेज क्रॉप करें</string>
     <string name="slot_color_title">रंग</string>
-    <string name="slot_size_title">मोटाई</string>
+    <string name="slot_size_title">मोटाई</string>
+    <string name="tool_dial_back">टूल पर वापस जाएँ</string>
     <string name="slot_text_size_title">टेक्स्ट का आकार</string>
     <string name="slot_eraser_size_title">इरेज़र का आकार</string>
     <string name="colors_basic">बुनियादी रंग</string>

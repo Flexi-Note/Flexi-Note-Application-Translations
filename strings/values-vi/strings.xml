@@ -284,7 +284,8 @@
     <string name="paste_cut_short">Văn bản quá dài. Chỉ dán được phần đầu.</string>
     <string name="crop_title">Cắt xén ảnh</string>
     <string name="slot_color_title">Màu</string>
-    <string name="slot_size_title">Độ dày</string>
+    <string name="slot_size_title">Độ dày</string>
+    <string name="tool_dial_back">Quay lại công cụ</string>
     <string name="slot_text_size_title">Cỡ chữ</string>
     <string name="slot_eraser_size_title">Cỡ tẩy</string>
     <string name="colors_basic">Màu cơ bản</string>

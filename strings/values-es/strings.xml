@@ -296,7 +296,8 @@
     <string name="paste_cut_short">El texto era demasiado largo. Solo se pegó la primera parte.</string>
     <string name="crop_title">Recortar imagen</string>
     <string name="slot_color_title">Color</string>
-    <string name="slot_size_title">Grosor</string>
+    <string name="slot_size_title">Grosor</string>
+    <string name="tool_dial_back">Volver a las herramientas</string>
     <string name="slot_text_size_title">Tamaño del texto</string>
     <string name="slot_eraser_size_title">Tamaño del borrador</string>
     <string name="colors_basic">Colores básicos</string>

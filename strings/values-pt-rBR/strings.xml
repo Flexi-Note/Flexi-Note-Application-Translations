@@ -296,7 +296,8 @@
     <string name="paste_cut_short">O texto era longo demais. Só a primeira parte foi colada.</string>
     <string name="crop_title">Cortar imagem</string>
     <string name="slot_color_title">Cor</string>
-    <string name="slot_size_title">Espessura</string>
+    <string name="slot_size_title">Espessura</string>
+    <string name="tool_dial_back">Voltar às ferramentas</string>
     <string name="slot_text_size_title">Tamanho do texto</string>
     <string name="slot_eraser_size_title">Tamanho da borracha</string>
     <string name="colors_basic">Cores básicas</string>

@@ -290,7 +290,8 @@
     <string name="paste_cut_short">De tekst was te lang. Alleen het eerste deel is geplakt.</string>
     <string name="crop_title">Afbeelding bijsnijden</string>
     <string name="slot_color_title">Kleur</string>
-    <string name="slot_size_title">Dikte</string>
+    <string name="slot_size_title">Dikte</string>
+    <string name="tool_dial_back">Terug naar de gereedschappen</string>
     <string name="slot_text_size_title">Tekstgrootte</string>
     <string name="slot_eraser_size_title">Gumgrootte</string>
     <string name="colors_basic">Basiskleuren</string>

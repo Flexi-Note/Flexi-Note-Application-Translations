@@ -284,7 +284,8 @@
     <string name="paste_cut_short">Teks terlalu panjang. Hanya bagian awal yang ditempel.</string>
     <string name="crop_title">Pangkas gambar</string>
     <string name="slot_color_title">Warna</string>
-    <string name="slot_size_title">Ketebalan</string>
+    <string name="slot_size_title">Ketebalan</string>
+    <string name="tool_dial_back">Kembali ke alat</string>
     <string name="slot_text_size_title">Ukuran teks</string>
     <string name="slot_eraser_size_title">Ukuran penghapus</string>
     <string name="colors_basic">Warna dasar</string>

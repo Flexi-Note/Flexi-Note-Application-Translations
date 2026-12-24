@@ -290,7 +290,8 @@
     <string name="paste_cut_short">Der Text war zu lang. Nur der erste Teil wurde eingefügt.</string>
     <string name="crop_title">Bild zuschneiden</string>
     <string name="slot_color_title">Farbe</string>
-    <string name="slot_size_title">Stärke</string>
+    <string name="slot_size_title">Stärke</string>
+    <string name="tool_dial_back">Zurück zu den Werkzeugen</string>
     <string name="slot_text_size_title">Textgröße</string>
     <string name="slot_eraser_size_title">Radierergröße</string>
     <string name="colors_basic">Grundfarben</string>

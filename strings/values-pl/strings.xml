@@ -302,7 +302,8 @@
     <string name="paste_cut_short">Tekst był za długi. Wklejono tylko pierwszą część.</string>
     <string name="crop_title">Przytnij obraz</string>
     <string name="slot_color_title">Kolor</string>
-    <string name="slot_size_title">Grubość</string>
+    <string name="slot_size_title">Grubość</string>
+    <string name="tool_dial_back">Wróć do narzędzi</string>
     <string name="slot_text_size_title">Rozmiar tekstu</string>
     <string name="slot_eraser_size_title">Rozmiar gumki</string>
     <string name="colors_basic">Kolory podstawowe</string>

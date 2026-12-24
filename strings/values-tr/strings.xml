@@ -290,7 +290,8 @@
     <string name="paste_cut_short">Metin çok uzundu. Yalnızca ilk bölümü yapıştırıldı.</string>
     <string name="crop_title">Resmi kırp</string>
     <string name="slot_color_title">Renk</string>
-    <string name="slot_size_title">Kalınlık</string>
+    <string name="slot_size_title">Kalınlık</string>
+    <string name="tool_dial_back">Araçlara dön</string>
     <string name="slot_text_size_title">Metin boyutu</string>
     <string name="slot_eraser_size_title">Silgi boyutu</string>
     <string name="colors_basic">Temel renkler</string>
