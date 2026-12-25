@@ -612,6 +612,21 @@
         <item quantity="other">쪽 %1$d개</item>
     </plurals>
     <string name="action_bookmark">책갈피</string>
+
+    <string name="keys_window">창과 탭</string>
+    <string name="keys_note">노트</string>
+    <string name="keys_next_tab">다음 탭</string>
+    <string name="keys_previous_tab">이전 탭</string>
+    <string name="keys_tab_number">1~9번 탭</string>
+    <string name="keys_let_go">고른 것 놓기</string>
+    <string name="keys_zoom_in">확대</string>
+    <string name="keys_zoom_out">축소</string>
+    <string name="keys_fit_width">쪽 너비에 맞추기</string>
+    <string name="keys_next_page">다음 쪽</string>
+    <string name="keys_previous_page">이전 쪽</string>
+    <string name="keys_first_page">첫 쪽</string>
+    <string name="keys_last_page">마지막 쪽</string>
+    <string name="keys_scroll">밀기(화살표 키)</string>
     <string name="bookmarks_only">책갈피만</string>
     <string name="bookmarks_none">책갈피를 단 쪽이 없습니다.</string>
     <string name="state_bookmarked">책갈피 있음</string>

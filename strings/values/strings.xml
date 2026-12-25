@@ -641,6 +641,22 @@
         <item quantity="other">%1$d pages</item>
     </plurals>
     <string name="action_bookmark">Bookmark</string>
+
+    <!-- The list of keyboard shortcuts the system shows (section 8, "a keyboard and a mouse"): two groups and the keys that have no button of their own. -->
+    <string name="keys_window">Window and tabs</string>
+    <string name="keys_note">Note</string>
+    <string name="keys_next_tab">Next tab</string>
+    <string name="keys_previous_tab">Previous tab</string>
+    <string name="keys_tab_number">Tab 1 to 9</string>
+    <string name="keys_let_go">Let go of what is picked</string>
+    <string name="keys_zoom_in">Zoom in</string>
+    <string name="keys_zoom_out">Zoom out</string>
+    <string name="keys_fit_width">Fit the page width</string>
+    <string name="keys_next_page">Next page</string>
+    <string name="keys_previous_page">Previous page</string>
+    <string name="keys_first_page">First page</string>
+    <string name="keys_last_page">Last page</string>
+    <string name="keys_scroll">Scroll (arrow keys)</string>
     <string name="bookmarks_only">Bookmarks only</string>
     <string name="bookmarks_none">No page has a bookmark.</string>
     <string name="state_bookmarked">bookmarked</string>
