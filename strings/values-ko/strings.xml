@@ -803,6 +803,11 @@
     <string name="screen_share_hint">외부 화면에는 노트만 표시됩니다. 알림, 다른 앱, 메뉴, 대화상자는 표시되지 않습니다. 공유를 시작하기 전과 종료한 후에는 평소처럼 기기 화면 전체가 표시됩니다.</string>
     <string name="screen_share_running">화면 공유 중</string>
     <string name="screen_share_held">공유 일시 정지됨</string>
+    <string name="screen_share_margin">가장자리 여백</string>
+    <string name="screen_share_margin_hint">TV에서 화면 가장자리가 잘리면 여백을 두세요.</string>
+    <string name="screen_share_margin_none">없음</string>
+    <string name="screen_share_margin_small">작게(%1$d%%)</string>
+    <string name="screen_share_margin_large">크게(%1$d%%)</string>
     <string name="screen_share_hold">화면 일시 정지</string>
     <string name="screen_share_resume">공유 계속</string>
     <string name="screen_share_stop">공유 종료</string>

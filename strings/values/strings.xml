@@ -837,6 +837,12 @@
     <string name="screen_share_hint">The other screen shows only the note: no notifications, other apps, menus or dialogs. Before sharing starts and after it stops, it shows the whole device as usual.</string>
     <string name="screen_share_running">Sharing the screen</string>
     <string name="screen_share_held">Sharing paused</string>
+    <string name="screen_share_margin">Edge margin</string>
+    <string name="screen_share_margin_hint">If the television cuts off the edges of the picture, leave a margin.</string>
+    <string name="screen_share_margin_none">None</string>
+    <!-- %1$d is a percentage of each side, such as 3. -->
+    <string name="screen_share_margin_small">Small (%1$d%%)</string>
+    <string name="screen_share_margin_large">Large (%1$d%%)</string>
     <string name="screen_share_hold">Hold the picture</string>
     <string name="screen_share_resume">Go on sharing</string>
     <string name="screen_share_stop">Stop sharing</string>
