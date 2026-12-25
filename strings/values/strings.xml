@@ -672,6 +672,14 @@
     <string name="settings_finger_writes">Write with a finger too</string>
     <!-- The line under the finger-writing switch. -->
     <string name="settings_finger_writes_desc">One finger writes as the pen does. Two fingers move the page.</string>
+    <string name="settings_palm_rejection">Palm rejection</string>
+    <!-- The three choices of palm rejection and the line under each. -->
+    <string name="palm_off">Off</string>
+    <string name="palm_off_desc">Touches are ignored only while the pen is on the page.</string>
+    <string name="palm_standard">Standard</string>
+    <string name="palm_standard_desc">While the pen is near the page, and for a moment after it leaves, touches are taken for the hand. So is a touch as wide as a palm.</string>
+    <string name="palm_strong">Strong</string>
+    <string name="palm_strong_desc">As Standard, but for longer after the pen leaves and for narrower touches. One finger alone neither moves the page nor opens a menu; two fingers move it.</string>
     <string name="settings_pressure">Follow how hard the pen is pressed</string>
     <!-- The line under the pressure switch. -->
     <string name="settings_pressure_desc">Pressing harder makes the line wider.</string>

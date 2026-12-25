@@ -642,6 +642,13 @@
     <string name="action_writing_settings">필기 설정</string>
     <string name="settings_finger_writes">손가락으로 필기</string>
     <string name="settings_finger_writes_desc">한 손가락으로는 필기하고, 두 손가락으로는 페이지를 이동합니다.</string>
+    <string name="settings_palm_rejection">손바닥 터치 무시</string>
+    <string name="palm_off">끔</string>
+    <string name="palm_off_desc">펜이 화면에 닿아 있는 동안에만 손 터치를 무시합니다.</string>
+    <string name="palm_standard">보통</string>
+    <string name="palm_standard_desc">펜이 화면 가까이 있을 때와 뗀 직후의 손 터치, 그리고 손바닥만큼 넓은 터치를 손바닥으로 봅니다.</string>
+    <string name="palm_strong">강하게</string>
+    <string name="palm_strong_desc">보통보다 펜을 뗀 뒤 더 오래, 더 좁은 터치까지 손바닥으로 봅니다. 손가락 하나로는 페이지를 이동하거나 메뉴를 열지 않고, 두 손가락으로 이동합니다.</string>
     <string name="settings_pressure">필압 반영</string>
     <string name="settings_pressure_desc">세게 누를수록 선이 굵어집니다.</string>
     <string name="move_pages_title">어느 노트로 이동할까요?</string>
