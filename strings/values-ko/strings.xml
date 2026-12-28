@@ -535,6 +535,9 @@
     <string name="ai_opens_tab">새 탭에서</string>
     <string name="ai_method_own_key">내 API 키</string>
     <string name="ai_method_provided">Flexi-Note 제공</string>
+    <string name="ai_method_on_device">이 기기에서 (Gemini Nano)</string>
+    <string name="ai_method_on_device_note">인터넷, 키, 플랜 없이 기기 안에서 답합니다. 노트의 그림은 보지 않고 입력한 글만 읽으며, 노트를 만들고 찾고 끝에 글을 덧붙이고 열 수 있습니다.</string>
+    <string name="ai_ondevice_limited">이 기기의 AI는 글로만 답합니다. 풀이 채점과 그림이 필요한 요청은 키나 플랜으로 연결한 AI가 필요합니다.</string>
     <string name="ai_method_soon">준비 중</string>
     <string name="ai_method_ai_plan">AI 플랜 전용</string>
     <string name="ai_no_tokens">남은 AI 토큰이 없습니다.</string>

@@ -558,6 +558,9 @@
     <string name="ai_opens_tab">In a new tab</string>
     <string name="ai_method_own_key">My API key</string>
     <string name="ai_method_provided">Provided by Flexi-Note</string>
+    <string name="ai_method_on_device">On this device (Gemini Nano)</string>
+    <string name="ai_method_on_device_note">No connection, key or plan. It reads what you type, not the pictures of your notes, and it can make notes, find them, add text at their end and open them.</string>
+    <string name="ai_ondevice_limited">The AI on this device answers in words only. Checking a solution and requests with pictures need an AI connected with a key or a plan.</string>
     <string name="ai_method_soon">Not ready yet</string>
     <string name="ai_method_ai_plan">AI plan only</string>
     <string name="ai_no_tokens">No AI tokens left.</string>
