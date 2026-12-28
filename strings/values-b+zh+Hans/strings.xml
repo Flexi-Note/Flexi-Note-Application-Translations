@@ -628,8 +628,8 @@
     <string name="settings_pen_button_desc">笔悬停在页面上方时，按此次数点击笔按钮即可打开工具菜单。按住按钮书写时始终为擦除。</string>
     <string name="dial_clicks_one">单击一次</string>
     <string name="dial_clicks_two">点击两次</string>
-    <string name="settings_custom_cursor">书写时的自定义光标</string>
-    <string name="settings_custom_cursor_desc">笔触及页面期间，系统指针消失，改由与笔画同宽的圆环跟随笔尖。</string>
+    <string name="settings_custom_cursor">自定义光标</string>
+    <string name="settings_custom_cursor_desc">笔悬停在页面上方时，以与笔画同宽的圆环代替系统指针，显示落笔位置。</string>
     <string name="move_pages_title">移动到哪篇笔记？</string>
     <string name="move_pages_none">没有其他笔记。</string>
     <string name="pages_moved">已移到“%1$s”的末尾。</string>

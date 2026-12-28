@@ -639,8 +639,8 @@
     <string name="settings_pen_button_desc">Kalem sayfanın üzerinde havadayken düğmeye bu kadar kez tıklayın. Yazarken basılı tutulan düğme her zaman siler.</string>
     <string name="dial_clicks_one">Tek tıklama</string>
     <string name="dial_clicks_two">Çift tıklama</string>
-    <string name="settings_custom_cursor">Yazarken özel imleç</string>
-    <string name="settings_custom_cursor_desc">Kalem sayfaya değdiği sürece sistem işaretçisi kaybolur ve ucu çizgi genişliğinde bir halka izler.</string>
+    <string name="settings_custom_cursor">Özel imleç</string>
+    <string name="settings_custom_cursor_desc">Kalem sayfanın üzerinde havadayken, sistem işaretçisi yerine çizgi genişliğinde bir halka nereye değeceğini gösterir.</string>
     <string name="move_pages_title">Hangi nota taşınsın?</string>
     <string name="move_pages_none">Başka not yok.</string>
     <string name="pages_moved">“%1$s” notunun sonuna taşındı.</string>

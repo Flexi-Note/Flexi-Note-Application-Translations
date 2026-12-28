@@ -628,8 +628,8 @@
     <string name="settings_pen_button_desc">Bấm nút bút số lần này khi bút lơ lửng trên trang. Giữ nút khi viết luôn là tẩy.</string>
     <string name="dial_clicks_one">Bấm một lần</string>
     <string name="dial_clicks_two">Bấm hai lần</string>
-    <string name="settings_custom_cursor">Con trỏ tùy chỉnh khi viết</string>
-    <string name="settings_custom_cursor_desc">Khi bút chạm trang, con trỏ của hệ thống biến mất và một vòng tròn rộng bằng nét vẽ đi theo đầu bút.</string>
+    <string name="settings_custom_cursor">Con trỏ tùy chỉnh</string>
+    <string name="settings_custom_cursor_desc">Khi bút lơ lửng trên trang, một vòng tròn rộng bằng nét vẽ cho biết nơi bút sẽ chạm, thay cho con trỏ của hệ thống.</string>
     <string name="move_pages_title">Chuyển sang ghi chú nào?</string>
     <string name="move_pages_none">Không có ghi chú nào khác.</string>
     <string name="pages_moved">Đã chuyển vào cuối “%1$s”.</string>

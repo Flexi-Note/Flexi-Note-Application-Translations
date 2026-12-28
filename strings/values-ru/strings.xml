@@ -661,8 +661,8 @@
     <string name="settings_pen_button_desc">Нажмите кнопку столько раз, держа перо над страницей. Удерживаемая при письме кнопка всегда стирает.</string>
     <string name="dial_clicks_one">Один щелчок</string>
     <string name="dial_clicks_two">Два щелчка</string>
-    <string name="settings_custom_cursor">Свой курсор при письме</string>
-    <string name="settings_custom_cursor_desc">Пока перо касается страницы, системный указатель исчезает, а за кончиком следует кольцо шириной со штрих.</string>
+    <string name="settings_custom_cursor">Свой курсор</string>
+    <string name="settings_custom_cursor_desc">Когда перо держат над страницей, вместо системного указателя кольцо шириной со штрих показывает, куда оно опустится.</string>
     <string name="move_pages_title">В какую заметку переместить?</string>
     <string name="move_pages_none">Другой заметки нет.</string>
     <string name="pages_moved">Перемещено в конец заметки «%1$s».</string>

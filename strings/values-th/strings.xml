@@ -628,8 +628,8 @@
     <string name="settings_pen_button_desc">คลิกปุ่มตามจำนวนครั้งนี้ขณะยกปากกาลอยเหนือหน้ากระดาษ หากกดค้างขณะเขียน ปุ่มจะลบเสมอ</string>
     <string name="dial_clicks_one">คลิกหนึ่งครั้ง</string>
     <string name="dial_clicks_two">คลิกสองครั้ง</string>
-    <string name="settings_custom_cursor">เคอร์เซอร์แบบกำหนดเองขณะเขียน</string>
-    <string name="settings_custom_cursor_desc">ขณะที่ปากกาแตะหน้ากระดาษ ตัวชี้ของระบบจะหายไป และวงแหวนกว้างเท่าเส้นจะตามปลายปากกา</string>
+    <string name="settings_custom_cursor">เคอร์เซอร์แบบกำหนดเอง</string>
+    <string name="settings_custom_cursor_desc">เมื่อยกปากกาลอยเหนือหน้ากระดาษ วงแหวนกว้างเท่าเส้นจะแสดงตำแหน่งที่จะแตะ แทนตัวชี้ของระบบ</string>
     <string name="move_pages_title">ย้ายไปโน้ตใด</string>
     <string name="move_pages_none">ไม่มีโน้ตอื่น</string>
     <string name="pages_moved">ย้ายไปท้าย “%1$s” แล้ว</string>
