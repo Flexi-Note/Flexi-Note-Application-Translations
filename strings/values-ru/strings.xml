@@ -374,6 +374,8 @@
     <string name="settings_kept_tabs">Вкладки заметок наготове</string>
     <string name="settings_kept_tabs_desc">Скрытые вкладки держат заметку загруженной, поэтому переход к ним мгновенный. Чем больше вкладок, тем больше памяти.</string>
     <string name="settings_customize_toolbar_desc">Какие инструменты лежат на панели и в каком порядке.</string>
+    <string name="settings_toolbar_rows">Вторая строка панели инструментов</string>
+    <string name="settings_toolbar_rows_desc">Цвета, толщины и виды пера текущего инструмента в отдельной строке под инструментами. Выключено: они идут за инструментами в одной строке. Сбоку панель в любом случае один столбец.</string>
     <string name="settings_side_notes">Показывать заметки в боковом списке</string>
     <string name="settings_side_notes_desc">Заметки видны в списке слева под папками, а не только в сетке.</string>
     <string name="settings_diagnostics">Диагностика</string>

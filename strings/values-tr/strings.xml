@@ -362,6 +362,8 @@
     <string name="settings_kept_tabs">Hazır tutulan not sekmeleri</string>
     <string name="settings_kept_tabs_desc">Gösterilmeyen sekmeler notunu yüklü tutar, böylece onlara geçiş anında olur. Daha çok sekme daha çok bellek kullanır.</string>
     <string name="settings_customize_toolbar_desc">Araç çubuğunda hangi araçların hangi sırada olduğu.</string>
+    <string name="settings_toolbar_rows">Araç çubuğunda ikinci sıra</string>
+    <string name="settings_toolbar_rows_desc">Eldeki aracın renkleri, kalınlıkları ve kalem türleri, araçların altında kendi sırasında. Kapalıyken araçlarla aynı sırada devam eder. Kenara alınan araç çubuğu her durumda tek sütundur.</string>
     <string name="settings_side_notes">Yan listede notları göster</string>
     <string name="settings_side_notes_desc">Notlar yalnızca ızgarada değil, soldaki listede klasörlerin altında da görünür.</string>
     <string name="settings_diagnostics">Tanılama</string>

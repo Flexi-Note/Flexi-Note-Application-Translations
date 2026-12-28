@@ -374,6 +374,8 @@
     <string name="settings_kept_tabs">Karty notatek trzymane w gotowości</string>
     <string name="settings_kept_tabs_desc">Niepokazywane karty zachowują wczytaną notatkę, więc przejście do nich jest natychmiastowe. Więcej kart zużywa więcej pamięci.</string>
     <string name="settings_customize_toolbar_desc">Które narzędzia są na pasku narzędzi i w jakiej kolejności.</string>
+    <string name="settings_toolbar_rows">Drugi wiersz paska narzędzi</string>
+    <string name="settings_toolbar_rows_desc">Kolory, grubości i rodzaje pióra używanego narzędzia w osobnym wierszu pod narzędziami. Wyłączone: następują po narzędziach w jednym wierszu. Z boku pasek i tak jest jedną kolumną.</string>
     <string name="settings_side_notes">Pokazuj notatki na liście bocznej</string>
     <string name="settings_side_notes_desc">Notatki są na liście po lewej pod folderami, nie tylko w siatce.</string>
     <string name="settings_diagnostics">Diagnostyka</string>

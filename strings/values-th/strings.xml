@@ -356,6 +356,8 @@
     <string name="settings_kept_tabs">แท็บโน้ตที่เตรียมไว้</string>
     <string name="settings_kept_tabs_desc">แท็บที่ไม่ได้แสดงยังโหลดโน้ตไว้ จึงสลับไปได้ทันที ยิ่งหลายแท็บยิ่งใช้หน่วยความจำมาก</string>
     <string name="settings_customize_toolbar_desc">เครื่องมือใดอยู่บนแถบเครื่องมือ และเรียงอย่างไร</string>
+    <string name="settings_toolbar_rows">แถบเครื่องมือแถวที่สอง</string>
+    <string name="settings_toolbar_rows_desc">สี ความหนา และชนิดปากกาของเครื่องมือที่ใช้อยู่ อยู่ในแถวของตัวเองใต้เครื่องมือ เมื่อปิดจะต่อจากเครื่องมือในแถวเดียว แถบเครื่องมือที่ด้านข้างเป็นคอลัมน์เดียวไม่ว่ากรณีใด</string>
     <string name="settings_side_notes">แสดงโน้ตในรายการด้านข้าง</string>
     <string name="settings_side_notes_desc">โน้ตจะแสดงในรายการด้านซ้ายใต้โฟลเดอร์ด้วย ไม่ใช่แค่ในตาราง</string>
     <string name="settings_diagnostics">การวินิจฉัย</string>

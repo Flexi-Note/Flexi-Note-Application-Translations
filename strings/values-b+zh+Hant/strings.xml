@@ -356,6 +356,8 @@
     <string name="settings_kept_tabs">保持就緒的筆記分頁</string>
     <string name="settings_kept_tabs_desc">未顯示的分頁也保持筆記已載入，切換過去時立即開啟。分頁越多，佔用記憶體越多。</string>
     <string name="settings_customize_toolbar_desc">決定工具列上放哪些工具以及順序。</string>
+    <string name="settings_toolbar_rows">工具列第二列</string>
+    <string name="settings_toolbar_rows_desc">將目前工具的顏色、粗細和筆的種類放在工具下方單獨一列。關閉後與工具同在一列。放在側邊的工具列無論如何都是一欄。</string>
     <string name="settings_side_notes">在側邊清單顯示筆記</string>
     <string name="settings_side_notes_desc">左側清單中在資料夾下方也顯示筆記。</string>
     <string name="settings_diagnostics">診斷</string>

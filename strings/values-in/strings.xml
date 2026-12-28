@@ -356,6 +356,8 @@
     <string name="settings_kept_tabs">Tab catatan yang disiapkan</string>
     <string name="settings_kept_tabs_desc">Tab yang tidak ditampilkan tetap memuat catatannya, sehingga berpindah ke sana langsung. Makin banyak tab, makin banyak memori.</string>
     <string name="settings_customize_toolbar_desc">Alat mana yang ada di bilah alat, dan urutannya.</string>
+    <string name="settings_toolbar_rows">Baris kedua bilah alat</string>
+    <string name="settings_toolbar_rows_desc">Warna, ketebalan, dan jenis pena dari alat yang dipakai pada baris tersendiri di bawah alat. Jika dimatikan, mengikuti alat dalam satu baris. Di sisi layar, bilah alat tetap satu kolom.</string>
     <string name="settings_side_notes">Tampilkan catatan di daftar samping</string>
     <string name="settings_side_notes_desc">Catatan tampil di daftar kiri di bawah folder, bukan hanya di kisi.</string>
     <string name="settings_diagnostics">Diagnostik</string>

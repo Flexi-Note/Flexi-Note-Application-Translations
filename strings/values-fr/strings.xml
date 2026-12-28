@@ -368,6 +368,8 @@
     <string name="settings_kept_tabs">Onglets de notes gardés prêts</string>
     <string name="settings_kept_tabs_desc">Les onglets non affichés gardent leur note chargée : y passer est immédiat. Plus d\'onglets prennent plus de mémoire.</string>
     <string name="settings_customize_toolbar_desc">Quels outils sont dans la barre d\'outils, et dans quel ordre.</string>
+    <string name="settings_toolbar_rows">Deuxième rangée de la barre d’outils</string>
+    <string name="settings_toolbar_rows_desc">Les couleurs, épaisseurs et types de stylo de l’outil en main sur une rangée à part sous les outils. Désactivé, ils suivent les outils sur une seule rangée. Sur un côté, la barre reste une colonne dans les deux cas.</string>
     <string name="settings_side_notes">Afficher les notes dans la liste latérale</string>
     <string name="settings_side_notes_desc">Les notes figurent dans la liste de gauche, sous les dossiers, et pas seulement dans la grille.</string>
     <string name="settings_diagnostics">Diagnostic</string>

@@ -356,6 +356,8 @@
     <string name="settings_kept_tabs">準備しておくノートタブ</string>
     <string name="settings_kept_tabs_desc">表示していないタブもノートを読み込んだままにし、切り替えるとすぐ開きます。多いほどメモリを使います。</string>
     <string name="settings_customize_toolbar_desc">ツールバーに置くツールとその順序を決めます。</string>
+    <string name="settings_toolbar_rows">ツールバーの2段目</string>
+    <string name="settings_toolbar_rows_desc">使用中のツールの色・太さ・ペンの種類をツールの下の別の段に置きます。オフにすると同じ段に続きます。横に置いたツールバーはどちらでも一列です。</string>
     <string name="settings_side_notes">サイドリストにノートも表示</string>
     <string name="settings_side_notes_desc">左の一覧に、フォルダーの下にノートも表示します。</string>
     <string name="settings_diagnostics">診断</string>

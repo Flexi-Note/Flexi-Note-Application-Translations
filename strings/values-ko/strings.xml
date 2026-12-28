@@ -367,6 +367,8 @@
     <string name="settings_kept_tabs">메모리에 유지할 노트 탭 수</string>
     <string name="settings_kept_tabs_desc">보이지 않는 탭의 노트도 불러온 상태로 유지해, 탭을 전환하면 바로 열립니다. 수가 많을수록 메모리를 더 많이 사용합니다.</string>
     <string name="settings_customize_toolbar_desc">도구 모음에 표시할 도구와 순서를 설정합니다.</string>
+    <string name="settings_toolbar_rows">도구 모음 둘째 줄</string>
+    <string name="settings_toolbar_rows_desc">쥔 도구의 색·굵기·펜 종류를 도구 줄 아래 따로 한 줄에 둡니다. 끄면 도구 줄에 이어집니다. 옆에 세운 도구 모음은 어느 쪽이든 한 줄입니다.</string>
     <string name="settings_side_notes">사이드바에 노트도 표시</string>
     <string name="settings_side_notes_desc">사이드바의 폴더 아래에 노트도 함께 표시합니다.</string>
     <string name="settings_diagnostics">진단</string>
