@@ -96,6 +96,8 @@
     <string name="search_create">이 이름으로 새 노트 만들기</string>
 
     <string name="empty_library">아직 노트가 없습니다.</string>
+    <string name="widget_recent_notes">최근 노트</string>
+    <string name="widget_description">최근에 연 노트와 새 노트, 스캔, 가져오기 버튼</string>
     <string name="empty_favorites">즐겨찾기한 노트가 없습니다.</string>
     <string name="empty_recent">최근에 연 노트가 없습니다.</string>
     <string name="empty_trash">휴지통이 비어 있습니다.</string>
@@ -235,6 +237,7 @@
     <string name="shape_diamond">마름모</string>
     <string name="pen_fountain">만년필</string>
     <string name="pen_ballpoint">볼펜</string>
+    <string name="pen_pencil">연필</string>
     <string name="pen_dashed">파선</string>
     <string name="pen_dotted">점선</string>
     <string name="option_hold_to_shape">도형 자동 보정</string>
@@ -770,6 +773,14 @@
     <string name="recording_stop">녹음 종료</string>
     <string name="kind_audio">녹음</string>
     <string name="mic_needed">녹음하려면 마이크 권한을 허용해 주세요.</string>
+    <string name="insert_dictate">받아쓰기…</string>
+    <string name="dictating">받아쓰는 중</string>
+    <string name="dictation_listening">듣는 중…</string>
+    <string name="dictation_done">완료</string>
+    <string name="dictation_mic_needed">받아쓰려면 마이크 권한을 허용해 주세요.</string>
+    <string name="dictation_unavailable">이 기기에서는 음성 인식을 사용할 수 없습니다.</string>
+    <string name="dictation_failed">받아쓰기를 시작할 수 없습니다.</string>
+    <string name="dictation_broke">음성 인식이 중단되었습니다. 지금까지 인식한 내용은 페이지에 추가했습니다.</string>
     <string name="audio_failed">녹음을 저장하지 못했습니다.</string>
     <string name="audio_missing">이 녹음의 파일을 찾을 수 없습니다.</string>
     <string name="video_failed">동영상을 삽입하지 못했습니다.</string>
