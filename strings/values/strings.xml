@@ -944,4 +944,21 @@
     <string name="tour_note_ai">Connect the AI in Settings, with your own API key or with the tokens of the AI plan. Then ask about a page, have a solution checked step by step, or let the answer be written into the note. What the AI writes is marked, so it can be found and taken out again. Handwriting is read as it is: scribble a question and ask.</string>
     <string name="tour_note_sync_title">Sync, backup and other apps</string>
     <string name="tour_note_sync">Connect Google Drive in Settings to carry notes between devices, or keep a backup file of everything. Import PDFs, Samsung Notes files and Noteshelf notebooks with their handwriting; from other apps, import a PDF. Export a note as a PDF or as pictures to share it. That is the tour. This note is yours to keep or to throw away.</string>
+    <!-- The AI on the device itself, and the search by meaning (docs/product-spec.md, 6.2): shown only where the device has the models. -->
+    <string name="ondevice_ai">On-device AI</string>
+    <string name="ondevice_summarize">Summarize on this device</string>
+    <string name="ondevice_proofread">Correct on this device</string>
+    <string name="ondevice_rewrite">Rewrite on this device</string>
+    <string name="ondevice_ready">Ready. What you pick is summarized, corrected or rewritten on this device, with no connection.</string>
+    <string name="ondevice_downloadable">Download the model once to use it</string>
+    <string name="ondevice_downloading">Downloading the model… %1$d%%</string>
+    <string name="ondevice_download_started">The model is being downloaded. Try again when it is done.</string>
+    <string name="ondevice_nothing">Nothing to read: pick a text box or recognized handwriting.</string>
+    <string name="ondevice_working">Working on this device…</string>
+    <string name="ondevice_busy">The AI on the device is busy. Try again in a moment.</string>
+    <string name="ondevice_quota">The AI on the device has done enough on battery for now. Plug in, or try later.</string>
+    <string name="ondevice_too_long">Too much text at once. Pick less.</string>
+    <string name="ondevice_failed">The AI on the device could not do it.</string>
+    <string name="meaning_search">Search by meaning</string>
+    <string name="meaning_ready">Search also finds notes that say it in other words. %1$d pages indexed.</string>
 </resources>

@@ -901,4 +901,20 @@
     <string name="tour_note_ai">설정에서 AI를 연결하세요. 내 API 키를 입력하거나 AI 플랜의 토큰을 사용할 수 있습니다. 연결한 뒤에는 페이지에 대해 질문하고, 풀이를 단계별로 검토받고, 답변을 노트에 삽입할 수 있습니다. AI가 작성한 내용에는 표시가 남아 있어 나중에 찾아서 삭제할 수 있습니다. 손글씨도 그대로 인식하니, 질문을 손으로 써서 물어봐도 됩니다.</string>
     <string name="tour_note_sync_title">동기화, 백업, 다른 앱</string>
     <string name="tour_note_sync">설정에서 Google Drive를 연결하면 여러 기기에서 노트가 동기화되며, 모든 노트를 백업 파일로 보관할 수도 있습니다. PDF, Samsung Notes 파일, Noteshelf 노트북은 손글씨 그대로 가져올 수 있고, 그 밖의 앱에서는 PDF로 내보내 가져옵니다. 노트는 PDF나 이미지로 내보내 공유할 수 있습니다. 둘러보기는 여기까지입니다. 이 노트는 그대로 두어도, 삭제해도 됩니다.</string>
+    <string name="ondevice_ai">기기 내 AI</string>
+    <string name="ondevice_summarize">이 기기에서 요약</string>
+    <string name="ondevice_proofread">이 기기에서 교정</string>
+    <string name="ondevice_rewrite">이 기기에서 다시 쓰기</string>
+    <string name="ondevice_ready">준비됨. 선택한 내용의 요약, 교정, 다시 쓰기를 인터넷 연결 없이 이 기기에서 처리합니다.</string>
+    <string name="ondevice_downloadable">사용하려면 모델을 한 번 다운로드하세요</string>
+    <string name="ondevice_downloading">모델 다운로드 중… %1$d%%</string>
+    <string name="ondevice_download_started">모델을 다운로드하고 있습니다. 완료되면 다시 시도하세요.</string>
+    <string name="ondevice_nothing">읽을 내용이 없습니다. 텍스트 상자나 인식된 손글씨를 선택하세요.</string>
+    <string name="ondevice_working">기기에서 처리 중…</string>
+    <string name="ondevice_busy">기기 AI가 사용 중입니다. 잠시 후 다시 시도하세요.</string>
+    <string name="ondevice_quota">배터리 사용 중에는 기기 AI를 당분간 더 사용할 수 없습니다. 충전기를 연결하거나 나중에 다시 시도하세요.</string>
+    <string name="ondevice_too_long">텍스트가 너무 깁니다. 더 적게 선택하세요.</string>
+    <string name="ondevice_failed">기기 AI가 처리하지 못했습니다.</string>
+    <string name="meaning_search">의미로 검색</string>
+    <string name="meaning_ready">다른 표현으로 쓴 노트도 검색에서 찾습니다. %1$d페이지 색인됨.</string>
 </resources>
