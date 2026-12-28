@@ -650,6 +650,8 @@
     <string name="settings_pen_button_desc">Clique no botão este número de vezes com a caneta acima da página, sem tocar. Segurado ao escrever, o botão sempre apaga.</string>
     <string name="dial_clicks_one">Um clique</string>
     <string name="dial_clicks_two">Dois cliques</string>
+    <string name="settings_custom_cursor">Cursor personalizado ao escrever</string>
+    <string name="settings_custom_cursor_desc">Enquanto a caneta toca a página, o ponteiro do sistema some e um anel da largura do traço segue a ponta.</string>
     <string name="move_pages_title">Mover para qual nota?</string>
     <string name="move_pages_none">Não há outra nota.</string>
     <string name="pages_moved">Movidas para o fim de “%1$s”.</string>

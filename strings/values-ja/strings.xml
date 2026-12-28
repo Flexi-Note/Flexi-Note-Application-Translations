@@ -628,6 +628,8 @@
     <string name="settings_pen_button_desc">ペンを画面の上に浮かせたまま、ボタンをこの回数クリックするとツールメニューが開きます。押したまま書くと常に消しゴムになります。</string>
     <string name="dial_clicks_one">1回クリック</string>
     <string name="dial_clicks_two">2回クリック</string>
+    <string name="settings_custom_cursor">書いている間のカスタムカーソル</string>
+    <string name="settings_custom_cursor_desc">ペンが画面に触れている間、システムのポインターの代わりに線の太さの輪がペン先を追います。</string>
     <string name="move_pages_title">どのノートに移動しますか？</string>
     <string name="move_pages_none">他のノートがありません。</string>
     <string name="pages_moved">「%1$s」の末尾に移動しました。</string>

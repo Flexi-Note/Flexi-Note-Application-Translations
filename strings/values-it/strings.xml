@@ -650,6 +650,8 @@
     <string name="settings_pen_button_desc">Fai clic sul pulsante questo numero di volte con la penna sollevata sopra la pagina. Tenuto premuto mentre scrivi, il pulsante cancella sempre.</string>
     <string name="dial_clicks_one">Un clic</string>
     <string name="dial_clicks_two">Due clic</string>
+    <string name="settings_custom_cursor">Cursore personalizzato mentre scrivi</string>
+    <string name="settings_custom_cursor_desc">Mentre la penna tocca la pagina, il puntatore del sistema scompare e un anello largo quanto il tratto segue la punta.</string>
     <string name="move_pages_title">In quale nota spostare?</string>
     <string name="move_pages_none">Non c\'è nessun\'altra nota.</string>
     <string name="pages_moved">Spostate alla fine di “%1$s”.</string>

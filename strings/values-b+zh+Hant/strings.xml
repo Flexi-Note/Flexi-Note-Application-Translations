@@ -628,6 +628,8 @@
     <string name="settings_pen_button_desc">筆懸停在頁面上方時，按此次數點擊筆按鈕即可開啟工具選單。按住按鈕書寫時一律為擦除。</string>
     <string name="dial_clicks_one">點擊一次</string>
     <string name="dial_clicks_two">點擊兩次</string>
+    <string name="settings_custom_cursor">書寫時的自訂游標</string>
+    <string name="settings_custom_cursor_desc">筆觸及頁面期間，系統指標消失，改由與筆畫同寬的圓環跟隨筆尖。</string>
     <string name="move_pages_title">要移到哪份筆記？</string>
     <string name="move_pages_none">沒有其他筆記。</string>
     <string name="pages_moved">已移到「%1$s」的最後。</string>

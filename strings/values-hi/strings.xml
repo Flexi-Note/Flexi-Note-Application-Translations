@@ -639,6 +639,8 @@
     <string name="settings_pen_button_desc">पेन को पेज के ऊपर उठाए रखकर बटन को इतनी बार क्लिक करें। लिखते समय दबाए रखने पर बटन हमेशा मिटाता है।</string>
     <string name="dial_clicks_one">एक क्लिक</string>
     <string name="dial_clicks_two">दो क्लिक</string>
+    <string name="settings_custom_cursor">लिखते समय कस्टम कर्सर</string>
+    <string name="settings_custom_cursor_desc">जब तक पेन पेज को छूता है, सिस्टम का पॉइंटर हट जाता है और स्ट्रोक जितना चौड़ा एक छल्ला नोक के साथ चलता है।</string>
     <string name="move_pages_title">किस नोट में ले जाएं?</string>
     <string name="move_pages_none">कोई दूसरा नोट नहीं है।</string>
     <string name="pages_moved">“%1$s” के आखिर में ले जाया गया।</string>

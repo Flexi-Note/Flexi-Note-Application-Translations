@@ -661,6 +661,8 @@
     <string name="settings_pen_button_desc">Kliknij przycisk tyle razy, trzymając pióro nad stroną. Przytrzymany podczas pisania przycisk zawsze wymazuje.</string>
     <string name="dial_clicks_one">Jedno kliknięcie</string>
     <string name="dial_clicks_two">Dwa kliknięcia</string>
+    <string name="settings_custom_cursor">Własny kursor podczas pisania</string>
+    <string name="settings_custom_cursor_desc">Gdy pióro dotyka strony, wskaźnik systemu znika, a za końcówką podąża pierścień o szerokości kreski.</string>
     <string name="move_pages_title">Do której notatki przenieść?</string>
     <string name="move_pages_none">Nie ma innej notatki.</string>
     <string name="pages_moved">Przeniesiono na koniec notatki „%1$s”.</string>

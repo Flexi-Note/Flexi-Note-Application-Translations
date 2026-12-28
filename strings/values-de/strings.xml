@@ -639,6 +639,8 @@
     <string name="settings_pen_button_desc">So oft den Knopf drücken, während der Stift über der Seite schwebt. Beim Schreiben gedrückt gehalten radiert der Knopf immer.</string>
     <string name="dial_clicks_one">Einmal klicken</string>
     <string name="dial_clicks_two">Zweimal klicken</string>
+    <string name="settings_custom_cursor">Eigener Cursor beim Schreiben</string>
+    <string name="settings_custom_cursor_desc">Solange der Stift die Seite berührt, verschwindet der Zeiger des Systems und ein Ring in der Breite des Strichs folgt der Spitze.</string>
     <string name="move_pages_title">In welche Notiz verschieben?</string>
     <string name="move_pages_none">Es gibt keine andere Notiz.</string>
     <string name="pages_moved">Ans Ende von „%1$s“ verschoben.</string>

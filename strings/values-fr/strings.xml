@@ -650,6 +650,8 @@
     <string name="settings_pen_button_desc">Cliquez ce nombre de fois sur le bouton, le stylet tenu au-dessus de la page. Maintenu en écrivant, le bouton efface toujours.</string>
     <string name="dial_clicks_one">Un clic</string>
     <string name="dial_clicks_two">Deux clics</string>
+    <string name="settings_custom_cursor">Curseur personnalisé en écrivant</string>
+    <string name="settings_custom_cursor_desc">Tant que le stylet touche la page, le pointeur du système disparaît et un anneau de la largeur du trait suit la pointe.</string>
     <string name="move_pages_title">Déplacer vers quelle note ?</string>
     <string name="move_pages_none">Il n\'y a pas d\'autre note.</string>
     <string name="pages_moved">Déplacées à la fin de « %1$s ».</string>
