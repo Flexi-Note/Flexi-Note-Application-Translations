@@ -293,6 +293,8 @@
     <string name="color_hue">色相</string>
     <string name="color_saturation">饱和度</string>
     <string name="color_value">亮度</string>
+    <string name="color_field">饱和度和亮度</string>
+    <string name="color_hex">颜色代码</string>
     <string name="action_use_color">使用此颜色</string>
     <string name="custom_color_slot">我的颜色 %1$d</string>
     <string name="basic_color_slot">基本颜色 %1$d</string>

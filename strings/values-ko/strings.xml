@@ -300,6 +300,8 @@
     <string name="color_hue">색조</string>
     <string name="color_saturation">채도</string>
     <string name="color_value">밝기</string>
+    <string name="color_field">채도와 밝기</string>
+    <string name="color_hex">색상 코드</string>
     <string name="action_use_color">이 색상 사용</string>
     <string name="custom_color_slot">사용자 지정 색상 %1$d</string>
     <string name="basic_color_slot">기본 색상 %1$d</string>

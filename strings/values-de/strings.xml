@@ -299,6 +299,8 @@
     <string name="color_hue">Farbton</string>
     <string name="color_saturation">Sättigung</string>
     <string name="color_value">Helligkeit</string>
+    <string name="color_field">Sättigung und Helligkeit</string>
+    <string name="color_hex">Farbcode</string>
     <string name="action_use_color">Diese Farbe verwenden</string>
     <string name="custom_color_slot">Meine Farbe %1$d</string>
     <string name="basic_color_slot">Grundfarbe %1$d</string>

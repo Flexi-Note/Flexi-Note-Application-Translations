@@ -293,6 +293,8 @@
     <string name="color_hue">เฉดสี</string>
     <string name="color_saturation">ความเข้ม</string>
     <string name="color_value">ความสว่าง</string>
+    <string name="color_field">ความอิ่มตัวและความสว่าง</string>
+    <string name="color_hex">รหัสสี</string>
     <string name="action_use_color">ใช้สีนี้</string>
     <string name="custom_color_slot">สีของฉัน %1$d</string>
     <string name="basic_color_slot">สีพื้นฐาน %1$d</string>

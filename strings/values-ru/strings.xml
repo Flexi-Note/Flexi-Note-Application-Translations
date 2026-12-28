@@ -311,6 +311,8 @@
     <string name="color_hue">Оттенок</string>
     <string name="color_saturation">Насыщенность</string>
     <string name="color_value">Яркость</string>
+    <string name="color_field">Насыщенность и яркость</string>
+    <string name="color_hex">Код цвета</string>
     <string name="action_use_color">Использовать этот цвет</string>
     <string name="custom_color_slot">Мой цвет %1$d</string>
     <string name="basic_color_slot">Основной цвет %1$d</string>

@@ -299,6 +299,8 @@
     <string name="color_hue">Ton</string>
     <string name="color_saturation">Doygunluk</string>
     <string name="color_value">Parlaklık</string>
+    <string name="color_field">Doygunluk ve parlaklık</string>
+    <string name="color_hex">Renk kodu</string>
     <string name="action_use_color">Bu rengi kullan</string>
     <string name="custom_color_slot">Rengim %1$d</string>
     <string name="basic_color_slot">Temel renk %1$d</string>

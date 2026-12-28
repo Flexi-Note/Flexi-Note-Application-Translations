@@ -293,6 +293,8 @@
     <string name="color_hue">色相</string>
     <string name="color_saturation">鮮やかさ</string>
     <string name="color_value">明るさ</string>
+    <string name="color_field">彩度と明度</string>
+    <string name="color_hex">カラーコード</string>
     <string name="action_use_color">この色を使う</string>
     <string name="custom_color_slot">マイカラー %1$d</string>
     <string name="basic_color_slot">基本の色 %1$d</string>

@@ -305,6 +305,8 @@
     <string name="color_hue">Matiz</string>
     <string name="color_saturation">Intensidade</string>
     <string name="color_value">Brilho</string>
+    <string name="color_field">Saturação e brilho</string>
+    <string name="color_hex">Código da cor</string>
     <string name="action_use_color">Usar esta cor</string>
     <string name="custom_color_slot">Minha cor %1$d</string>
     <string name="basic_color_slot">Cor básica %1$d</string>

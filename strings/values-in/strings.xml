@@ -293,6 +293,8 @@
     <string name="color_hue">Rona</string>
     <string name="color_saturation">Kepekatan</string>
     <string name="color_value">Kecerahan</string>
+    <string name="color_field">Saturasi dan kecerahan</string>
+    <string name="color_hex">Kode warna</string>
     <string name="action_use_color">Gunakan warna ini</string>
     <string name="custom_color_slot">Warna saya %1$d</string>
     <string name="basic_color_slot">Warna dasar %1$d</string>

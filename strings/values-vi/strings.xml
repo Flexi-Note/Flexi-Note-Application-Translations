@@ -293,6 +293,8 @@
     <string name="color_hue">Sắc độ</string>
     <string name="color_saturation">Độ đậm</string>
     <string name="color_value">Độ sáng</string>
+    <string name="color_field">Độ bão hòa và độ sáng</string>
+    <string name="color_hex">Mã màu</string>
     <string name="action_use_color">Dùng màu này</string>
     <string name="custom_color_slot">Màu của tôi %1$d</string>
     <string name="basic_color_slot">Màu cơ bản %1$d</string>

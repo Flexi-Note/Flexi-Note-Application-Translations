@@ -311,6 +311,8 @@
     <string name="color_hue">Odcień</string>
     <string name="color_saturation">Nasycenie</string>
     <string name="color_value">Jasność</string>
+    <string name="color_field">Nasycenie i jasność</string>
+    <string name="color_hex">Kod koloru</string>
     <string name="action_use_color">Użyj tego koloru</string>
     <string name="custom_color_slot">Mój kolor %1$d</string>
     <string name="basic_color_slot">Kolor podstawowy %1$d</string>

@@ -305,6 +305,8 @@
     <string name="color_hue">Teinte</string>
     <string name="color_saturation">Intensité</string>
     <string name="color_value">Luminosité</string>
+    <string name="color_field">Saturation et luminosité</string>
+    <string name="color_hex">Code couleur</string>
     <string name="action_use_color">Utiliser cette couleur</string>
     <string name="custom_color_slot">Ma couleur %1$d</string>
     <string name="basic_color_slot">Couleur de base %1$d</string>

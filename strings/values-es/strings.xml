@@ -305,6 +305,8 @@
     <string name="color_hue">Tono</string>
     <string name="color_saturation">Intensidad</string>
     <string name="color_value">Brillo</string>
+    <string name="color_field">Saturación y brillo</string>
+    <string name="color_hex">Código de color</string>
     <string name="action_use_color">Usar este color</string>
     <string name="custom_color_slot">Mi color %1$d</string>
     <string name="basic_color_slot">Color básico %1$d</string>

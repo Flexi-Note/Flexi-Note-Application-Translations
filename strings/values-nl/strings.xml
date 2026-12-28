@@ -299,6 +299,8 @@
     <string name="color_hue">Tint</string>
     <string name="color_saturation">Verzadiging</string>
     <string name="color_value">Helderheid</string>
+    <string name="color_field">Verzadiging en helderheid</string>
+    <string name="color_hex">Kleurcode</string>
     <string name="action_use_color">Deze kleur gebruiken</string>
     <string name="custom_color_slot">Mijn kleur %1$d</string>
     <string name="basic_color_slot">Basiskleur %1$d</string>

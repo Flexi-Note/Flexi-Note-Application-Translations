@@ -299,6 +299,8 @@
     <string name="color_hue">रंगत</string>
     <string name="color_saturation">गहराई</string>
     <string name="color_value">चमक</string>
+    <string name="color_field">संतृप्ति और चमक</string>
+    <string name="color_hex">रंग कोड</string>
     <string name="action_use_color">यह रंग इस्तेमाल करें</string>
     <string name="custom_color_slot">मेरा रंग %1$d</string>
     <string name="basic_color_slot">बुनियादी रंग %1$d</string>
