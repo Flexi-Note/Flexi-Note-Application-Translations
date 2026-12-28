@@ -358,6 +358,8 @@
     <string name="theme_system">Jak w urządzeniu</string>
     <string name="theme_light">Jasny</string>
     <string name="theme_dark">Ciemny</string>
+    <string name="settings_widget">Widżet</string>
+    <string name="widget_transparency">Przezroczystość tła</string>
     <string name="settings_language">Język</string>
     <string name="settings_translate">Pomóż tłumaczyć aplikację</string>
     <string name="settings_writing">Pisanie</string>

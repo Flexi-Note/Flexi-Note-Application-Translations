@@ -340,6 +340,8 @@
     <string name="theme_system">跟随设备</string>
     <string name="theme_light">浅色</string>
     <string name="theme_dark">深色</string>
+    <string name="settings_widget">小组件</string>
+    <string name="widget_transparency">背景透明度</string>
     <string name="settings_language">语言</string>
     <string name="settings_translate">帮助翻译此应用</string>
     <string name="settings_writing">书写</string>

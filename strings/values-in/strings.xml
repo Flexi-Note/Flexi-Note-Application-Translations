@@ -340,6 +340,8 @@
     <string name="theme_system">Ikuti perangkat</string>
     <string name="theme_light">Terang</string>
     <string name="theme_dark">Gelap</string>
+    <string name="settings_widget">Widget</string>
+    <string name="widget_transparency">Transparansi latar belakang</string>
     <string name="settings_language">Bahasa</string>
     <string name="settings_translate">Bantu menerjemahkan aplikasi</string>
     <string name="settings_writing">Menulis</string>

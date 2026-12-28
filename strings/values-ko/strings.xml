@@ -351,6 +351,8 @@
     <string name="theme_system">시스템 기본값</string>
     <string name="theme_light">밝게</string>
     <string name="theme_dark">어둡게</string>
+    <string name="settings_widget">위젯</string>
+    <string name="widget_transparency">배경 투명도</string>
     <string name="settings_language">언어</string>
     <string name="settings_translate">앱 번역 참여하기</string>
     <string name="settings_writing">필기</string>

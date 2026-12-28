@@ -340,6 +340,8 @@
     <string name="theme_system">端末の設定に従う</string>
     <string name="theme_light">ライト</string>
     <string name="theme_dark">ダーク</string>
+    <string name="settings_widget">ウィジェット</string>
+    <string name="widget_transparency">背景の透明度</string>
     <string name="settings_language">言語</string>
     <string name="settings_translate">アプリの翻訳に協力する</string>
     <string name="settings_writing">手書き</string>

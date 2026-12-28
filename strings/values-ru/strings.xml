@@ -358,6 +358,8 @@
     <string name="theme_system">Как на устройстве</string>
     <string name="theme_light">Светлое</string>
     <string name="theme_dark">Тёмное</string>
+    <string name="settings_widget">Виджет</string>
+    <string name="widget_transparency">Прозрачность фона</string>
     <string name="settings_language">Язык</string>
     <string name="settings_translate">Помочь с переводом приложения</string>
     <string name="settings_writing">Письмо</string>

@@ -346,6 +346,8 @@
     <string name="theme_system">Cihaz ayarını kullan</string>
     <string name="theme_light">Açık</string>
     <string name="theme_dark">Koyu</string>
+    <string name="settings_widget">Widget</string>
+    <string name="widget_transparency">Arka plan saydamlığı</string>
     <string name="settings_language">Dil</string>
     <string name="settings_translate">Uygulamayı çevirmeye yardım edin</string>
     <string name="settings_writing">Yazma</string>

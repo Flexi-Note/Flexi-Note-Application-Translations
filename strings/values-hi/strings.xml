@@ -346,6 +346,8 @@
     <string name="theme_system">डिवाइस के हिसाब से</string>
     <string name="theme_light">लाइट</string>
     <string name="theme_dark">डार्क</string>
+    <string name="settings_widget">विजेट</string>
+    <string name="widget_transparency">पृष्ठभूमि की पारदर्शिता</string>
     <string name="settings_language">भाषा</string>
     <string name="settings_translate">ऐप का अनुवाद करने में मदद करें</string>
     <string name="settings_writing">लिखना</string>

@@ -340,6 +340,8 @@
     <string name="theme_system">Theo thiết bị</string>
     <string name="theme_light">Sáng</string>
     <string name="theme_dark">Tối</string>
+    <string name="settings_widget">Tiện ích</string>
+    <string name="widget_transparency">Độ trong suốt của nền</string>
     <string name="settings_language">Ngôn ngữ</string>
     <string name="settings_translate">Giúp dịch ứng dụng</string>
     <string name="settings_writing">Viết</string>

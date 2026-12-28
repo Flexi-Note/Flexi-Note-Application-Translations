@@ -346,6 +346,8 @@
     <string name="theme_system">Systeemstandaard</string>
     <string name="theme_light">Licht</string>
     <string name="theme_dark">Donker</string>
+    <string name="settings_widget">Widget</string>
+    <string name="widget_transparency">Transparantie van de achtergrond</string>
     <string name="settings_language">Taal</string>
     <string name="settings_translate">Help mee de app te vertalen</string>
     <string name="settings_writing">Schrijven</string>

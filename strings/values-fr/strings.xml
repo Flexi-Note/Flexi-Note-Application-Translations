@@ -352,6 +352,8 @@
     <string name="theme_system">Selon l\'appareil</string>
     <string name="theme_light">Clair</string>
     <string name="theme_dark">Sombre</string>
+    <string name="settings_widget">Widget</string>
+    <string name="widget_transparency">Transparence du fond</string>
     <string name="settings_language">Langue</string>
     <string name="settings_translate">Aider à traduire l\'application</string>
     <string name="settings_writing">Écriture</string>

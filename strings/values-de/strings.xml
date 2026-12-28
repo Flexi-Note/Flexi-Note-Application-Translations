@@ -346,6 +346,8 @@
     <string name="theme_system">Systemstandard</string>
     <string name="theme_light">Hell</string>
     <string name="theme_dark">Dunkel</string>
+    <string name="settings_widget">Widget</string>
+    <string name="widget_transparency">Transparenz des Hintergrunds</string>
     <string name="settings_language">Sprache</string>
     <string name="settings_translate">Beim Übersetzen der App helfen</string>
     <string name="settings_writing">Schreiben</string>

@@ -340,6 +340,8 @@
     <string name="theme_system">ตามอุปกรณ์</string>
     <string name="theme_light">สว่าง</string>
     <string name="theme_dark">มืด</string>
+    <string name="settings_widget">วิดเจ็ต</string>
+    <string name="widget_transparency">ความโปร่งใสของพื้นหลัง</string>
     <string name="settings_language">ภาษา</string>
     <string name="settings_translate">ช่วยแปลแอป</string>
     <string name="settings_writing">การเขียน</string>
