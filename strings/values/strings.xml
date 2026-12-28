@@ -561,6 +561,8 @@
     <string name="ai_method_on_device">On this device (Gemini Nano)</string>
     <string name="ai_method_on_device_note">No connection, key or plan. It reads what you type, not the pictures of your notes, and it can make notes, find them, add text at their end and open them.</string>
     <string name="ai_ondevice_limited">The AI on this device answers in words only. Checking a solution and requests with pictures need an AI connected with a key or a plan.</string>
+    <!-- What the system shows the user about the app's AppFunctions (xml/app_metadata.xml). -->
+    <string name="appfunctions_display_description">Make, find and open notes, and add text to a note, through the assistant.</string>
     <string name="ai_method_soon">Not ready yet</string>
     <string name="ai_method_ai_plan">AI plan only</string>
     <string name="ai_no_tokens">No AI tokens left.</string>
