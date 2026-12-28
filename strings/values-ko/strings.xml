@@ -320,6 +320,10 @@
     <string name="insert_scan">문서 스캔…</string>
     <string name="insert_image">갤러리에서 이미지·동영상 선택…</string>
     <string name="insert_photo">사진 찍기…</string>
+    <string name="insert_capture">뒤 화면 캡처…</string>
+    <string name="capture_failed">화면을 캡처하지 못했습니다.</string>
+    <string name="capture_unsupported">화면 캡처는 떠 있는 노트 창에서만 할 수 있습니다.</string>
+    <string name="capture_blocked">조직의 정책으로 화면 캡처가 차단되어 있습니다.</string>
     <string name="insert_graph">그래프…</string>
     <string name="graph_title">새 그래프</string>
     <string name="graph_edit_title">그래프 수정</string>
@@ -654,6 +658,9 @@
     <string name="palm_strong_desc">보통보다 펜을 뗀 뒤 더 오래, 더 좁은 터치까지 손바닥으로 봅니다. 손가락 하나로는 페이지를 이동하거나 메뉴를 열지 않고, 두 손가락으로 이동합니다.</string>
     <string name="settings_pressure">필압 반영</string>
     <string name="settings_pressure_desc">세게 누를수록 선이 굵어집니다.</string>
+    <string name="settings_notes_app">기본 노트 앱</string>
+    <string name="settings_notes_app_desc">Flexi-Note를 기본으로 두면 S펜 버튼과 잠금 화면 바로가기로 바로 새 노트를 쓰고, 노트 뒤에 보이는 화면을 노트에 담을 수 있습니다.</string>
+    <string name="notes_app_other">다른 앱</string>
     <string name="move_pages_title">어느 노트로 이동할까요?</string>
     <string name="move_pages_none">다른 노트가 없습니다.</string>
     <string name="pages_moved">“%1$s” 끝으로 이동했습니다.</string>

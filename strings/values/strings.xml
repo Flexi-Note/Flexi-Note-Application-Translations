@@ -339,6 +339,11 @@
     <string name="insert_scan">Scan a document…</string>
     <string name="insert_image">Image or video from gallery…</string>
     <string name="insert_photo">Take a photo…</string>
+    <!-- The default notes app (Android 14): capturing the screen behind the note's floating window. -->
+    <string name="insert_capture">Capture the screen behind…</string>
+    <string name="capture_failed">The screen could not be captured.</string>
+    <string name="capture_unsupported">The screen can be captured only from the floating note window.</string>
+    <string name="capture_blocked">Capturing the screen is blocked by your organisation.</string>
     <string name="insert_graph">Graph…</string>
     <string name="graph_title">New graph</string>
     <string name="graph_edit_title">Edit graph</string>
@@ -687,6 +692,10 @@
     <string name="settings_pressure">Follow how hard the pen is pressed</string>
     <!-- The line under the pressure switch. -->
     <string name="settings_pressure_desc">Pressing harder makes the line wider.</string>
+    <!-- The default notes app (Android 14, on devices that have the choice). -->
+    <string name="settings_notes_app">Default notes app</string>
+    <string name="settings_notes_app_desc">As the default, Flexi-Note opens a new note at once from the stylus button and the lock screen shortcut, and can capture the screen behind the note.</string>
+    <string name="notes_app_other">Another app</string>
     <string name="move_pages_title">Move to which note?</string>
     <string name="move_pages_none">There is no other note.</string>
     <string name="pages_moved">Moved to the end of “%1$s”.</string>
