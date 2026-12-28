@@ -630,6 +630,8 @@
     <string name="dial_clicks_two">点击两次</string>
     <string name="settings_custom_cursor">自定义光标</string>
     <string name="settings_custom_cursor_desc">笔悬停在页面上方时，以与笔画同宽的圆环代替系统指针，显示落笔位置。</string>
+    <string name="zoom_lock">锁定缩放</string>
+    <string name="zoom_unlock">解除缩放锁定</string>
     <string name="move_pages_title">移动到哪篇笔记？</string>
     <string name="move_pages_none">没有其他笔记。</string>
     <string name="pages_moved">已移到“%1$s”的末尾。</string>

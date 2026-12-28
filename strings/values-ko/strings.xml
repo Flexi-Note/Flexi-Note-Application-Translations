@@ -668,6 +668,8 @@
     <string name="dial_clicks_two">두 번 클릭</string>
     <string name="settings_custom_cursor">커스텀 커서</string>
     <string name="settings_custom_cursor_desc">펜을 화면 위에 띄우면 시스템 포인터 대신 닿을 자리에 붓 굵기의 고리가 보입니다.</string>
+    <string name="zoom_lock">확대 잠금</string>
+    <string name="zoom_unlock">확대 잠금 해제</string>
     <string name="settings_notes_app">기본 노트 앱</string>
     <string name="settings_notes_app_desc">Flexi-Note를 기본으로 두면 S펜 버튼과 잠금 화면 바로가기로 바로 새 노트를 쓰고, 노트 뒤에 보이는 화면을 노트에 담을 수 있습니다.</string>
     <string name="notes_app_other">다른 앱</string>

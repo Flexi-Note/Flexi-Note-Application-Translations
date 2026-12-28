@@ -630,6 +630,8 @@
     <string name="dial_clicks_two">Dua klik</string>
     <string name="settings_custom_cursor">Kursor khusus</string>
     <string name="settings_custom_cursor_desc">Saat pena melayang di atas halaman, cincin selebar goresan menunjukkan tempat pena akan menyentuh, menggantikan penunjuk sistem.</string>
+    <string name="zoom_lock">Kunci zoom</string>
+    <string name="zoom_unlock">Buka kunci zoom</string>
     <string name="move_pages_title">Pindahkan ke catatan mana?</string>
     <string name="move_pages_none">Tidak ada catatan lain.</string>
     <string name="pages_moved">Dipindahkan ke akhir “%1$s”.</string>

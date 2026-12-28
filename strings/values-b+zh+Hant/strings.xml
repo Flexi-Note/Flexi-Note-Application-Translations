@@ -630,6 +630,8 @@
     <string name="dial_clicks_two">點擊兩次</string>
     <string name="settings_custom_cursor">自訂游標</string>
     <string name="settings_custom_cursor_desc">筆懸停在頁面上方時，以與筆畫同寬的圓環代替系統指標，顯示落筆位置。</string>
+    <string name="zoom_lock">鎖定縮放</string>
+    <string name="zoom_unlock">解除縮放鎖定</string>
     <string name="move_pages_title">要移到哪份筆記？</string>
     <string name="move_pages_none">沒有其他筆記。</string>
     <string name="pages_moved">已移到「%1$s」的最後。</string>

@@ -641,6 +641,8 @@
     <string name="dial_clicks_two">दो क्लिक</string>
     <string name="settings_custom_cursor">कस्टम कर्सर</string>
     <string name="settings_custom_cursor_desc">पेन को पेज के ऊपर उठाए रखने पर सिस्टम के पॉइंटर की जगह स्ट्रोक जितना चौड़ा छल्ला दिखाता है कि वह कहाँ पड़ेगा।</string>
+    <string name="zoom_lock">ज़ूम लॉक करें</string>
+    <string name="zoom_unlock">ज़ूम अनलॉक करें</string>
     <string name="move_pages_title">किस नोट में ले जाएं?</string>
     <string name="move_pages_none">कोई दूसरा नोट नहीं है।</string>
     <string name="pages_moved">“%1$s” के आखिर में ले जाया गया।</string>

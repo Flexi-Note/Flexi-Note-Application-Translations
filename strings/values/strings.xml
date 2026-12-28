@@ -705,6 +705,8 @@
     <string name="dial_clicks_two">Two clicks</string>
     <string name="settings_custom_cursor">Custom cursor</string>
     <string name="settings_custom_cursor_desc">With the pen held above the page, a ring as wide as the brush shows where it will land, in place of the pointer the system draws.</string>
+    <string name="zoom_lock">Lock the zoom</string>
+    <string name="zoom_unlock">Unlock the zoom</string>
     <!-- The default notes app (Android 14, on devices that have the choice). -->
     <string name="settings_notes_app">Default notes app</string>
     <string name="settings_notes_app_desc">As the default, Flexi-Note opens a new note at once from the stylus button and the lock screen shortcut, and can capture the screen behind the note.</string>
