@@ -654,6 +654,10 @@
     <string name="settings_pen_button_desc">Fai clic sul pulsante questo numero di volte con la penna sollevata sopra la pagina. Tenuto premuto mentre scrivi, il pulsante cancella sempre.</string>
     <string name="settings_hand_languages">Lingue della scrittura a mano</string>
     <string name="settings_hand_languages_desc">In quali lingue viene letta la scrittura a mano, per la ricerca e per trasformarla in testo. Ogni modello pesa circa 20 MB e si scarica una volta; la lettura resta sul dispositivo.</string>
+    <string name="settings_read_candidates">Altre letture dopo la conversione</string>
+    <string name="settings_read_candidates_desc">Dopo che la scrittura a mano è diventata una casella di testo, una barra mostra, come una tastiera, gli altri modi di leggere ogni riga, per correggere un errore con un tocco. Ciò che scegli viene usato fin dall’inizio la volta dopo.</string>
+    <string name="read_line_previous">Riga precedente</string>
+    <string name="read_line_next">Riga successiva</string>
     <string name="hand_model_ready">Scaricato</string>
     <string name="hand_model_missing">Non ancora scaricato</string>
     <string name="dial_clicks_one">Un clic</string>

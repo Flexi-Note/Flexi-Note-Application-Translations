@@ -632,6 +632,10 @@
     <string name="settings_pen_button_desc">คลิกปุ่มตามจำนวนครั้งนี้ขณะยกปากกาลอยเหนือหน้ากระดาษ หากกดค้างขณะเขียน ปุ่มจะลบเสมอ</string>
     <string name="settings_hand_languages">ภาษาของลายมือ</string>
     <string name="settings_hand_languages_desc">กำหนดว่าจะอ่านลายมือเป็นภาษาใด สำหรับการค้นหาและการแปลงเป็นข้อความ โมเดลแต่ละภาษามีขนาดประมาณ 20 MB และดาวน์โหลดครั้งเดียว การอ่านทำบนอุปกรณ์</string>
+    <string name="settings_read_candidates">แสดงคำอ่านอื่นหลังแปลง</string>
+    <string name="settings_read_candidates_desc">หลังจากแปลงลายมือเป็นกล่องข้อความ แถบจะแสดงคำอ่านอื่นของแต่ละบรรทัดเหมือนแป้นพิมพ์ เพื่อแก้ที่อ่านผิดได้ด้วยการแตะครั้งเดียว สิ่งที่เลือกจะถูกใช้ตั้งแต่แรกในครั้งถัดไป</string>
+    <string name="read_line_previous">บรรทัดก่อนหน้า</string>
+    <string name="read_line_next">บรรทัดถัดไป</string>
     <string name="hand_model_ready">ดาวน์โหลดแล้ว</string>
     <string name="hand_model_missing">ยังไม่ได้ดาวน์โหลด</string>
     <string name="dial_clicks_one">คลิกหนึ่งครั้ง</string>

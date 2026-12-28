@@ -670,6 +670,10 @@
     <string name="settings_pen_button_desc">펜을 화면 위에 띄운 채 버튼을 이만큼 클릭하면 도구 메뉴가 뜹니다. 누른 채 쓰면 언제나 지워집니다.</string>
     <string name="settings_hand_languages">손글씨 인식 언어</string>
     <string name="settings_hand_languages_desc">손글씨를 어떤 언어로 읽을지 정합니다(찾기, 텍스트로 바꾸기). 모델은 언어마다 20MB쯤이고 한 번만 받으며, 읽는 일은 기기 안에서 합니다.</string>
+    <string name="settings_read_candidates">변환 뒤 다른 읽기 보기</string>
+    <string name="settings_read_candidates_desc">손글씨를 텍스트 상자로 바꾼 뒤, 줄마다 달리 읽을 수 있는 것들을 자판처럼 막대에 보여 주어 잘못 읽은 것을 한 번 눌러 고칩니다. 고른 것은 다음부터 처음부터 씁니다.</string>
+    <string name="read_line_previous">이전 줄</string>
+    <string name="read_line_next">다음 줄</string>
     <string name="hand_model_ready">다운로드됨</string>
     <string name="hand_model_missing">아직 받지 않음</string>
     <string name="dial_clicks_one">한 번 클릭</string>

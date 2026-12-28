@@ -643,6 +643,10 @@
     <string name="settings_pen_button_desc">Kalem sayfanın üzerinde havadayken düğmeye bu kadar kez tıklayın. Yazarken basılı tutulan düğme her zaman siler.</string>
     <string name="settings_hand_languages">El yazısı dilleri</string>
     <string name="settings_hand_languages_desc">El yazısının hangi dillerde okunacağı; arama ve metne dönüştürme için. Her model yaklaşık 20 MB’dir ve bir kez indirilir; okuma işlemi cihazda kalır.</string>
+    <string name="settings_read_candidates">Dönüştürdükten sonra diğer okumalar</string>
+    <string name="settings_read_candidates_desc">El yazısı metin kutusuna dönüştürüldükten sonra, her satırın diğer okunuş biçimleri klavyedeki gibi bir çubukta gösterilir; bir hata tek dokunuşla düzeltilir. Seçtiğiniz, bir dahaki sefere baştan kullanılır.</string>
+    <string name="read_line_previous">Önceki satır</string>
+    <string name="read_line_next">Sonraki satır</string>
     <string name="hand_model_ready">İndirildi</string>
     <string name="hand_model_missing">Henüz indirilmedi</string>
     <string name="dial_clicks_one">Tek tıklama</string>

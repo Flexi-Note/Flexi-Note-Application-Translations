@@ -632,6 +632,10 @@
     <string name="settings_pen_button_desc">笔悬停在页面上方时，按此次数点击笔按钮即可打开工具菜单。按住按钮书写时始终为擦除。</string>
     <string name="settings_hand_languages">手写识别语言</string>
     <string name="settings_hand_languages_desc">决定以哪些语言识别手写内容，用于搜索和转换为文本。每种语言的模型约 20 MB，只下载一次；识别在设备上完成。</string>
+    <string name="settings_read_candidates">转换后显示其他识别结果</string>
+    <string name="settings_read_candidates_desc">手写转换为文本框后，像键盘一样在一栏中显示每行的其他识别结果，点一下即可改正。所选结果下次会直接使用。</string>
+    <string name="read_line_previous">上一行</string>
+    <string name="read_line_next">下一行</string>
     <string name="hand_model_ready">已下载</string>
     <string name="hand_model_missing">尚未下载</string>
     <string name="dial_clicks_one">单击一次</string>

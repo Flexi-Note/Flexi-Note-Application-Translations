@@ -654,6 +654,10 @@
     <string name="settings_pen_button_desc">Clique no botão este número de vezes com a caneta acima da página, sem tocar. Segurado ao escrever, o botão sempre apaga.</string>
     <string name="settings_hand_languages">Idiomas da escrita à mão</string>
     <string name="settings_hand_languages_desc">Em quais idiomas a escrita à mão é lida, para a busca e para a conversão em texto. Cada modelo tem cerca de 20 MB e é baixado uma vez; a leitura fica no aparelho.</string>
+    <string name="settings_read_candidates">Outras leituras após converter</string>
+    <string name="settings_read_candidates_desc">Depois que a escrita à mão vira uma caixa de texto, uma barra mostra, como um teclado, as outras formas de ler cada linha, para corrigir um erro com um toque. O que você escolher é usado desde o início na próxima vez.</string>
+    <string name="read_line_previous">Linha anterior</string>
+    <string name="read_line_next">Próxima linha</string>
     <string name="hand_model_ready">Baixado</string>
     <string name="hand_model_missing">Ainda não baixado</string>
     <string name="dial_clicks_one">Um clique</string>

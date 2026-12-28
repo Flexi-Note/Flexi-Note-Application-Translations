@@ -632,6 +632,10 @@
     <string name="settings_pen_button_desc">Klik tombol pena sebanyak ini dengan pena melayang di atas halaman. Ditahan saat menulis, tombol selalu menghapus.</string>
     <string name="settings_hand_languages">Bahasa tulisan tangan</string>
     <string name="settings_hand_languages_desc">Bahasa apa saja yang dipakai untuk membaca tulisan tangan, untuk pencarian dan mengubahnya menjadi teks. Tiap model sekitar 20 MB dan diunduh sekali; pembacaannya tetap di perangkat.</string>
+    <string name="settings_read_candidates">Bacaan lain setelah mengubah</string>
+    <string name="settings_read_candidates_desc">Setelah tulisan tangan diubah menjadi kotak teks, cara lain membaca tiap baris ditampilkan di sebuah bilah, seperti pada keyboard, untuk memperbaiki kesalahan dengan sekali ketuk. Pilihan Anda dipakai sejak awal lain kali.</string>
+    <string name="read_line_previous">Baris sebelumnya</string>
+    <string name="read_line_next">Baris berikutnya</string>
     <string name="hand_model_ready">Sudah diunduh</string>
     <string name="hand_model_missing">Belum diunduh</string>
     <string name="dial_clicks_one">Satu klik</string>

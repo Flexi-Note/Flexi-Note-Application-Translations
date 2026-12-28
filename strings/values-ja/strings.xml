@@ -632,6 +632,10 @@
     <string name="settings_pen_button_desc">ペンを画面の上に浮かせたまま、ボタンをこの回数クリックするとツールメニューが開きます。押したまま書くと常に消しゴムになります。</string>
     <string name="settings_hand_languages">手書き認識の言語</string>
     <string name="settings_hand_languages_desc">検索とテキスト変換のために、手書きをどの言語として読むかを決めます。モデルは言語ごとに約20MBで一度だけダウンロードし、認識は端末内で行います。</string>
+    <string name="settings_read_candidates">変換後に他の候補を表示</string>
+    <string name="settings_read_candidates_desc">手書きをテキストボックスに変換した後、各行の別の読み方をキーボードのようにバーに表示し、タップで誤認識を直せます。選んだものは次回から最初に使われます。</string>
+    <string name="read_line_previous">前の行</string>
+    <string name="read_line_next">次の行</string>
     <string name="hand_model_ready">ダウンロード済み</string>
     <string name="hand_model_missing">未ダウンロード</string>
     <string name="dial_clicks_one">1回クリック</string>

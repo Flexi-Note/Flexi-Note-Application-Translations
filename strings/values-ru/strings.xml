@@ -665,6 +665,10 @@
     <string name="settings_pen_button_desc">Нажмите кнопку столько раз, держа перо над страницей. Удерживаемая при письме кнопка всегда стирает.</string>
     <string name="settings_hand_languages">Языки рукописного ввода</string>
     <string name="settings_hand_languages_desc">На каких языках распознаётся рукописный текст, для поиска и преобразования в текст. Каждая модель занимает около 20 МБ и загружается один раз; само распознавание выполняется на устройстве.</string>
+    <string name="settings_read_candidates">Другие варианты после преобразования</string>
+    <string name="settings_read_candidates_desc">После того как рукописный текст превращён в текстовое поле, панель показывает, как на клавиатуре, другие варианты распознавания каждой строки, чтобы исправить ошибку одним касанием. Ваш выбор в следующий раз используется сразу.</string>
+    <string name="read_line_previous">Предыдущая строка</string>
+    <string name="read_line_next">Следующая строка</string>
     <string name="hand_model_ready">Загружено</string>
     <string name="hand_model_missing">Ещё не загружено</string>
     <string name="dial_clicks_one">Один щелчок</string>

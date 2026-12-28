@@ -654,6 +654,10 @@
     <string name="settings_pen_button_desc">Cliquez ce nombre de fois sur le bouton, le stylet tenu au-dessus de la page. Maintenu en écrivant, le bouton efface toujours.</string>
     <string name="settings_hand_languages">Langues de l’écriture manuscrite</string>
     <string name="settings_hand_languages_desc">Dans quelles langues l’écriture manuscrite est lue, pour la recherche et la conversion en texte. Chaque modèle fait environ 20 Mo et n’est téléchargé qu’une fois ; la lecture reste sur l’appareil.</string>
+    <string name="settings_read_candidates">Autres lectures après conversion</string>
+    <string name="settings_read_candidates_desc">Une fois l’écriture manuscrite convertie en zone de texte, une barre montre, comme un clavier, les autres lectures possibles de chaque ligne pour corriger une erreur d’un geste. Votre choix est utilisé d’emblée la fois suivante.</string>
+    <string name="read_line_previous">Ligne précédente</string>
+    <string name="read_line_next">Ligne suivante</string>
     <string name="hand_model_ready">Téléchargé</string>
     <string name="hand_model_missing">Pas encore téléchargé</string>
     <string name="dial_clicks_one">Un clic</string>

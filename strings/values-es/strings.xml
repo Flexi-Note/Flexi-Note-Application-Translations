@@ -654,6 +654,10 @@
     <string name="settings_pen_button_desc">Pulsa el botón estas veces con el lápiz sobre la página sin tocarla. Mantenido mientras escribes, el botón siempre borra.</string>
     <string name="settings_hand_languages">Idiomas de la escritura a mano</string>
     <string name="settings_hand_languages_desc">En qué idiomas se lee la escritura a mano, para la búsqueda y para convertirla en texto. Cada modelo ocupa unos 20 MB y se descarga una vez; la lectura se hace en el dispositivo.</string>
+    <string name="settings_read_candidates">Otras lecturas tras convertir</string>
+    <string name="settings_read_candidates_desc">Después de convertir la escritura a mano en un cuadro de texto, una barra muestra, como un teclado, las otras formas de leer cada línea para corregir un error con un toque. Lo que elija se usa desde el principio la próxima vez.</string>
+    <string name="read_line_previous">Línea anterior</string>
+    <string name="read_line_next">Línea siguiente</string>
     <string name="hand_model_ready">Descargado</string>
     <string name="hand_model_missing">Aún no descargado</string>
     <string name="dial_clicks_one">Un clic</string>

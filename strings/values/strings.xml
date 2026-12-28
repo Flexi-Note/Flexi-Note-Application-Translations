@@ -706,6 +706,10 @@
     <string name="settings_pen_button_desc">Click the button this many times with the pen held above the page. Held while writing, the button always erases.</string>
     <string name="settings_hand_languages">Handwriting languages</string>
     <string name="settings_hand_languages_desc">Which languages handwriting is read as, for search and for turning it into text. Each model is about 20 MB and is fetched once; the reading itself stays on the device.</string>
+    <string name="settings_read_candidates">Other readings after converting</string>
+    <string name="settings_read_candidates_desc">After handwriting is turned into a text box, the other ways each line could be read are shown in a bar, as a keyboard shows them, to fix a slip with a tap. What you pick is used from the start next time.</string>
+    <string name="read_line_previous">Previous line</string>
+    <string name="read_line_next">Next line</string>
     <string name="hand_model_ready">Downloaded</string>
     <string name="hand_model_missing">Not downloaded yet</string>
     <!-- The two choices. -->

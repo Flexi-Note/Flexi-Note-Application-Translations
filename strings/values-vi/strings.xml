@@ -632,6 +632,10 @@
     <string name="settings_pen_button_desc">Bấm nút bút số lần này khi bút lơ lửng trên trang. Giữ nút khi viết luôn là tẩy.</string>
     <string name="settings_hand_languages">Ngôn ngữ chữ viết tay</string>
     <string name="settings_hand_languages_desc">Đọc chữ viết tay bằng những ngôn ngữ nào, để tìm kiếm và chuyển thành văn bản. Mỗi mô hình khoảng 20 MB và chỉ tải một lần; việc đọc diễn ra trên thiết bị.</string>
+    <string name="settings_read_candidates">Cách đọc khác sau khi chuyển</string>
+    <string name="settings_read_candidates_desc">Sau khi chữ viết tay được chuyển thành hộp văn bản, một thanh hiển thị các cách đọc khác của từng dòng như trên bàn phím, để sửa chỗ đọc sai bằng một lần chạm. Lựa chọn của bạn được dùng ngay từ đầu lần sau.</string>
+    <string name="read_line_previous">Dòng trước</string>
+    <string name="read_line_next">Dòng sau</string>
     <string name="hand_model_ready">Đã tải xuống</string>
     <string name="hand_model_missing">Chưa tải xuống</string>
     <string name="dial_clicks_one">Bấm một lần</string>

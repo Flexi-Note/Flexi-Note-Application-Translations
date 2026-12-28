@@ -632,6 +632,10 @@
     <string name="settings_pen_button_desc">筆懸停在頁面上方時，按此次數點擊筆按鈕即可開啟工具選單。按住按鈕書寫時一律為擦除。</string>
     <string name="settings_hand_languages">手寫辨識語言</string>
     <string name="settings_hand_languages_desc">決定以哪些語言辨識手寫內容，用於搜尋和轉換為文字。每種語言的模型約 20 MB，只下載一次；辨識在裝置上完成。</string>
+    <string name="settings_read_candidates">轉換後顯示其他辨識結果</string>
+    <string name="settings_read_candidates_desc">手寫轉換為文字方塊後，像鍵盤一樣在一列中顯示每行的其他辨識結果，點一下即可改正。所選結果下次會直接使用。</string>
+    <string name="read_line_previous">上一行</string>
+    <string name="read_line_next">下一行</string>
     <string name="hand_model_ready">已下載</string>
     <string name="hand_model_missing">尚未下載</string>
     <string name="dial_clicks_one">點擊一次</string>

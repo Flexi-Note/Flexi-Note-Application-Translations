@@ -643,6 +643,10 @@
     <string name="settings_pen_button_desc">Klik zo vaak op de knop terwijl de pen boven de pagina zweeft. Ingedrukt tijdens het schrijven gumt de knop altijd.</string>
     <string name="settings_hand_languages">Talen voor handschrift</string>
     <string name="settings_hand_languages_desc">In welke talen handschrift wordt gelezen, voor zoeken en voor omzetten naar tekst. Elk model is ongeveer 20 MB en wordt eenmaal gedownload; het lezen zelf blijft op het apparaat.</string>
+    <string name="settings_read_candidates">Andere lezingen na omzetten</string>
+    <string name="settings_read_candidates_desc">Nadat handschrift in een tekstvak is omgezet, toont een balk, zoals een toetsenbord, hoe elke regel anders gelezen kan worden, om een fout met één tik te verbeteren. Wat u kiest wordt de volgende keer meteen gebruikt.</string>
+    <string name="read_line_previous">Vorige regel</string>
+    <string name="read_line_next">Volgende regel</string>
     <string name="hand_model_ready">Gedownload</string>
     <string name="hand_model_missing">Nog niet gedownload</string>
     <string name="dial_clicks_one">Eén klik</string>

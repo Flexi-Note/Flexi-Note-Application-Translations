@@ -643,6 +643,10 @@
     <string name="settings_pen_button_desc">So oft den Knopf drücken, während der Stift über der Seite schwebt. Beim Schreiben gedrückt gehalten radiert der Knopf immer.</string>
     <string name="settings_hand_languages">Sprachen der Handschrifterkennung</string>
     <string name="settings_hand_languages_desc">In welchen Sprachen Handschrift gelesen wird, für die Suche und die Umwandlung in Text. Jedes Modell ist etwa 20 MB groß und wird einmal geladen; das Lesen selbst bleibt auf dem Gerät.</string>
+    <string name="settings_read_candidates">Andere Lesarten nach dem Umwandeln</string>
+    <string name="settings_read_candidates_desc">Nachdem Handschrift in ein Textfeld umgewandelt wurde, zeigt eine Leiste wie bei einer Tastatur, wie jede Zeile sonst gelesen werden könnte, um einen Fehler mit einem Tipp zu beheben. Was Sie wählen, wird beim nächsten Mal von Anfang an verwendet.</string>
+    <string name="read_line_previous">Vorige Zeile</string>
+    <string name="read_line_next">Nächste Zeile</string>
     <string name="hand_model_ready">Heruntergeladen</string>
     <string name="hand_model_missing">Noch nicht heruntergeladen</string>
     <string name="dial_clicks_one">Einmal klicken</string>

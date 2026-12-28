@@ -643,6 +643,10 @@
     <string name="settings_pen_button_desc">पेन को पेज के ऊपर उठाए रखकर बटन को इतनी बार क्लिक करें। लिखते समय दबाए रखने पर बटन हमेशा मिटाता है।</string>
     <string name="settings_hand_languages">हस्तलेख की भाषाएँ</string>
     <string name="settings_hand_languages_desc">खोज और टेक्स्ट में बदलने के लिए हस्तलेख किन भाषाओं में पढ़ा जाए। हर मॉडल लगभग 20 MB का है और एक बार डाउनलोड होता है; पढ़ने का काम डिवाइस पर ही होता है।</string>
+    <string name="settings_read_candidates">बदलने के बाद दूसरे विकल्प</string>
+    <string name="settings_read_candidates_desc">हस्तलेख को टेक्स्ट बॉक्स में बदलने के बाद, हर पंक्ति को पढ़ने के दूसरे तरीके कीबोर्ड की तरह एक पट्टी में दिखते हैं, ताकि एक टैप से गलती सुधारी जा सके। आपका चुनाव अगली बार शुरू से ही इस्तेमाल होता है।</string>
+    <string name="read_line_previous">पिछली पंक्ति</string>
+    <string name="read_line_next">अगली पंक्ति</string>
     <string name="hand_model_ready">डाउनलोड हो गया</string>
     <string name="hand_model_missing">अभी डाउनलोड नहीं हुआ</string>
     <string name="dial_clicks_one">एक क्लिक</string>
