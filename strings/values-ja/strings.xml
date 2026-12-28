@@ -630,6 +630,10 @@
     <string name="settings_pressure_desc">強く押すほど線が太くなります。</string>
     <string name="settings_pen_button">ペンボタンでツールメニューを開く</string>
     <string name="settings_pen_button_desc">ペンを画面の上に浮かせたまま、ボタンをこの回数クリックするとツールメニューが開きます。押したまま書くと常に消しゴムになります。</string>
+    <string name="settings_hand_languages">手書き認識の言語</string>
+    <string name="settings_hand_languages_desc">検索とテキスト変換のために、手書きをどの言語として読むかを決めます。モデルは言語ごとに約20MBで一度だけダウンロードし、認識は端末内で行います。</string>
+    <string name="hand_model_ready">ダウンロード済み</string>
+    <string name="hand_model_missing">未ダウンロード</string>
     <string name="dial_clicks_one">1回クリック</string>
     <string name="dial_clicks_two">2回クリック</string>
     <string name="settings_custom_cursor">カスタムカーソル</string>

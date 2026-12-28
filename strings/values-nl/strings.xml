@@ -641,6 +641,10 @@
     <string name="settings_pressure_desc">Hoe harder je drukt, hoe breder de lijn.</string>
     <string name="settings_pen_button">Penknop opent het gereedschapsmenu</string>
     <string name="settings_pen_button_desc">Klik zo vaak op de knop terwijl de pen boven de pagina zweeft. Ingedrukt tijdens het schrijven gumt de knop altijd.</string>
+    <string name="settings_hand_languages">Talen voor handschrift</string>
+    <string name="settings_hand_languages_desc">In welke talen handschrift wordt gelezen, voor zoeken en voor omzetten naar tekst. Elk model is ongeveer 20 MB en wordt eenmaal gedownload; het lezen zelf blijft op het apparaat.</string>
+    <string name="hand_model_ready">Gedownload</string>
+    <string name="hand_model_missing">Nog niet gedownload</string>
     <string name="dial_clicks_one">Eén klik</string>
     <string name="dial_clicks_two">Twee klikken</string>
     <string name="settings_custom_cursor">Eigen cursor</string>

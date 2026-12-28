@@ -652,6 +652,10 @@
     <string name="settings_pressure_desc">Quanto mais forte você pressiona, mais larga fica a linha.</string>
     <string name="settings_pen_button">Botão da caneta abre o menu de ferramentas</string>
     <string name="settings_pen_button_desc">Clique no botão este número de vezes com a caneta acima da página, sem tocar. Segurado ao escrever, o botão sempre apaga.</string>
+    <string name="settings_hand_languages">Idiomas da escrita à mão</string>
+    <string name="settings_hand_languages_desc">Em quais idiomas a escrita à mão é lida, para a busca e para a conversão em texto. Cada modelo tem cerca de 20 MB e é baixado uma vez; a leitura fica no aparelho.</string>
+    <string name="hand_model_ready">Baixado</string>
+    <string name="hand_model_missing">Ainda não baixado</string>
     <string name="dial_clicks_one">Um clique</string>
     <string name="dial_clicks_two">Dois cliques</string>
     <string name="settings_custom_cursor">Cursor personalizado</string>

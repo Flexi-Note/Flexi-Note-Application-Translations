@@ -663,6 +663,10 @@
     <string name="settings_pressure_desc">Im mocniej naciskasz, tym szersza linia.</string>
     <string name="settings_pen_button">Przycisk pióra otwiera menu narzędzi</string>
     <string name="settings_pen_button_desc">Kliknij przycisk tyle razy, trzymając pióro nad stroną. Przytrzymany podczas pisania przycisk zawsze wymazuje.</string>
+    <string name="settings_hand_languages">Języki pisma odręcznego</string>
+    <string name="settings_hand_languages_desc">W jakich językach odczytywane jest pismo odręczne, do wyszukiwania i zamiany na tekst. Każdy model ma około 20 MB i jest pobierany raz; samo odczytywanie odbywa się na urządzeniu.</string>
+    <string name="hand_model_ready">Pobrano</string>
+    <string name="hand_model_missing">Jeszcze nie pobrano</string>
     <string name="dial_clicks_one">Jedno kliknięcie</string>
     <string name="dial_clicks_two">Dwa kliknięcia</string>
     <string name="settings_custom_cursor">Własny kursor</string>

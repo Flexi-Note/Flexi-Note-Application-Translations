@@ -641,6 +641,10 @@
     <string name="settings_pressure_desc">Je fester du drückst, desto breiter wird die Linie.</string>
     <string name="settings_pen_button">Stiftknopf öffnet das Werkzeugmenü</string>
     <string name="settings_pen_button_desc">So oft den Knopf drücken, während der Stift über der Seite schwebt. Beim Schreiben gedrückt gehalten radiert der Knopf immer.</string>
+    <string name="settings_hand_languages">Sprachen der Handschrifterkennung</string>
+    <string name="settings_hand_languages_desc">In welchen Sprachen Handschrift gelesen wird, für die Suche und die Umwandlung in Text. Jedes Modell ist etwa 20 MB groß und wird einmal geladen; das Lesen selbst bleibt auf dem Gerät.</string>
+    <string name="hand_model_ready">Heruntergeladen</string>
+    <string name="hand_model_missing">Noch nicht heruntergeladen</string>
     <string name="dial_clicks_one">Einmal klicken</string>
     <string name="dial_clicks_two">Zweimal klicken</string>
     <string name="settings_custom_cursor">Eigener Cursor</string>

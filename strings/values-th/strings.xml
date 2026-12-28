@@ -630,6 +630,10 @@
     <string name="settings_pressure_desc">ยิ่งกดแรง เส้นยิ่งหนา</string>
     <string name="settings_pen_button">ปุ่มปากกาเปิดเมนูเครื่องมือ</string>
     <string name="settings_pen_button_desc">คลิกปุ่มตามจำนวนครั้งนี้ขณะยกปากกาลอยเหนือหน้ากระดาษ หากกดค้างขณะเขียน ปุ่มจะลบเสมอ</string>
+    <string name="settings_hand_languages">ภาษาของลายมือ</string>
+    <string name="settings_hand_languages_desc">กำหนดว่าจะอ่านลายมือเป็นภาษาใด สำหรับการค้นหาและการแปลงเป็นข้อความ โมเดลแต่ละภาษามีขนาดประมาณ 20 MB และดาวน์โหลดครั้งเดียว การอ่านทำบนอุปกรณ์</string>
+    <string name="hand_model_ready">ดาวน์โหลดแล้ว</string>
+    <string name="hand_model_missing">ยังไม่ได้ดาวน์โหลด</string>
     <string name="dial_clicks_one">คลิกหนึ่งครั้ง</string>
     <string name="dial_clicks_two">คลิกสองครั้ง</string>
     <string name="settings_custom_cursor">เคอร์เซอร์แบบกำหนดเอง</string>

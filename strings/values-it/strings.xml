@@ -652,6 +652,10 @@
     <string name="settings_pressure_desc">Più forte premi, più larga è la linea.</string>
     <string name="settings_pen_button">Il pulsante della penna apre il menu degli strumenti</string>
     <string name="settings_pen_button_desc">Fai clic sul pulsante questo numero di volte con la penna sollevata sopra la pagina. Tenuto premuto mentre scrivi, il pulsante cancella sempre.</string>
+    <string name="settings_hand_languages">Lingue della scrittura a mano</string>
+    <string name="settings_hand_languages_desc">In quali lingue viene letta la scrittura a mano, per la ricerca e per trasformarla in testo. Ogni modello pesa circa 20 MB e si scarica una volta; la lettura resta sul dispositivo.</string>
+    <string name="hand_model_ready">Scaricato</string>
+    <string name="hand_model_missing">Non ancora scaricato</string>
     <string name="dial_clicks_one">Un clic</string>
     <string name="dial_clicks_two">Due clic</string>
     <string name="settings_custom_cursor">Cursore personalizzato</string>

@@ -630,6 +630,10 @@
     <string name="settings_pressure_desc">Makin kuat ditekan, makin tebal garisnya.</string>
     <string name="settings_pen_button">Tombol pena membuka menu alat</string>
     <string name="settings_pen_button_desc">Klik tombol pena sebanyak ini dengan pena melayang di atas halaman. Ditahan saat menulis, tombol selalu menghapus.</string>
+    <string name="settings_hand_languages">Bahasa tulisan tangan</string>
+    <string name="settings_hand_languages_desc">Bahasa apa saja yang dipakai untuk membaca tulisan tangan, untuk pencarian dan mengubahnya menjadi teks. Tiap model sekitar 20 MB dan diunduh sekali; pembacaannya tetap di perangkat.</string>
+    <string name="hand_model_ready">Sudah diunduh</string>
+    <string name="hand_model_missing">Belum diunduh</string>
     <string name="dial_clicks_one">Satu klik</string>
     <string name="dial_clicks_two">Dua klik</string>
     <string name="settings_custom_cursor">Kursor khusus</string>

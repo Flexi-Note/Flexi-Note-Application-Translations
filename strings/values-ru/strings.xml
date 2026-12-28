@@ -663,6 +663,10 @@
     <string name="settings_pressure_desc">Чем сильнее нажим, тем шире линия.</string>
     <string name="settings_pen_button">Кнопка пера открывает меню инструментов</string>
     <string name="settings_pen_button_desc">Нажмите кнопку столько раз, держа перо над страницей. Удерживаемая при письме кнопка всегда стирает.</string>
+    <string name="settings_hand_languages">Языки рукописного ввода</string>
+    <string name="settings_hand_languages_desc">На каких языках распознаётся рукописный текст, для поиска и преобразования в текст. Каждая модель занимает около 20 МБ и загружается один раз; само распознавание выполняется на устройстве.</string>
+    <string name="hand_model_ready">Загружено</string>
+    <string name="hand_model_missing">Ещё не загружено</string>
     <string name="dial_clicks_one">Один щелчок</string>
     <string name="dial_clicks_two">Два щелчка</string>
     <string name="settings_custom_cursor">Свой курсор</string>

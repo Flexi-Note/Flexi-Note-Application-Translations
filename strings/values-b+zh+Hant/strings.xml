@@ -630,6 +630,10 @@
     <string name="settings_pressure_desc">按得越用力，線條越粗。</string>
     <string name="settings_pen_button">用筆按鈕開啟工具選單</string>
     <string name="settings_pen_button_desc">筆懸停在頁面上方時，按此次數點擊筆按鈕即可開啟工具選單。按住按鈕書寫時一律為擦除。</string>
+    <string name="settings_hand_languages">手寫辨識語言</string>
+    <string name="settings_hand_languages_desc">決定以哪些語言辨識手寫內容，用於搜尋和轉換為文字。每種語言的模型約 20 MB，只下載一次；辨識在裝置上完成。</string>
+    <string name="hand_model_ready">已下載</string>
+    <string name="hand_model_missing">尚未下載</string>
     <string name="dial_clicks_one">點擊一次</string>
     <string name="dial_clicks_two">點擊兩次</string>
     <string name="settings_custom_cursor">自訂游標</string>

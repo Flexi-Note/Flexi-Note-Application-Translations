@@ -630,6 +630,10 @@
     <string name="settings_pressure_desc">Ấn càng mạnh, nét càng đậm.</string>
     <string name="settings_pen_button">Nút bút mở menu công cụ</string>
     <string name="settings_pen_button_desc">Bấm nút bút số lần này khi bút lơ lửng trên trang. Giữ nút khi viết luôn là tẩy.</string>
+    <string name="settings_hand_languages">Ngôn ngữ chữ viết tay</string>
+    <string name="settings_hand_languages_desc">Đọc chữ viết tay bằng những ngôn ngữ nào, để tìm kiếm và chuyển thành văn bản. Mỗi mô hình khoảng 20 MB và chỉ tải một lần; việc đọc diễn ra trên thiết bị.</string>
+    <string name="hand_model_ready">Đã tải xuống</string>
+    <string name="hand_model_missing">Chưa tải xuống</string>
     <string name="dial_clicks_one">Bấm một lần</string>
     <string name="dial_clicks_two">Bấm hai lần</string>
     <string name="settings_custom_cursor">Con trỏ tùy chỉnh</string>
