@@ -624,6 +624,10 @@
     <string name="settings_finger_writes_desc">指1本でペンのように書き、2本でページを動かします。</string>
     <string name="settings_pressure">筆圧を反映</string>
     <string name="settings_pressure_desc">強く押すほど線が太くなります。</string>
+    <string name="settings_pen_button">ペンボタンでツールメニューを開く</string>
+    <string name="settings_pen_button_desc">ペンを画面の上に浮かせたまま、ボタンをこの回数クリックするとツールメニューが開きます。押したまま書くと常に消しゴムになります。</string>
+    <string name="dial_clicks_one">1回クリック</string>
+    <string name="dial_clicks_two">2回クリック</string>
     <string name="move_pages_title">どのノートに移動しますか？</string>
     <string name="move_pages_none">他のノートがありません。</string>
     <string name="pages_moved">「%1$s」の末尾に移動しました。</string>

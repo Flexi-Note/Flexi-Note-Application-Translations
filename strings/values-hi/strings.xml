@@ -635,6 +635,10 @@
     <string name="settings_finger_writes_desc">एक उँगली पेन की तरह लिखती है। दो उँगलियाँ पेज को हिलाती हैं।</string>
     <string name="settings_pressure">पेन के दबाव के हिसाब से</string>
     <string name="settings_pressure_desc">जितना ज़ोर से दबाएँगे, रेखा उतनी मोटी होगी।</string>
+    <string name="settings_pen_button">पेन बटन से टूल मेनू खोलें</string>
+    <string name="settings_pen_button_desc">पेन को पेज के ऊपर उठाए रखकर बटन को इतनी बार क्लिक करें। लिखते समय दबाए रखने पर बटन हमेशा मिटाता है।</string>
+    <string name="dial_clicks_one">एक क्लिक</string>
+    <string name="dial_clicks_two">दो क्लिक</string>
     <string name="move_pages_title">किस नोट में ले जाएं?</string>
     <string name="move_pages_none">कोई दूसरा नोट नहीं है।</string>
     <string name="pages_moved">“%1$s” के आखिर में ले जाया गया।</string>

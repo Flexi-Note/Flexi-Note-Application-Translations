@@ -624,6 +624,10 @@
     <string name="settings_finger_writes_desc">单指像笔一样书写，双指移动页面。</string>
     <string name="settings_pressure">跟随笔的压感</string>
     <string name="settings_pressure_desc">按得越用力，线条越粗。</string>
+    <string name="settings_pen_button">用笔按钮打开工具菜单</string>
+    <string name="settings_pen_button_desc">笔悬停在页面上方时，按此次数点击笔按钮即可打开工具菜单。按住按钮书写时始终为擦除。</string>
+    <string name="dial_clicks_one">单击一次</string>
+    <string name="dial_clicks_two">点击两次</string>
     <string name="move_pages_title">移动到哪篇笔记？</string>
     <string name="move_pages_none">没有其他笔记。</string>
     <string name="pages_moved">已移到“%1$s”的末尾。</string>

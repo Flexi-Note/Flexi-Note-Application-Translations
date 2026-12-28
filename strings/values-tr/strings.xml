@@ -635,6 +635,10 @@
     <string name="settings_finger_writes_desc">Tek parmak kalem gibi yazar. İki parmak sayfayı kaydırır.</string>
     <string name="settings_pressure">Kalem basıncını izle</string>
     <string name="settings_pressure_desc">Ne kadar sert bastırırsanız çizgi o kadar kalın olur.</string>
+    <string name="settings_pen_button">Kalem düğmesi araç menüsünü açar</string>
+    <string name="settings_pen_button_desc">Kalem sayfanın üzerinde havadayken düğmeye bu kadar kez tıklayın. Yazarken basılı tutulan düğme her zaman siler.</string>
+    <string name="dial_clicks_one">Tek tıklama</string>
+    <string name="dial_clicks_two">Çift tıklama</string>
     <string name="move_pages_title">Hangi nota taşınsın?</string>
     <string name="move_pages_none">Başka not yok.</string>
     <string name="pages_moved">“%1$s” notunun sonuna taşındı.</string>

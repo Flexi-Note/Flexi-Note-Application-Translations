@@ -657,6 +657,10 @@
     <string name="settings_finger_writes_desc">Один палец пишет как перо. Два пальца двигают страницу.</string>
     <string name="settings_pressure">Учитывать силу нажатия стилуса</string>
     <string name="settings_pressure_desc">Чем сильнее нажим, тем шире линия.</string>
+    <string name="settings_pen_button">Кнопка пера открывает меню инструментов</string>
+    <string name="settings_pen_button_desc">Нажмите кнопку столько раз, держа перо над страницей. Удерживаемая при письме кнопка всегда стирает.</string>
+    <string name="dial_clicks_one">Один щелчок</string>
+    <string name="dial_clicks_two">Два щелчка</string>
     <string name="move_pages_title">В какую заметку переместить?</string>
     <string name="move_pages_none">Другой заметки нет.</string>
     <string name="pages_moved">Перемещено в конец заметки «%1$s».</string>

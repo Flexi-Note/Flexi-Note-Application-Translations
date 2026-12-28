@@ -624,6 +624,10 @@
     <string name="settings_finger_writes_desc">Một ngón tay viết như bút. Hai ngón tay di chuyển trang.</string>
     <string name="settings_pressure">Theo lực nhấn bút</string>
     <string name="settings_pressure_desc">Ấn càng mạnh, nét càng đậm.</string>
+    <string name="settings_pen_button">Nút bút mở menu công cụ</string>
+    <string name="settings_pen_button_desc">Bấm nút bút số lần này khi bút lơ lửng trên trang. Giữ nút khi viết luôn là tẩy.</string>
+    <string name="dial_clicks_one">Bấm một lần</string>
+    <string name="dial_clicks_two">Bấm hai lần</string>
     <string name="move_pages_title">Chuyển sang ghi chú nào?</string>
     <string name="move_pages_none">Không có ghi chú nào khác.</string>
     <string name="pages_moved">Đã chuyển vào cuối “%1$s”.</string>

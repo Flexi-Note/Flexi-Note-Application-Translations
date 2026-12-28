@@ -635,6 +635,10 @@
     <string name="settings_finger_writes_desc">Eén vinger schrijft zoals de pen. Twee vingers verplaatsen de pagina.</string>
     <string name="settings_pressure">Pendruk volgen</string>
     <string name="settings_pressure_desc">Hoe harder je drukt, hoe breder de lijn.</string>
+    <string name="settings_pen_button">Penknop opent het gereedschapsmenu</string>
+    <string name="settings_pen_button_desc">Klik zo vaak op de knop terwijl de pen boven de pagina zweeft. Ingedrukt tijdens het schrijven gumt de knop altijd.</string>
+    <string name="dial_clicks_one">Eén klik</string>
+    <string name="dial_clicks_two">Twee klikken</string>
     <string name="move_pages_title">Naar welke notitie verplaatsen?</string>
     <string name="move_pages_none">Er is geen andere notitie.</string>
     <string name="pages_moved">Verplaatst naar het einde van “%1$s”.</string>

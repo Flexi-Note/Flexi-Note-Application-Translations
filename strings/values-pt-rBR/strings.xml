@@ -646,6 +646,10 @@
     <string name="settings_finger_writes_desc">Um dedo escreve como a caneta. Dois dedos movem a página.</string>
     <string name="settings_pressure">Seguir a pressão da caneta</string>
     <string name="settings_pressure_desc">Quanto mais forte você pressiona, mais larga fica a linha.</string>
+    <string name="settings_pen_button">Botão da caneta abre o menu de ferramentas</string>
+    <string name="settings_pen_button_desc">Clique no botão este número de vezes com a caneta acima da página, sem tocar. Segurado ao escrever, o botão sempre apaga.</string>
+    <string name="dial_clicks_one">Um clique</string>
+    <string name="dial_clicks_two">Dois cliques</string>
     <string name="move_pages_title">Mover para qual nota?</string>
     <string name="move_pages_none">Não há outra nota.</string>
     <string name="pages_moved">Movidas para o fim de “%1$s”.</string>

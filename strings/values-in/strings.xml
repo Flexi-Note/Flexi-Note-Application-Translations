@@ -624,6 +624,10 @@
     <string name="settings_finger_writes_desc">Satu jari menulis seperti pena. Dua jari menggeser halaman.</string>
     <string name="settings_pressure">Ikuti seberapa kuat pena ditekan</string>
     <string name="settings_pressure_desc">Makin kuat ditekan, makin tebal garisnya.</string>
+    <string name="settings_pen_button">Tombol pena membuka menu alat</string>
+    <string name="settings_pen_button_desc">Klik tombol pena sebanyak ini dengan pena melayang di atas halaman. Ditahan saat menulis, tombol selalu menghapus.</string>
+    <string name="dial_clicks_one">Satu klik</string>
+    <string name="dial_clicks_two">Dua klik</string>
     <string name="move_pages_title">Pindahkan ke catatan mana?</string>
     <string name="move_pages_none">Tidak ada catatan lain.</string>
     <string name="pages_moved">Dipindahkan ke akhir “%1$s”.</string>

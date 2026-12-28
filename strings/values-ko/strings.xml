@@ -662,6 +662,10 @@
     <string name="palm_strong_desc">보통보다 펜을 뗀 뒤 더 오래, 더 좁은 터치까지 손바닥으로 봅니다. 손가락 하나로는 페이지를 이동하거나 메뉴를 열지 않고, 두 손가락으로 이동합니다.</string>
     <string name="settings_pressure">필압 반영</string>
     <string name="settings_pressure_desc">세게 누를수록 선이 굵어집니다.</string>
+    <string name="settings_pen_button">펜 버튼으로 도구 메뉴 열기</string>
+    <string name="settings_pen_button_desc">펜을 화면 위에 띄운 채 버튼을 이만큼 클릭하면 도구 메뉴가 뜹니다. 누른 채 쓰면 언제나 지워집니다.</string>
+    <string name="dial_clicks_one">한 번 클릭</string>
+    <string name="dial_clicks_two">두 번 클릭</string>
     <string name="settings_notes_app">기본 노트 앱</string>
     <string name="settings_notes_app_desc">Flexi-Note를 기본으로 두면 S펜 버튼과 잠금 화면 바로가기로 바로 새 노트를 쓰고, 노트 뒤에 보이는 화면을 노트에 담을 수 있습니다.</string>
     <string name="notes_app_other">다른 앱</string>

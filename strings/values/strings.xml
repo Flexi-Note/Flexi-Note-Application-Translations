@@ -309,7 +309,7 @@
     <string name="paste_cut_short">The text was too long. Only the first part was pasted.</string>
     <string name="crop_title">Crop image</string>
     <string name="slot_color_title">Colour</string>
-    <string name="slot_size_title">Width</string>
+    <string name="slot_size_title">Width</string>
     <!-- The hub of the pen's round tool menu while it shows colours or widths: tapping it shows the tools again. -->
     <string name="tool_dial_back">Back to the tools</string>
     <string name="slot_text_size_title">Text size</string>
@@ -697,6 +697,12 @@
     <string name="settings_pressure">Follow how hard the pen is pressed</string>
     <!-- The line under the pressure switch. -->
     <string name="settings_pressure_desc">Pressing harder makes the line wider.</string>
+    <!-- The pen-button row of the writing settings: how many clicks in the air open the tool menu, and the line under it. -->
+    <string name="settings_pen_button">Pen button opens the tool menu</string>
+    <string name="settings_pen_button_desc">Click the button this many times with the pen held above the page. Held while writing, the button always erases.</string>
+    <!-- The two choices. -->
+    <string name="dial_clicks_one">One click</string>
+    <string name="dial_clicks_two">Two clicks</string>
     <!-- The default notes app (Android 14, on devices that have the choice). -->
     <string name="settings_notes_app">Default notes app</string>
     <string name="settings_notes_app_desc">As the default, Flexi-Note opens a new note at once from the stylus button and the lock screen shortcut, and can capture the screen behind the note.</string>

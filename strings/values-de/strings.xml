@@ -635,6 +635,10 @@
     <string name="settings_finger_writes_desc">Ein Finger schreibt wie der Stift. Zwei Finger bewegen die Seite.</string>
     <string name="settings_pressure">Druck des Stifts berücksichtigen</string>
     <string name="settings_pressure_desc">Je fester du drückst, desto breiter wird die Linie.</string>
+    <string name="settings_pen_button">Stiftknopf öffnet das Werkzeugmenü</string>
+    <string name="settings_pen_button_desc">So oft den Knopf drücken, während der Stift über der Seite schwebt. Beim Schreiben gedrückt gehalten radiert der Knopf immer.</string>
+    <string name="dial_clicks_one">Einmal klicken</string>
+    <string name="dial_clicks_two">Zweimal klicken</string>
     <string name="move_pages_title">In welche Notiz verschieben?</string>
     <string name="move_pages_none">Es gibt keine andere Notiz.</string>
     <string name="pages_moved">Ans Ende von „%1$s“ verschoben.</string>
