@@ -778,6 +778,11 @@
     <string name="recording_pause">일시 정지</string>
     <string name="recording_resume">계속</string>
     <string name="recording_stop">녹음 종료</string>
+    <string name="live_channel">녹음 및 타이머</string>
+    <string name="live_recording_paused">녹음 일시 정지됨</string>
+    <string name="live_rec_short">녹음</string>
+    <string name="live_screen_recording">화면 녹화 중</string>
+    <string name="live_screen_paused">화면 녹화 일시 정지됨</string>
     <string name="kind_audio">녹음</string>
     <string name="mic_needed">녹음하려면 마이크 권한을 허용해 주세요.</string>
     <string name="insert_dictate">받아쓰기…</string>

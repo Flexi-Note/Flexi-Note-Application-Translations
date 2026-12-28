@@ -816,6 +816,12 @@
     <string name="recording_pause">Pause</string>
     <string name="recording_resume">Go on</string>
     <string name="recording_stop">Stop</string>
+    <!-- Live updates (section 8): the notifications of a recording, the timer and a screen recording. -->
+    <string name="live_channel">Recording and timer</string>
+    <string name="live_recording_paused">Recording paused</string>
+    <string name="live_rec_short">REC</string>
+    <string name="live_screen_recording">Recording the screen</string>
+    <string name="live_screen_paused">Screen recording paused</string>
     <string name="kind_audio">Recordings</string>
     <string name="mic_needed">To record, allow the microphone.</string>
     <string name="audio_failed">The recording could not be kept.</string>
