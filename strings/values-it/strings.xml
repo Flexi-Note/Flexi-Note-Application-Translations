@@ -370,6 +370,11 @@
     <string name="settings_customize_toolbar_desc">Quali strumenti stanno nella barra e in che ordine.</string>
     <string name="settings_toolbar_rows">Seconda riga della barra degli strumenti</string>
     <string name="settings_toolbar_rows_desc">Colori, spessori e tipi di penna dello strumento in uso su una riga a parte sotto gli strumenti. Disattivata, seguono gli strumenti su una sola riga. Su un lato la barra è comunque una colonna.</string>
+    <string name="settings_toolbar_align">Allineamento della barra degli strumenti</string>
+    <string name="settings_toolbar_align_desc">Dove stanno gli strumenti quando la barra è in alto o in basso. Su un lato è una colonna.</string>
+    <string name="toolbar_align_start">Sinistra</string>
+    <string name="toolbar_align_center">Centro</string>
+    <string name="toolbar_align_end">Destra</string>
     <string name="settings_side_notes">Mostra le note nell\'elenco laterale</string>
     <string name="settings_side_notes_desc">Le note compaiono nella lista a sinistra, sotto le cartelle, non solo nella griglia.</string>
     <string name="settings_diagnostics">Diagnostica</string>

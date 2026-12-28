@@ -364,6 +364,11 @@
     <string name="settings_customize_toolbar_desc">टूलबार पर कौन से टूल किस क्रम में हों।</string>
     <string name="settings_toolbar_rows">टूलबार की दूसरी पंक्ति</string>
     <string name="settings_toolbar_rows_desc">चुने हुए टूल के रंग, मोटाई और पेन के प्रकार टूल के नीचे अपनी अलग पंक्ति में। बंद होने पर वे टूल के साथ एक ही पंक्ति में रहते हैं। किनारे पर रखा टूलबार दोनों हालत में एक स्तंभ है।</string>
+    <string name="settings_toolbar_align">टूलबार संरेखण</string>
+    <string name="settings_toolbar_align_desc">टूलबार ऊपर या नीचे होने पर टूल कहाँ रहें। किनारे पर यह एक कॉलम होता है।</string>
+    <string name="toolbar_align_start">बाएँ</string>
+    <string name="toolbar_align_center">बीच में</string>
+    <string name="toolbar_align_end">दाएँ</string>
     <string name="settings_side_notes">साइड सूची में नोट दिखाएं</string>
     <string name="settings_side_notes_desc">नोट बाईं सूची में फ़ोल्डरों के नीचे भी दिखते हैं, सिर्फ़ ग्रिड में नहीं।</string>
     <string name="settings_diagnostics">डायग्नोस्टिक</string>

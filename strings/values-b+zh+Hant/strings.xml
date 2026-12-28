@@ -358,6 +358,11 @@
     <string name="settings_customize_toolbar_desc">決定工具列上放哪些工具以及順序。</string>
     <string name="settings_toolbar_rows">工具列第二列</string>
     <string name="settings_toolbar_rows_desc">將目前工具的顏色、粗細和筆的種類放在工具下方單獨一列。關閉後與工具同在一列。放在側邊的工具列無論如何都是一欄。</string>
+    <string name="settings_toolbar_align">工具列對齊</string>
+    <string name="settings_toolbar_align_desc">工具列在頂部或底部時工具的位置。放在側邊時為一欄。</string>
+    <string name="toolbar_align_start">靠左</string>
+    <string name="toolbar_align_center">置中</string>
+    <string name="toolbar_align_end">靠右</string>
     <string name="settings_side_notes">在側邊清單顯示筆記</string>
     <string name="settings_side_notes_desc">左側清單中在資料夾下方也顯示筆記。</string>
     <string name="settings_diagnostics">診斷</string>

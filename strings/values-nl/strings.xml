@@ -364,6 +364,11 @@
     <string name="settings_customize_toolbar_desc">Welke gereedschappen op de werkbalk staan, en in welke volgorde.</string>
     <string name="settings_toolbar_rows">Tweede rij van de werkbalk</string>
     <string name="settings_toolbar_rows_desc">De kleuren, diktes en pensoorten van het gereedschap in de hand op een eigen rij onder de gereedschappen. Uit: ze volgen de gereedschappen op één rij. Aan een zijkant is de werkbalk hoe dan ook één kolom.</string>
+    <string name="settings_toolbar_align">Uitlijning van de werkbalk</string>
+    <string name="settings_toolbar_align_desc">Waar de gereedschappen staan als de werkbalk boven of onder ligt. Aan een zijkant is het één kolom.</string>
+    <string name="toolbar_align_start">Links</string>
+    <string name="toolbar_align_center">Midden</string>
+    <string name="toolbar_align_end">Rechts</string>
     <string name="settings_side_notes">Notities tonen in de zijlijst</string>
     <string name="settings_side_notes_desc">Notities staan links in de lijst onder de mappen, niet alleen in het raster.</string>
     <string name="settings_diagnostics">Diagnose</string>

@@ -364,6 +364,11 @@
     <string name="settings_customize_toolbar_desc">Welche Werkzeuge in welcher Reihenfolge auf der Werkzeugleiste liegen.</string>
     <string name="settings_toolbar_rows">Zweite Zeile der Werkzeugleiste</string>
     <string name="settings_toolbar_rows_desc">Farben, Breiten und Stiftarten des Werkzeugs in der Hand in einer eigenen Zeile unter den Werkzeugen. Aus: sie folgen den Werkzeugen in einer Zeile. An einer Seite ist die Leiste so oder so eine Spalte.</string>
+    <string name="settings_toolbar_align">Ausrichtung der Symbolleiste</string>
+    <string name="settings_toolbar_align_desc">Wo die Werkzeuge liegen, wenn die Symbolleiste oben oder unten ist. An einer Seite ist sie eine Spalte.</string>
+    <string name="toolbar_align_start">Links</string>
+    <string name="toolbar_align_center">Mitte</string>
+    <string name="toolbar_align_end">Rechts</string>
     <string name="settings_side_notes">Notizen in der Seitenleiste anzeigen</string>
     <string name="settings_side_notes_desc">Notizen stehen links in der Liste unter den Ordnern, nicht nur im Raster.</string>
     <string name="settings_diagnostics">Diagnose</string>

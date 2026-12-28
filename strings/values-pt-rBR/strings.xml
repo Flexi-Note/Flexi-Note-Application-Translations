@@ -370,6 +370,11 @@
     <string name="settings_customize_toolbar_desc">Quais ferramentas ficam na barra e em que ordem.</string>
     <string name="settings_toolbar_rows">Segunda linha da barra de ferramentas</string>
     <string name="settings_toolbar_rows_desc">As cores, espessuras e tipos de caneta da ferramenta em uso em uma linha própria abaixo das ferramentas. Desligado, seguem as ferramentas em uma só linha. Na lateral a barra é uma coluna de qualquer modo.</string>
+    <string name="settings_toolbar_align">Alinhamento da barra de ferramentas</string>
+    <string name="settings_toolbar_align_desc">Onde as ferramentas ficam quando a barra está em cima ou embaixo. Na lateral, ela é uma coluna.</string>
+    <string name="toolbar_align_start">Esquerda</string>
+    <string name="toolbar_align_center">Centro</string>
+    <string name="toolbar_align_end">Direita</string>
     <string name="settings_side_notes">Mostrar notas na lista lateral</string>
     <string name="settings_side_notes_desc">As notas aparecem na lista à esquerda, abaixo das pastas, não só na grade.</string>
     <string name="settings_diagnostics">Diagnóstico</string>

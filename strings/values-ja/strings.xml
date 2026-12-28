@@ -358,6 +358,11 @@
     <string name="settings_customize_toolbar_desc">ツールバーに置くツールとその順序を決めます。</string>
     <string name="settings_toolbar_rows">ツールバーの2段目</string>
     <string name="settings_toolbar_rows_desc">使用中のツールの色・太さ・ペンの種類をツールの下の別の段に置きます。オフにすると同じ段に続きます。横に置いたツールバーはどちらでも一列です。</string>
+    <string name="settings_toolbar_align">ツールバーの配置</string>
+    <string name="settings_toolbar_align_desc">ツールバーが上または下にあるときのツールの位置です。横に置いた場合は1列になります。</string>
+    <string name="toolbar_align_start">左</string>
+    <string name="toolbar_align_center">中央</string>
+    <string name="toolbar_align_end">右</string>
     <string name="settings_side_notes">サイドリストにノートも表示</string>
     <string name="settings_side_notes_desc">左の一覧に、フォルダーの下にノートも表示します。</string>
     <string name="settings_diagnostics">診断</string>

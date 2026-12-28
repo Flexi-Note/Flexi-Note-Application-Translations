@@ -370,6 +370,11 @@
     <string name="settings_customize_toolbar_desc">Qué herramientas están en la barra y en qué orden.</string>
     <string name="settings_toolbar_rows">Segunda fila de la barra de herramientas</string>
     <string name="settings_toolbar_rows_desc">Los colores, grosores y tipos de pluma de la herramienta en uso en una fila propia bajo las herramientas. Desactivado, siguen a las herramientas en una sola fila. En un lateral la barra es una columna en ambos casos.</string>
+    <string name="settings_toolbar_align">Alineación de la barra de herramientas</string>
+    <string name="settings_toolbar_align_desc">Dónde se sitúan las herramientas cuando la barra está arriba o abajo. En un lado es una columna.</string>
+    <string name="toolbar_align_start">Izquierda</string>
+    <string name="toolbar_align_center">Centro</string>
+    <string name="toolbar_align_end">Derecha</string>
     <string name="settings_side_notes">Mostrar notas en la lista lateral</string>
     <string name="settings_side_notes_desc">Las notas aparecen en la lista de la izquierda, bajo las carpetas, no solo en la cuadrícula.</string>
     <string name="settings_diagnostics">Diagnóstico</string>

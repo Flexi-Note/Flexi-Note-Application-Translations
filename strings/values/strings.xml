@@ -391,6 +391,11 @@
     <string name="settings_customize_toolbar_desc">Which tools are on the toolbar, and in what order.</string>
     <string name="settings_toolbar_rows">Second toolbar row</string>
     <string name="settings_toolbar_rows_desc">The colours, widths and pen kinds of the tool in hand on a row of their own under the tools. Off, they follow the tools on one row. Along a side the toolbar is one column either way.</string>
+    <string name="settings_toolbar_align">Toolbar alignment</string>
+    <string name="settings_toolbar_align_desc">Where the tools sit when the toolbar is along the top or the bottom. Along a side it is one column.</string>
+    <string name="toolbar_align_start">Left</string>
+    <string name="toolbar_align_center">Centre</string>
+    <string name="toolbar_align_end">Right</string>
     <string name="settings_side_notes">Show notes in the side list</string>
     <!-- The line under the switch for notes in the side list. -->
     <string name="settings_side_notes_desc">Notes are listed on the left under the folders, not only in the grid.</string>

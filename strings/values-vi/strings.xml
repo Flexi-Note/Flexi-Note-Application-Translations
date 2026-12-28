@@ -358,6 +358,11 @@
     <string name="settings_customize_toolbar_desc">Những công cụ nào nằm trên thanh công cụ và theo thứ tự nào.</string>
     <string name="settings_toolbar_rows">Hàng thứ hai của thanh công cụ</string>
     <string name="settings_toolbar_rows_desc">Màu, độ dày và loại bút của công cụ đang dùng nằm ở một hàng riêng bên dưới các công cụ. Tắt thì chúng nối tiếp các công cụ trên một hàng. Thanh công cụ đặt bên cạnh luôn là một cột.</string>
+    <string name="settings_toolbar_align">Căn chỉnh thanh công cụ</string>
+    <string name="settings_toolbar_align_desc">Vị trí các công cụ khi thanh công cụ ở trên hoặc dưới. Khi ở bên cạnh, thanh công cụ là một cột.</string>
+    <string name="toolbar_align_start">Trái</string>
+    <string name="toolbar_align_center">Giữa</string>
+    <string name="toolbar_align_end">Phải</string>
     <string name="settings_side_notes">Hiện ghi chú trong danh sách bên</string>
     <string name="settings_side_notes_desc">Ghi chú hiện trong danh sách bên trái dưới các thư mục, không chỉ trong lưới.</string>
     <string name="settings_diagnostics">Chẩn đoán</string>
