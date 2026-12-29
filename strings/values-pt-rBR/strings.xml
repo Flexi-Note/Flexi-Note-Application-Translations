@@ -15,7 +15,7 @@
     <string name="action_add_page">Adicionar página</string>
     <string name="action_add_page_other">Adicionar outro tipo de página</string>
     <string name="action_back_to_library">Voltar à biblioteca</string>
-    <string name="save_failed">Não foi possível salvar suas últimas alterações. Verifique se o dispositivo tem espaço livre.</string>
+    <string name="save_failed">Não foi possível salvar. Verifique o espaço livre do aparelho.</string>
 
     <string name="action_cancel">Cancelar</string>
     <string name="action_close">Fechar</string>
@@ -360,23 +360,23 @@
     <string name="settings_library_root">Layout da biblioteca</string>
     <string name="settings_show_dates">Mostrar datas na biblioteca</string>
     <string name="settings_show_dates_desc">Abaixo do nome de cada nota, quando ela foi alterada pela última vez.</string>
-    <string name="settings_full_screen_desc">Enquanto uma nota está aberta, o relógio e os botões nas bordas da tela ficam escondidos. Deslizar da borda os traz por um momento.</string>
+    <string name="settings_full_screen_desc">Oculta a barra de status e a barra de navegação enquanto uma nota está aberta. Deslize da borda para mostrá-las.</string>
     <string name="settings_back_goes">Voltar em uma nota</string>
     <string name="back_goes_close_library">Fecha a aba e mostra a biblioteca</string>
     <string name="back_goes_close_previous">Fecha a aba e mostra a aba vista antes</string>
     <string name="back_goes_keep_library">Mantém a aba aberta e mostra a biblioteca</string>
     <string name="settings_kept_tabs">Abas de notas mantidas prontas</string>
-    <string name="settings_kept_tabs_desc">Abas que não estão à vista mantêm a nota carregada, então trocar para elas é imediato. Mais abas usam mais memória.</string>
+    <string name="settings_kept_tabs_desc">As abas ocultas continuam carregadas, então a troca é imediata. Mais abas usam mais memória.</string>
     <string name="settings_customize_toolbar_desc">Quais ferramentas ficam na barra e em que ordem.</string>
     <string name="settings_toolbar_rows">Segunda linha da barra de ferramentas</string>
-    <string name="settings_toolbar_rows_desc">As cores, espessuras e tipos de caneta da ferramenta em uso em uma linha própria abaixo das ferramentas. Desligado, seguem as ferramentas em uma só linha. Na lateral a barra é uma coluna de qualquer modo.</string>
+    <string name="settings_toolbar_rows_desc">Cores, espessuras e tipos de caneta em uma linha própria abaixo das ferramentas. Desligado, tudo fica em uma só linha. Não vale para a barra na lateral.</string>
     <string name="settings_toolbar_align">Alinhamento da barra de ferramentas</string>
-    <string name="settings_toolbar_align_desc">Onde as ferramentas ficam quando a barra está em cima ou embaixo. Na lateral, ela é uma coluna.</string>
+    <string name="settings_toolbar_align_desc">Onde as ferramentas ficam quando a barra está em cima ou embaixo.</string>
     <string name="toolbar_align_start">Esquerda</string>
     <string name="toolbar_align_center">Centro</string>
     <string name="toolbar_align_end">Direita</string>
     <string name="settings_side_notes">Mostrar notas na lista lateral</string>
-    <string name="settings_side_notes_desc">As notas aparecem na lista à esquerda, abaixo das pastas, não só na grade.</string>
+    <string name="settings_side_notes_desc">Mostra as notas também abaixo das pastas na barra lateral.</string>
     <string name="settings_diagnostics">Diagnóstico</string>
     <string name="diagnostics_export">Exportar registros e amostras de escrita</string>
     <string name="diagnostics_export_failed">Não foi possível exportar os registros.</string>
@@ -391,7 +391,7 @@
     <string name="backup_saved">Backup salvo.</string>
     <string name="backup_failed">Não foi possível salvar o backup.</string>
     <string name="restore_done">Notas restauradas: %1$d</string>
-    <string name="restore_none">Nada para restaurar: todas as notas do backup já estão aqui.</string>
+    <string name="restore_none">Nada para restaurar. Todas as notas do backup já estão aqui.</string>
     <string name="restore_not_backup">Esse arquivo não é um backup do Flexi-Note.</string>
     <string name="restore_failed">Não foi possível ler o backup.</string>
     <string name="settings_about">Sobre</string>
@@ -420,7 +420,7 @@
     <string name="ai_grading_history_of">Histórico de correções: %1$s</string>
     <string name="ai_grading_history_empty">Nenhuma resolução desta nota foi corrigida ainda.</string>
     <string name="ai_empty_title">Entregue uma parte da sua nota à IA</string>
-    <string name="ai_empty_text">Circule algo com o laço e toque em IA, ou digite uma pergunta abaixo. A página em exibição vai junto, a menos que você a tire.</string>
+    <string name="ai_empty_text">Circule algo com o laço e toque em IA, ou digite uma pergunta abaixo. A página em exibição também é enviada, a menos que você a tire.</string>
     <string name="ai_input_hint">Pergunte qualquer coisa</string>
     <string name="ai_send">Enviar</string>
     <string name="ai_stop">Parar</string>
@@ -478,7 +478,7 @@
     <string name="quick_insert">Inserir o resultado na nota</string>
     <string name="ai_apply_now">Aplicar edições da IA na hora</string>
     <string name="ai_use_web">Permitir que a IA use a web</string>
-    <string name="ai_use_web_note">Ela pode pesquisar informações e trazer imagens, vídeos e sons para a nota. O que ela pesquisa é enviado à empresa da IA e ao Wikimedia Commons.</string>
+    <string name="ai_use_web_note">Pesquisa informações e adiciona imagens, vídeos e sons à nota. Os termos de pesquisa são enviados à empresa da IA e ao Wikimedia Commons.</string>
     <string name="scope_region">%1$s, parte da página %2$d</string>
     <string name="scope_page">%1$s, página %2$d</string>
     <string name="scope_current_page">Página em exibição</string>
@@ -510,8 +510,8 @@
     <string name="quick_reset_text">Os pedidos rápidos que você criou são excluídos e os dois originais voltam.</string>
     <string name="quick_none">Nenhum pedido rápido.</string>
     <string name="ai_consent_title">Antes do primeiro pedido</string>
-    <string name="ai_consent_text">As partes das suas notas que você entrega são transformadas em imagens e enviadas para %1$s com a chave que você inseriu. O nome da nota, o número da página e o que você digita vão junto. Nada mais das suas notas é enviado. O que %1$s faz com esses dados segue os termos dessa empresa.</string>
-    <string name="ai_consent_text_provided">As partes das suas notas que você entrega são transformadas em imagens e enviadas para %1$s pelo servidor do Flexi-Note, que não guarda nada disso. O nome da nota, o número da página e o que você digita vão junto. Nada mais das suas notas é enviado. O que %1$s faz com esses dados segue os termos dessa empresa.</string>
+    <string name="ai_consent_text">As partes da nota que você envia são convertidas em imagens e enviadas para %1$s com a sua chave. O nome da nota, o número da página e o seu texto vão junto; nada mais é enviado. %1$s os trata conforme os próprios termos.</string>
+    <string name="ai_consent_text_provided">As partes da nota que você envia são convertidas em imagens e enviadas para %1$s pelo servidor do Flexi-Note, que não guarda nada. O nome da nota, o número da página e o seu texto vão junto; nada mais é enviado. %1$s os trata conforme os próprios termos.</string>
     <string name="ai_consent_agree">Concordar e enviar</string>
     <string name="grading_wait_solution">Circule a resolução na nota com o laço, depois toque em IA e em “Usar como resolução a corrigir”.</string>
     <string name="grading_wait_problem">Circule o problema com o laço, depois toque em IA e em “Adicionar como problema”. Ele pode estar em outra guia ou janela.</string>
@@ -546,6 +546,8 @@
     <string name="ai_opens_tab">Em uma nova guia</string>
     <string name="ai_method_own_key">Minha chave de API</string>
     <string name="ai_method_provided">Fornecida pelo Flexi-Note</string>
+    <string name="ai_method_on_device_note">Funciona off-line, sem chave nem plano. Lê só o texto digitado, não as imagens da nota. Pode criar, encontrar e abrir notas e adicionar texto a elas.</string>
+    <string name="ai_ondevice_limited">A IA no aparelho responde só em texto. Correção e pedidos com imagens precisam de uma IA conectada com chave ou plano.</string>
     <string name="ai_method_soon">Ainda não disponível</string>
     <string name="ai_method_ai_plan">Só no plano AI</string>
     <string name="ai_no_tokens">Não restam tokens de IA.</string>
@@ -554,7 +556,7 @@
     <string name="ai_unavailable">Esta IA não está disponível pelo Flexi-Note no momento. Escolha outra empresa ou tente de novo mais tarde.</string>
     <string name="ai_overloaded">Os servidores da empresa de IA estão sobrecarregados agora. Tente de novo em instantes.</string>
     <string name="plan_title">Planos</string>
-    <string name="plan_intro">Até %1$d notas são gratuitas. Notas ilimitadas, sincronização e a IA começam no Plus; o plano AI inclui tokens de IA.</string>
+    <string name="plan_intro">Até %1$d notas são gratuitas. O Plus adiciona notas ilimitadas, sincronização e a IA; o plano AI inclui tokens de IA.</string>
     <string name="plan_free">Free</string>
     <string name="plan_plus">Plus</string>
     <string name="plan_ai">AI</string>
@@ -566,7 +568,7 @@
     <string name="plan_current">Plano atual</string>
     <string name="plan_view">Ver planos</string>
     <string name="plan_change">Mudar de plano</string>
-    <string name="plan_change_terms">Ao subir de plano, o tempo restante do plano atual é creditado na hora. Ao descer, a mudança vale quando o período atual terminar.</string>
+    <string name="plan_change_terms">Subir de plano credita na hora o tempo restante do plano atual. Descer de plano vale no fim do período atual.</string>
     <string name="sync_needs_plus">A sincronização começa no plano Plus.</string>
     <string name="notes_full_title">O plano Free comporta até %1$d notas</string>
     <string name="notes_full_message">Mova uma nota para a lixeira ou suba para o plano Plus para criar outra.</string>
@@ -602,7 +604,7 @@
     <string name="tokens_left_until">%1$s restantes · assinatura válida até %2$s</string>
     <string name="tokens_unknown">Não foi possível verificar.</string>
     <string name="tokens_buy">Comprar %1$s tokens</string>
-    <string name="tokens_refund">Tokens comprados não são reembolsados depois que você começa a usá-los. Uma compra não usada pode ser reembolsada em até 7 dias.</string>
+    <string name="tokens_refund">Tokens usados não podem ser reembolsados. Compras não usadas podem ser reembolsadas em até 7 dias.</string>
     <string name="ai_pass">Senha de teste</string>
     <string name="ai_pass_kept">A senha está guardada neste dispositivo.</string>
     <string name="ai_pass_clear">Remover senha</string>
@@ -654,15 +656,17 @@
     <string name="action_note_info">Informações da nota</string>
     <string name="action_writing_settings">Configurações de escrita</string>
     <string name="settings_finger_writes">Escrever com o dedo também</string>
-    <string name="settings_finger_writes_desc">Um dedo escreve como a caneta. Dois dedos movem a página.</string>
+    <string name="settings_finger_writes_desc">Um dedo escreve; dois dedos movem a página.</string>
+    <string name="palm_standard_desc">Ignora toques enquanto a caneta está perto da página e logo depois que ela levanta, e qualquer toque do tamanho da palma da mão.</string>
+    <string name="palm_strong_desc">Como o Padrão, mas por mais tempo depois que a caneta levanta e para toques mais finos. Um dedo não faz nada; dois dedos movem a página.</string>
     <string name="settings_pressure">Seguir a pressão da caneta</string>
     <string name="settings_pressure_desc">Quanto mais forte você pressiona, mais larga fica a linha.</string>
     <string name="settings_pen_button">Botão da caneta abre o menu de ferramentas</string>
-    <string name="settings_pen_button_desc">Clique no botão este número de vezes com a caneta acima da página, sem tocar. Segurado ao escrever, o botão sempre apaga.</string>
+    <string name="settings_pen_button_desc">Clique no botão este número de vezes com a caneta no ar. Segurado ao escrever, ele sempre apaga.</string>
     <string name="settings_hand_languages">Idiomas da escrita à mão</string>
-    <string name="settings_hand_languages_desc">Em quais idiomas a escrita à mão é lida, para a busca e para a conversão em texto. Cada modelo tem cerca de 20 MB e é baixado uma vez; a leitura fica no aparelho.</string>
+    <string name="settings_hand_languages_desc">Idiomas para busca e conversão da escrita à mão. Cada modelo tem cerca de 20 MB, é baixado uma vez e roda no aparelho.</string>
     <string name="settings_read_candidates">Outras leituras após converter</string>
-    <string name="settings_read_candidates_desc">Depois que a escrita à mão vira uma caixa de texto, uma barra mostra, como um teclado, as outras formas de ler cada linha, para corrigir um erro com um toque. O que você escolher é usado desde o início na próxima vez.</string>
+    <string name="settings_read_candidates_desc">Depois de converter, as outras leituras possíveis de cada linha aparecem em uma barra. Toque em uma para corrigir um erro; sua escolha é lembrada.</string>
     <string name="read_line_previous">Linha anterior</string>
     <string name="read_line_next">Próxima linha</string>
     <string name="hand_model_ready">Baixado</string>
@@ -670,12 +674,13 @@
     <string name="dial_clicks_one">Um clique</string>
     <string name="dial_clicks_two">Dois cliques</string>
     <string name="settings_custom_cursor">Cursor personalizado</string>
-    <string name="settings_custom_cursor_desc">Com a caneta acima da página, sem tocar, um anel da largura do traço mostra onde ela vai pousar, no lugar do ponteiro do sistema.</string>
+    <string name="settings_custom_cursor_desc">Um anel da largura do pincel mostra onde a caneta, sem tocar, vai pousar, no lugar do ponteiro do sistema.</string>
     <string name="zoom_lock">Bloquear o zoom</string>
     <string name="zoom_unlock">Desbloquear o zoom</string>
     <string name="action_zoom_in">Ampliar</string>
     <string name="action_zoom_out">Reduzir</string>
     <string name="action_zoom_reset">Tamanho real</string>
+    <string name="settings_notes_app_desc">Abre uma nova nota pelo botão da S Pen e pela tela de bloqueio, e pode capturar a tela atrás dela.</string>
     <string name="move_pages_title">Mover para qual nota?</string>
     <string name="move_pages_none">Não há outra nota.</string>
     <string name="pages_moved">Movidas para o fim de “%1$s”.</string>
@@ -759,7 +764,7 @@
     <string name="sync_connect_failed">Não foi possível conectar</string>
     <string name="sync_copy_name">%s (cópia deste dispositivo)</string>
     <string name="sync_conflicts_title">Alteradas dos dois lados</string>
-    <string name="sync_conflicts_hint">Estas notas foram alteradas neste dispositivo e em outro antes de sincronizar. Mantenha uma ou mescle as duas em uma só nota: o que só um lado tem fica, o que os dois têm fica uma vez. O que não fica vai para a lixeira, onde permanece por 30 dias.</string>
+    <string name="sync_conflicts_hint">Estas notas foram alteradas em dois dispositivos antes de sincronizar. Mantenha uma ou mescle as duas: o que só uma tem fica, o que as duas têm fica uma vez. O resto vai para a lixeira por 30 dias.</string>
     <string name="sync_conflicts_choose">Escolher qual manter</string>
     <string name="sync_conflict_here">Este dispositivo</string>
     <string name="sync_conflict_drive">Do drive</string>
@@ -786,10 +791,10 @@
     <string name="graph_parameters">Parâmetros</string>
     <string name="graph_parameters_hint">Uma letra diferente de x e y, como a ou k, é um número com controle deslizante.</string>
     <string name="template_add">Adicionar modelo</string>
-    <string name="template_not_readable">Esse arquivo não é um modelo. É preciso um PDF ou um arquivo JSON de modelos.</string>
+    <string name="template_not_readable">Não é um arquivo de modelo. Escolha um PDF ou um arquivo JSON de modelo.</string>
     <string name="template_missing">O arquivo deste modelo sumiu.</string>
     <string name="settings_templates">Meus modelos de papel</string>
-    <string name="templates_none">Nenhum ainda. Um PDF ou um arquivo JSON de modelos vira um.</string>
+    <string name="templates_none">Nenhum modelo ainda. Adicione um PDF ou um arquivo JSON de modelo.</string>
     <string name="template_delete_title">Excluir este modelo?</string>
     <string name="template_delete_desc">As páginas feitas com ele ficam como estão.</string>
     <string name="template_pdf_sheet">Folha PDF</string>
@@ -825,7 +830,7 @@
     <string name="screen_record_start">Começar</string>
     <string name="screen_record_stop">Parar a gravação</string>
     <string name="screen_record_running">Gravando a tela</string>
-    <string name="screen_record_hint">O que está na página e o que você escreve entram; menus, caixas de diálogo e este cartão, não. A gravação termina quando o app vai para segundo plano.</string>
+    <string name="screen_record_hint">Grava a página e o que você escreve, não menus, caixas de diálogo ou este cartão. A gravação para quando o app vai para segundo plano.</string>
     <string name="screen_record_saved_title">Gravação salva</string>
     <string name="screen_record_saved_text">“%1$s” está em Movies/Flexi-Note, com os vídeos do aparelho.</string>
     <string name="screen_record_share">Compartilhar</string>
@@ -837,7 +842,7 @@
     <string name="screen_share_no_way">Este aparelho não tem configurações de tela sem fio para abrir.</string>
     <string name="screen_share_onto">Mostrado em</string>
     <string name="screen_share_area">O que é mostrado</string>
-    <string name="screen_share_hint">A outra tela mostra só a nota: sem notificações, outros apps, menus ou caixas de diálogo. Antes de o compartilhamento começar e depois de terminar, ela mostra o aparelho inteiro, como sempre.</string>
+    <string name="screen_share_hint">A outra tela mostra só a nota, sem notificações, outros apps, menus ou caixas de diálogo. Antes e depois do compartilhamento, ela mostra o aparelho inteiro.</string>
     <string name="screen_share_running">Compartilhando a tela</string>
     <string name="screen_share_held">Compartilhamento em pausa</string>
     <string name="screen_share_hold">Congelar a imagem</string>
@@ -874,7 +879,7 @@
     <string name="tour_ai_text">Conecte a IA em Configurações: com a sua própria chave de API ou com os tokens do plano AI. Depois, pergunte sobre uma página ou peça para conferir a sua solução.</string>
     <string name="tour_note_title">Tour pelo Flexi-Note</string>
     <string name="about_tour_note">Criar a nota do tour</string>
-    <string name="about_tour_note_desc">Uma nota que mostra cada recurso, para escrever e experimentar</string>
+    <string name="about_tour_note_desc">Uma nota que mostra cada recurso. Escreva nela à vontade.</string>
     <string name="tour_note_welcome">Esta nota mostra o que o Flexi-Note faz, um recurso por página, com o próprio recurso na página: escreva nela, mova coisas, apague. Nada aqui é precioso. Jogue fora quando terminar; Configurações > Sobre cria de novo.</string>
     <string name="tour_note_write">A barra de ferramentas tem uma caneta-tinteiro cujo traço segue a pressão, uma esferográfica de espessura única, canetas tracejada e pontilhada, e um marca-texto que fica sob a escrita. Toque de novo na ferramenta em uso para abrir as configurações dela; segure uma cor ou espessura para mudar. A borracha tira traços inteiros ou partes, e rabiscar sobre a escrita também apaga. Apoie a palma na tela: só a caneta escreve. Experimente nas linhas abaixo.</string>
     <string name="tour_note_shape">A ferramenta de formas desenha linhas, setas, retângulos, círculos, triângulos e losangos. Ou desenhe qualquer linha e segure a caneta parada no fim: ela vira uma forma certinha, na cor e espessura da caneta; mova a caneta antes de levantar para ajustar o tamanho. A régua traça linhas retas pela borda. Experimente na estrela desenhada à mão abaixo.</string>
@@ -908,4 +913,6 @@
     <string name="tour_note_ai">Conecte a IA em Configurações, com a sua chave de API ou com os tokens do plano de IA. Depois pergunte sobre uma página, peça para conferir uma solução passo a passo ou deixe que a resposta seja escrita na nota. O que a IA escreve fica marcado, para ser encontrado e retirado de novo. A escrita à mão é lida como está: rabisque uma pergunta e pergunte.</string>
     <string name="tour_note_sync_title">Sincronização, backup e outros apps</string>
     <string name="tour_note_sync">Conecte o Google Drive em Configurações para levar as notas entre aparelhos, ou guarde um arquivo de backup de tudo. Importe PDFs, arquivos do Samsung Notes e cadernos do Noteshelf com a escrita à mão; de outros apps, importe um PDF. Exporte uma nota como PDF ou como imagens para compartilhar. O tour termina aqui. Esta nota é sua, para guardar ou jogar fora.</string>
+    <string name="ondevice_ready">Pronto. Resume, corrige e reescreve o texto selecionado neste aparelho, off-line.</string>
+    <string name="meaning_ready">Também encontra notas que dizem o mesmo com outras palavras. %1$d páginas indexadas.</string>
 </resources>

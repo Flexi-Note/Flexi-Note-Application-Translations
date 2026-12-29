@@ -15,7 +15,7 @@
     <string name="action_add_page">Добавить страницу</string>
     <string name="action_add_page_other">Добавить страницу другого вида</string>
     <string name="action_back_to_library">Назад в библиотеку</string>
-    <string name="save_failed">Не удалось сохранить последние изменения. Проверьте, есть ли на устройстве свободное место.</string>
+    <string name="save_failed">Не удалось сохранить. Проверьте свободное место на устройстве.</string>
 
     <string name="action_cancel">Отмена</string>
     <string name="action_close">Закрыть</string>
@@ -366,23 +366,23 @@
     <string name="settings_library_root">Вид библиотеки</string>
     <string name="settings_show_dates">Показывать даты в библиотеке</string>
     <string name="settings_show_dates_desc">Под именем каждой заметки — когда её меняли в последний раз.</string>
-    <string name="settings_full_screen_desc">Пока заметка открыта, часы и кнопки у краёв экрана скрыты. Свайп от края ненадолго возвращает их.</string>
+    <string name="settings_full_screen_desc">Скрывает строку состояния и панель навигации, пока заметка открыта. Проведите от края, чтобы показать их.</string>
     <string name="settings_back_goes">Назад в заметке</string>
     <string name="back_goes_close_library">Закрывает вкладку и показывает библиотеку</string>
     <string name="back_goes_close_previous">Закрывает вкладку и показывает вкладку, открытую до неё</string>
     <string name="back_goes_keep_library">Оставляет вкладку открытой и показывает библиотеку</string>
     <string name="settings_kept_tabs">Вкладки заметок наготове</string>
-    <string name="settings_kept_tabs_desc">Скрытые вкладки держат заметку загруженной, поэтому переход к ним мгновенный. Чем больше вкладок, тем больше памяти.</string>
+    <string name="settings_kept_tabs_desc">Скрытые вкладки остаются загруженными, поэтому переключение мгновенное. Чем больше вкладок, тем больше памяти.</string>
     <string name="settings_customize_toolbar_desc">Какие инструменты лежат на панели и в каком порядке.</string>
     <string name="settings_toolbar_rows">Вторая строка панели инструментов</string>
-    <string name="settings_toolbar_rows_desc">Цвета, толщины и виды пера текущего инструмента в отдельной строке под инструментами. Выключено: они идут за инструментами в одной строке. Сбоку панель в любом случае один столбец.</string>
+    <string name="settings_toolbar_rows_desc">Цвета, толщины и виды пера в отдельной строке под инструментами. Выключено: всё в одной строке. Не действует для панели сбоку.</string>
     <string name="settings_toolbar_align">Выравнивание панели инструментов</string>
-    <string name="settings_toolbar_align_desc">Где лежат инструменты, когда панель сверху или снизу. Сбоку панель — один столбец.</string>
+    <string name="settings_toolbar_align_desc">Где расположены инструменты на панели сверху или снизу.</string>
     <string name="toolbar_align_start">Слева</string>
     <string name="toolbar_align_center">По центру</string>
     <string name="toolbar_align_end">Справа</string>
     <string name="settings_side_notes">Показывать заметки в боковом списке</string>
-    <string name="settings_side_notes_desc">Заметки видны в списке слева под папками, а не только в сетке.</string>
+    <string name="settings_side_notes_desc">Показывает заметки и под папками на боковой панели.</string>
     <string name="settings_diagnostics">Диагностика</string>
     <string name="diagnostics_export">Экспорт журналов и образцов почерка</string>
     <string name="diagnostics_export_failed">Не удалось экспортировать журналы.</string>
@@ -397,7 +397,7 @@
     <string name="backup_saved">Резервная копия сохранена.</string>
     <string name="backup_failed">Не удалось сохранить резервную копию.</string>
     <string name="restore_done">Восстановлено заметок: %1$d</string>
-    <string name="restore_none">Восстанавливать нечего: все заметки из резервной копии уже здесь.</string>
+    <string name="restore_none">Восстанавливать нечего. Все заметки из резервной копии уже здесь.</string>
     <string name="restore_not_backup">Этот файл не является резервной копией Flexi-Note.</string>
     <string name="restore_failed">Не удалось прочитать резервную копию.</string>
     <string name="settings_about">О приложении</string>
@@ -426,7 +426,7 @@
     <string name="ai_grading_history_of">История проверок: %1$s</string>
     <string name="ai_grading_history_empty">В этой заметке ещё не проверено ни одно решение.</string>
     <string name="ai_empty_title">Передайте часть заметки AI</string>
-    <string name="ai_empty_text">Обведите что-нибудь лассо и нажмите AI или введите вопрос ниже. Страница на экране отправляется вместе с запросом, если вы её не уберёте.</string>
+    <string name="ai_empty_text">Обведите что-нибудь лассо и нажмите AI или введите вопрос ниже. Страница на экране тоже отправляется, если вы её не уберёте.</string>
     <string name="ai_input_hint">Спросите о чём угодно</string>
     <string name="ai_send">Отправить</string>
     <string name="ai_stop">Остановить</string>
@@ -484,7 +484,7 @@
     <string name="quick_insert">Вставлять результат в заметку</string>
     <string name="ai_apply_now">Применять правки AI сразу</string>
     <string name="ai_use_web">Разрешить AI пользоваться интернетом</string>
-    <string name="ai_use_web_note">AI может искать сведения и добавлять в заметку изображения, видео и звуки. То, что он ищет, отправляется компании AI и на Викисклад.</string>
+    <string name="ai_use_web_note">Ищет сведения и добавляет в заметку изображения, видео и звуки. Поисковые запросы отправляются компании AI и в Wikimedia Commons.</string>
     <string name="scope_region">%1$s, часть страницы %2$d</string>
     <string name="scope_page">%1$s, страница %2$d</string>
     <string name="scope_current_page">Страница на экране</string>
@@ -516,8 +516,8 @@
     <string name="quick_reset_text">Созданные вами быстрые запросы будут удалены, а исходные два вернутся.</string>
     <string name="quick_none">Быстрых запросов нет.</string>
     <string name="ai_consent_title">Перед первым запросом</string>
-    <string name="ai_consent_text">Части заметок, которые вы передаёте, превращаются в изображения и отправляются в %1$s с введённым вами ключом. Вместе с ними отправляются название заметки, номер страницы и то, что вы вводите. Больше ничего из ваших заметок не отправляется. Как %1$s обращается с ними, определяют его собственные условия.</string>
-    <string name="ai_consent_text_provided">Части заметок, которые вы передаёте, превращаются в изображения и отправляются в %1$s через сервер Flexi-Note, который ничего из этого не хранит. Вместе с ними отправляются название заметки, номер страницы и то, что вы вводите. Больше ничего из ваших заметок не отправляется. Как %1$s обращается с ними, определяют его собственные условия.</string>
+    <string name="ai_consent_text">Отправляемые части заметки превращаются в изображения и передаются в %1$s с вашим ключом. Вместе с ними идут название заметки, номер страницы и ваш текст; больше ничего не отправляется. %1$s обрабатывает их по своим условиям.</string>
+    <string name="ai_consent_text_provided">Отправляемые части заметки превращаются в изображения и передаются в %1$s через сервер Flexi-Note, который ничего не хранит. Вместе с ними идут название заметки, номер страницы и ваш текст; больше ничего не отправляется. %1$s обрабатывает их по своим условиям.</string>
     <string name="ai_consent_agree">Согласиться и отправить</string>
     <string name="grading_wait_solution">Обведите решение в заметке лассо, затем нажмите AI и «Проверить как решение».</string>
     <string name="grading_wait_problem">Обведите задачу лассо, затем нажмите AI и «Добавить как задачу». Она может быть в другой вкладке или окне.</string>
@@ -552,6 +552,8 @@
     <string name="ai_opens_tab">В новой вкладке</string>
     <string name="ai_method_own_key">Мой ключ API</string>
     <string name="ai_method_provided">Предоставляет Flexi-Note</string>
+    <string name="ai_method_on_device_note">Работает офлайн, без ключа и тарифа. Читает только введённый текст, а не изображения в заметке. Может создавать, находить и открывать заметки и добавлять в них текст.</string>
+    <string name="ai_ondevice_limited">AI на устройстве отвечает только текстом. Для проверки решений и запросов с изображениями нужен AI, подключённый с ключом или тарифом.</string>
     <string name="ai_method_soon">Пока недоступно</string>
     <string name="ai_method_ai_plan">Только с тарифом AI</string>
     <string name="ai_no_tokens">AI-токены закончились.</string>
@@ -560,7 +562,7 @@
     <string name="ai_unavailable">Этот AI сейчас недоступен через Flexi-Note. Выберите другую компанию или повторите попытку позже.</string>
     <string name="ai_overloaded">Серверы компании ИИ сейчас перегружены. Попробуйте ещё раз через минуту.</string>
     <string name="plan_title">Тарифы</string>
-    <string name="plan_intro">До %1$d заметок бесплатно. Безлимитные заметки, синхронизация и AI начинаются с Plus; тариф AI включает AI-токены.</string>
+    <string name="plan_intro">До %1$d заметок бесплатно. Plus добавляет безлимитные заметки, синхронизацию и AI; тариф AI включает AI-токены.</string>
     <string name="plan_free">Free</string>
     <string name="plan_plus">Plus</string>
     <string name="plan_ai">AI</string>
@@ -572,7 +574,7 @@
     <string name="plan_current">Текущий тариф</string>
     <string name="plan_view">Смотреть тарифы</string>
     <string name="plan_change">Сменить тариф</string>
-    <string name="plan_change_terms">При переходе на более высокий тариф оставшееся время текущего зачитывается сразу. При переходе на более низкий изменение вступает в силу после окончания текущего периода.</string>
+    <string name="plan_change_terms">При переходе на более высокий тариф оставшееся время текущего зачитывается сразу. Переход на более низкий вступает в силу в конце текущего периода.</string>
     <string name="sync_needs_plus">Синхронизация доступна начиная с тарифа Plus.</string>
     <string name="notes_full_title">Тариф Free вмещает до %1$d заметок</string>
     <string name="notes_full_message">Чтобы создать ещё одну, отправьте заметку в корзину или перейдите на тариф Plus.</string>
@@ -610,7 +612,7 @@
     <string name="tokens_left_until">Осталось: %1$s · подписка до %2$s</string>
     <string name="tokens_unknown">Не удалось проверить.</string>
     <string name="tokens_buy">Купить %1$s токенов</string>
-    <string name="tokens_refund">Купленные токены не возвращаются, как только вы начали их использовать. Неиспользованную покупку можно вернуть в течение 7 дней.</string>
+    <string name="tokens_refund">Использованные токены не возвращаются. Неиспользованные покупки можно вернуть в течение 7 дней.</string>
     <string name="ai_pass">Тестовый пропуск</string>
     <string name="ai_pass_kept">Пропуск хранится на этом устройстве.</string>
     <string name="ai_pass_clear">Удалить пропуск</string>
@@ -665,15 +667,17 @@
     <string name="action_note_info">Сведения о заметке</string>
     <string name="action_writing_settings">Настройки письма</string>
     <string name="settings_finger_writes">Писать и пальцем</string>
-    <string name="settings_finger_writes_desc">Один палец пишет как перо. Два пальца двигают страницу.</string>
+    <string name="settings_finger_writes_desc">Один палец пишет; два пальца двигают страницу.</string>
+    <string name="palm_standard_desc">Игнорирует касания, пока перо близко к странице и сразу после его отрыва, а также любое касание размером с ладонь.</string>
+    <string name="palm_strong_desc">Как «Стандарт», но дольше после отрыва пера и для более узких касаний. Один палец ничего не делает; два пальца двигают страницу.</string>
     <string name="settings_pressure">Учитывать силу нажатия стилуса</string>
     <string name="settings_pressure_desc">Чем сильнее нажим, тем шире линия.</string>
     <string name="settings_pen_button">Кнопка пера открывает меню инструментов</string>
-    <string name="settings_pen_button_desc">Нажмите кнопку столько раз, держа перо над страницей. Удерживаемая при письме кнопка всегда стирает.</string>
+    <string name="settings_pen_button_desc">Нажмите кнопку столько раз, держа перо в воздухе. Удержание кнопки при письме всегда стирает.</string>
     <string name="settings_hand_languages">Языки рукописного ввода</string>
-    <string name="settings_hand_languages_desc">На каких языках распознаётся рукописный текст, для поиска и преобразования в текст. Каждая модель занимает около 20 МБ и загружается один раз; само распознавание выполняется на устройстве.</string>
+    <string name="settings_hand_languages_desc">Языки для поиска по рукописному тексту и его преобразования. Каждая модель около 20 МБ, загружается один раз и работает на устройстве.</string>
     <string name="settings_read_candidates">Другие варианты после преобразования</string>
-    <string name="settings_read_candidates_desc">После того как рукописный текст превращён в текстовое поле, панель показывает, как на клавиатуре, другие варианты распознавания каждой строки, чтобы исправить ошибку одним касанием. Ваш выбор в следующий раз используется сразу.</string>
+    <string name="settings_read_candidates_desc">После преобразования панель показывает другие варианты распознавания каждой строки. Нажмите нужный, чтобы исправить ошибку; выбор запоминается.</string>
     <string name="read_line_previous">Предыдущая строка</string>
     <string name="read_line_next">Следующая строка</string>
     <string name="hand_model_ready">Загружено</string>
@@ -681,12 +685,13 @@
     <string name="dial_clicks_one">Один щелчок</string>
     <string name="dial_clicks_two">Два щелчка</string>
     <string name="settings_custom_cursor">Свой курсор</string>
-    <string name="settings_custom_cursor_desc">Когда перо держат над страницей, вместо системного указателя кольцо шириной со штрих показывает, куда оно опустится.</string>
+    <string name="settings_custom_cursor_desc">Кольцо шириной со штрих показывает, куда опустится поднесённое перо, вместо системного указателя.</string>
     <string name="zoom_lock">Заблокировать масштаб</string>
     <string name="zoom_unlock">Разблокировать масштаб</string>
     <string name="action_zoom_in">Увеличить</string>
     <string name="action_zoom_out">Уменьшить</string>
     <string name="action_zoom_reset">Реальный размер</string>
+    <string name="settings_notes_app_desc">Открывает новую заметку кнопкой S Pen и с экрана блокировки и может снять экран под ней.</string>
     <string name="move_pages_title">В какую заметку переместить?</string>
     <string name="move_pages_none">Другой заметки нет.</string>
     <string name="pages_moved">Перемещено в конец заметки «%1$s».</string>
@@ -773,7 +778,7 @@
     <string name="sync_connect_failed">Не удалось подключиться</string>
     <string name="sync_copy_name">%s (копия с этого устройства)</string>
     <string name="sync_conflicts_title">Изменены с обеих сторон</string>
-    <string name="sync_conflicts_hint">Эти заметки были изменены на этом и на другом устройстве до синхронизации. Оставьте одну или объедините их в одну заметку: то, что есть только с одной стороны, остаётся, а то, что есть с обеих, остаётся один раз. То, что не оставлено, попадёт в корзину и пробудет там 30 дней.</string>
+    <string name="sync_conflicts_hint">Эти заметки были изменены на двух устройствах до синхронизации. Оставьте одну или объедините их: то, что есть только в одной, остаётся, то, что есть в обеих, остаётся один раз. Остальное попадает в корзину на 30 дней.</string>
     <string name="sync_conflicts_choose">Выбрать, какую оставить</string>
     <string name="sync_conflict_here">Это устройство</string>
     <string name="sync_conflict_drive">С диска</string>
@@ -800,10 +805,10 @@
     <string name="graph_parameters">Параметры</string>
     <string name="graph_parameters_hint">Буква, кроме x и y, например a или k, — это число с ползунком.</string>
     <string name="template_add">Добавить шаблон</string>
-    <string name="template_not_readable">Этот файл не шаблон. Нужен PDF или JSON-файл с шаблонами.</string>
+    <string name="template_not_readable">Это не файл шаблона. Выберите PDF или JSON-файл шаблона.</string>
     <string name="template_missing">Файл этого шаблона пропал.</string>
     <string name="settings_templates">Мои шаблоны бумаги</string>
-    <string name="templates_none">Пока нет. PDF или JSON-файл с шаблонами становится шаблоном.</string>
+    <string name="templates_none">Шаблонов пока нет. Добавьте PDF или JSON-файл шаблона.</string>
     <string name="template_delete_title">Удалить этот шаблон?</string>
     <string name="template_delete_desc">Страницы, сделанные с ним, остаются как есть.</string>
     <string name="template_pdf_sheet">Лист PDF</string>
@@ -839,7 +844,7 @@
     <string name="screen_record_start">Начать</string>
     <string name="screen_record_stop">Остановить запись</string>
     <string name="screen_record_running">Идёт запись экрана</string>
-    <string name="screen_record_hint">Записывается то, что на странице, и то, что вы пишете; меню, диалоги и эта карточка — нет. Запись заканчивается, когда приложение уходит на задний план.</string>
+    <string name="screen_record_hint">Записывает страницу и ваше письмо, но не меню, диалоги и эту карточку. Запись останавливается, когда приложение уходит в фон.</string>
     <string name="screen_record_saved_title">Запись сохранена</string>
     <string name="screen_record_saved_text">«%1$s» лежит в Movies/Flexi-Note вместе с видео устройства.</string>
     <string name="screen_record_share">Поделиться</string>
@@ -851,7 +856,7 @@
     <string name="screen_share_no_way">На этом устройстве нет настроек беспроводного экрана, которые можно открыть.</string>
     <string name="screen_share_onto">Показывать на</string>
     <string name="screen_share_area">Что показывать</string>
-    <string name="screen_share_hint">На другом экране видна только заметка: без уведомлений, других приложений, меню и диалогов. До начала показа и после его окончания на нём, как обычно, виден весь экран устройства.</string>
+    <string name="screen_share_hint">На другом экране видна только заметка, без уведомлений, других приложений, меню и диалогов. До и после показа на нём видно всё устройство.</string>
     <string name="screen_share_running">Идёт показ экрана</string>
     <string name="screen_share_held">Показ приостановлен</string>
     <string name="screen_share_hold">Остановить картинку</string>
@@ -888,7 +893,7 @@
     <string name="tour_ai_text">Подключите AI в настройках: своим ключом API или токенами тарифа AI. Затем спросите о странице или отдайте решение на проверку.</string>
     <string name="tour_note_title">Экскурсия по Flexi-Note</string>
     <string name="about_tour_note">Создать заметку-экскурсию</string>
-    <string name="about_tour_note_desc">Заметка, показывающая каждую функцию, чтобы писать и пробовать</string>
+    <string name="about_tour_note_desc">Заметка, показывающая каждую функцию. Пишите в ней свободно.</string>
     <string name="tour_note_welcome">Эта заметка показывает, что умеет Flexi-Note, по одной функции на страницу, причём сама функция лежит на странице: пишите на ней, двигайте, стирайте. Здесь нет ничего ценного. Выбросьте её, когда закончите; Настройки > О приложении создадут её снова.</string>
     <string name="tour_note_write">На панели инструментов есть перьевая ручка, линия которой зависит от нажима, шариковая ручка одной толщины, пунктирная и точечная ручки и маркер, который ложится под текст. Коснитесь выбранного инструмента ещё раз, чтобы открыть его настройки; удерживайте цвет или толщину, чтобы изменить их. Ластик убирает штрихи целиком или частями, а штриховка поверх написанного тоже стирает его. Кладите ладонь на экран: пишет только перо. Попробуйте на строках ниже.</string>
     <string name="tour_note_shape">Инструмент фигур рисует линии, стрелки, прямоугольники, круги, треугольники и ромбы. Или проведите любую линию и задержите перо в конце: она станет аккуратной фигурой цвета и толщины ручки; сдвиньте перо перед тем, как поднять, чтобы изменить размер. Линейка проводит прямые вдоль своего края. Попробуйте на нарисованной от руки звезде ниже.</string>
@@ -922,4 +927,6 @@
     <string name="tour_note_ai">Подключите ИИ в настройках со своим ключом API или с токенами тарифа ИИ. Потом спрашивайте о странице, давайте проверить решение по шагам или попросите вписать ответ в заметку. Написанное ИИ помечено, чтобы его можно было найти и убрать. Рукописный текст читается как есть: набросайте вопрос и спросите.</string>
     <string name="tour_note_sync_title">Синхронизация, резервная копия и другие приложения</string>
     <string name="tour_note_sync">Подключите Google Диск в настройках, чтобы переносить заметки между устройствами, или храните файл резервной копии всего. Импортируйте PDF, файлы Samsung Notes и блокноты Noteshelf вместе с рукописным текстом; из других приложений импортируйте PDF. Экспортируйте заметку как PDF или картинки, чтобы поделиться. На этом экскурсия окончена. Эта заметка ваша: оставьте или выбросьте.</string>
+    <string name="ondevice_ready">Готово. Кратко излагает, исправляет и переписывает выделенный текст на этом устройстве, офлайн.</string>
+    <string name="meaning_ready">Находит и заметки, где то же сказано другими словами. Проиндексировано страниц: %1$d.</string>
 </resources>

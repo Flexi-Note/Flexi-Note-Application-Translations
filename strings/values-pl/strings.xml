@@ -15,7 +15,7 @@
     <string name="action_add_page">Dodaj stronę</string>
     <string name="action_add_page_other">Dodaj stronę innego rodzaju</string>
     <string name="action_back_to_library">Wróć do biblioteki</string>
-    <string name="save_failed">Nie udało się zapisać ostatnich zmian. Sprawdź, czy na urządzeniu jest wolne miejsce.</string>
+    <string name="save_failed">Nie udało się zapisać. Sprawdź wolne miejsce na urządzeniu.</string>
 
     <string name="action_cancel">Anuluj</string>
     <string name="action_close">Zamknij</string>
@@ -366,23 +366,23 @@
     <string name="settings_library_root">Układ biblioteki</string>
     <string name="settings_show_dates">Pokazuj daty w bibliotece</string>
     <string name="settings_show_dates_desc">Pod nazwą każdej notatki, kiedy była ostatnio zmieniana.</string>
-    <string name="settings_full_screen_desc">Gdy notatka jest otwarta, zegar i przyciski przy krawędziach ekranu są ukryte. Przesunięcie od krawędzi przywraca je na chwilę.</string>
+    <string name="settings_full_screen_desc">Ukrywa pasek stanu i pasek nawigacji, gdy notatka jest otwarta. Przesuń palcem od krawędzi, aby je pokazać.</string>
     <string name="settings_back_goes">Wstecz w notatce</string>
     <string name="back_goes_close_library">Zamyka kartę i pokazuje bibliotekę</string>
     <string name="back_goes_close_previous">Zamyka kartę i pokazuje kartę oglądaną wcześniej</string>
     <string name="back_goes_keep_library">Zostawia kartę otwartą i pokazuje bibliotekę</string>
     <string name="settings_kept_tabs">Karty notatek trzymane w gotowości</string>
-    <string name="settings_kept_tabs_desc">Niepokazywane karty zachowują wczytaną notatkę, więc przejście do nich jest natychmiastowe. Więcej kart zużywa więcej pamięci.</string>
+    <string name="settings_kept_tabs_desc">Ukryte karty pozostają wczytane, więc przełączanie jest natychmiastowe. Więcej kart zużywa więcej pamięci.</string>
     <string name="settings_customize_toolbar_desc">Które narzędzia są na pasku narzędzi i w jakiej kolejności.</string>
     <string name="settings_toolbar_rows">Drugi wiersz paska narzędzi</string>
-    <string name="settings_toolbar_rows_desc">Kolory, grubości i rodzaje pióra używanego narzędzia w osobnym wierszu pod narzędziami. Wyłączone: następują po narzędziach w jednym wierszu. Z boku pasek i tak jest jedną kolumną.</string>
+    <string name="settings_toolbar_rows_desc">Kolory, grubości i rodzaje pióra w osobnym wierszu pod narzędziami. Wyłączone: wszystko w jednym wierszu. Nie dotyczy paska z boku.</string>
     <string name="settings_toolbar_align">Wyrównanie paska narzędzi</string>
-    <string name="settings_toolbar_align_desc">Gdzie leżą narzędzia, gdy pasek jest u góry lub u dołu. Z boku pasek jest jedną kolumną.</string>
+    <string name="settings_toolbar_align_desc">Gdzie leżą narzędzia na pasku u góry lub u dołu.</string>
     <string name="toolbar_align_start">Do lewej</string>
     <string name="toolbar_align_center">Do środka</string>
     <string name="toolbar_align_end">Do prawej</string>
     <string name="settings_side_notes">Pokazuj notatki na liście bocznej</string>
-    <string name="settings_side_notes_desc">Notatki są na liście po lewej pod folderami, nie tylko w siatce.</string>
+    <string name="settings_side_notes_desc">Pokazuje notatki także pod folderami na pasku bocznym.</string>
     <string name="settings_diagnostics">Diagnostyka</string>
     <string name="diagnostics_export">Eksportuj dzienniki i próbki pisma</string>
     <string name="diagnostics_export_failed">Nie udało się wyeksportować dzienników.</string>
@@ -397,7 +397,7 @@
     <string name="backup_saved">Kopia zapasowa zapisana.</string>
     <string name="backup_failed">Nie udało się zapisać kopii zapasowej.</string>
     <string name="restore_done">Przywrócone notatki: %1$d</string>
-    <string name="restore_none">Nie ma nic do przywrócenia: wszystkie notatki z kopii zapasowej już tu są.</string>
+    <string name="restore_none">Nie ma nic do przywrócenia. Wszystkie notatki z kopii zapasowej już tu są.</string>
     <string name="restore_not_backup">Ten plik nie jest kopią zapasową Flexi-Note.</string>
     <string name="restore_failed">Nie udało się odczytać kopii zapasowej.</string>
     <string name="settings_about">Informacje</string>
@@ -426,7 +426,7 @@
     <string name="ai_grading_history_of">Historia ocen: %1$s</string>
     <string name="ai_grading_history_empty">Żadne rozwiązanie w tej notatce nie zostało jeszcze ocenione.</string>
     <string name="ai_empty_title">Przekaż fragment notatki AI</string>
-    <string name="ai_empty_text">Zakreśl coś lassem i naciśnij AI albo wpisz pytanie poniżej. Widoczna strona jest wysyłana razem z nim, chyba że ją usuniesz z zakresu.</string>
+    <string name="ai_empty_text">Zakreśl coś lassem i naciśnij AI albo wpisz pytanie poniżej. Widoczna strona też jest wysyłana, chyba że ją usuniesz.</string>
     <string name="ai_input_hint">Zapytaj o cokolwiek</string>
     <string name="ai_send">Wyślij</string>
     <string name="ai_stop">Zatrzymaj</string>
@@ -484,7 +484,7 @@
     <string name="quick_insert">Wstaw wynik do notatki</string>
     <string name="ai_apply_now">Stosuj zmiany AI od razu</string>
     <string name="ai_use_web">Pozwól AI korzystać z sieci</string>
-    <string name="ai_use_web_note">AI może wyszukiwać informacje oraz dodawać do notatki obrazy, filmy i dźwięki. To, czego szuka, trafia do firmy AI i do Wikimedia Commons.</string>
+    <string name="ai_use_web_note">Wyszukuje informacje i dodaje do notatki obrazy, filmy i dźwięki. Hasła wyszukiwania trafiają do firmy AI i do Wikimedia Commons.</string>
     <string name="scope_region">%1$s, fragment strony %2$d</string>
     <string name="scope_page">%1$s, strona %2$d</string>
     <string name="scope_current_page">Widoczna strona</string>
@@ -516,8 +516,8 @@
     <string name="quick_reset_text">Utworzone przez Ciebie szybkie polecenia zostaną usunięte, a dwa pierwotne wrócą.</string>
     <string name="quick_none">Brak szybkich poleceń.</string>
     <string name="ai_consent_title">Przed pierwszym zapytaniem</string>
-    <string name="ai_consent_text">Przekazywane fragmenty notatek są zamieniane na obrazy i wysyłane do %1$s z użyciem wpisanego przez Ciebie klucza. Razem z nimi idzie nazwa notatki, numer strony i to, co wpiszesz. Nic więcej z notatek nie jest wysyłane. To, co %1$s z nimi robi, określają jego własne warunki.</string>
-    <string name="ai_consent_text_provided">Przekazywane fragmenty notatek są zamieniane na obrazy i wysyłane do %1$s przez serwer Flexi-Note, który niczego nie zachowuje. Razem z nimi idzie nazwa notatki, numer strony i to, co wpiszesz. Nic więcej z notatek nie jest wysyłane. To, co %1$s z nimi robi, określają jego własne warunki.</string>
+    <string name="ai_consent_text">Wysyłane fragmenty notatki są zamieniane na obrazy i wysyłane do %1$s z Twoim kluczem. Razem z nimi idzie nazwa notatki, numer strony i Twój tekst; nic więcej nie jest wysyłane. %1$s przetwarza je na własnych warunkach.</string>
+    <string name="ai_consent_text_provided">Wysyłane fragmenty notatki są zamieniane na obrazy i wysyłane do %1$s przez serwer Flexi-Note, który niczego nie przechowuje. Razem z nimi idzie nazwa notatki, numer strony i Twój tekst; nic więcej nie jest wysyłane. %1$s przetwarza je na własnych warunkach.</string>
     <string name="ai_consent_agree">Zgadzam się i wysyłam</string>
     <string name="grading_wait_solution">Zakreśl rozwiązanie w notatce lassem, a potem naciśnij AI i „Użyj jako rozwiązania do oceny”.</string>
     <string name="grading_wait_problem">Zakreśl zadanie lassem, a potem naciśnij AI i „Dodaj jako zadanie”. Może być w innej karcie lub oknie.</string>
@@ -552,6 +552,8 @@
     <string name="ai_opens_tab">W nowej karcie</string>
     <string name="ai_method_own_key">Mój klucz API</string>
     <string name="ai_method_provided">Zapewnia Flexi-Note</string>
+    <string name="ai_method_on_device_note">Działa offline, bez klucza i planu. Czyta tylko wpisany tekst, nie obrazy w notatce. Może tworzyć, wyszukiwać i otwierać notatki oraz dodawać do nich tekst.</string>
+    <string name="ai_ondevice_limited">AI na urządzeniu odpowiada tylko tekstem. Ocenianie i prośby z obrazami wymagają AI połączonej kluczem lub planem.</string>
     <string name="ai_method_soon">Jeszcze niegotowe</string>
     <string name="ai_method_ai_plan">Tylko w planie AI</string>
     <string name="ai_no_tokens">Nie zostało już tokenów AI.</string>
@@ -560,7 +562,7 @@
     <string name="ai_unavailable">Ta AI nie jest teraz dostępna przez Flexi-Note. Wybierz inną firmę albo spróbuj ponownie później.</string>
     <string name="ai_overloaded">Serwery firmy AI są teraz przeciążone. Spróbuj ponownie za chwilę.</string>
     <string name="plan_title">Plany</string>
-    <string name="plan_intro">Do %1$d notatek jest bezpłatnych. Nieograniczona liczba notatek, synchronizacja i AI zaczynają się od planu Plus; plan AI zawiera tokeny AI.</string>
+    <string name="plan_intro">Do %1$d notatek jest bezpłatnych. Plus dodaje nieograniczoną liczbę notatek, synchronizację i AI; plan AI zawiera tokeny AI.</string>
     <string name="plan_free">Free</string>
     <string name="plan_plus">Plus</string>
     <string name="plan_ai">AI</string>
@@ -572,7 +574,7 @@
     <string name="plan_current">Bieżący plan</string>
     <string name="plan_view">Zobacz plany</string>
     <string name="plan_change">Zmień plan</string>
-    <string name="plan_change_terms">Przy przejściu na wyższy plan pozostały czas bieżącego planu jest od razu zaliczany. Przy przejściu na niższy zmiana zaczyna obowiązywać po zakończeniu bieżącego okresu.</string>
+    <string name="plan_change_terms">Przy przejściu na wyższy plan pozostały czas bieżącego planu jest od razu zaliczany. Przejście na niższy plan zaczyna obowiązywać po zakończeniu bieżącego okresu.</string>
     <string name="sync_needs_plus">Synchronizacja jest dostępna od planu Plus.</string>
     <string name="notes_full_title">Plan Free mieści do %1$d notatek</string>
     <string name="notes_full_message">Aby utworzyć kolejną, przenieś notatkę do kosza albo przejdź na plan Plus.</string>
@@ -610,7 +612,7 @@
     <string name="tokens_left_until">Pozostało: %1$s · subskrypcja do %2$s</string>
     <string name="tokens_unknown">Nie udało się sprawdzić.</string>
     <string name="tokens_buy">Kup %1$s tokenów</string>
-    <string name="tokens_refund">Kupione tokeny nie podlegają zwrotowi, gdy zaczniesz ich używać. Niewykorzystany zakup można zwrócić w ciągu 7 dni.</string>
+    <string name="tokens_refund">Wykorzystanych tokenów nie można zwrócić. Niewykorzystane zakupy można zwrócić w ciągu 7 dni.</string>
     <string name="ai_pass">Hasło testowe</string>
     <string name="ai_pass_kept">Hasło jest przechowywane na tym urządzeniu.</string>
     <string name="ai_pass_clear">Usuń hasło</string>
@@ -665,15 +667,17 @@
     <string name="action_note_info">Informacje o notatce</string>
     <string name="action_writing_settings">Ustawienia pisania</string>
     <string name="settings_finger_writes">Pisz także palcem</string>
-    <string name="settings_finger_writes_desc">Jeden palec pisze jak rysik. Dwa palce przesuwają stronę.</string>
+    <string name="settings_finger_writes_desc">Jeden palec pisze; dwa palce przesuwają stronę.</string>
+    <string name="palm_standard_desc">Ignoruje dotknięcia, gdy pióro jest blisko strony i tuż po jego uniesieniu, oraz każde dotknięcie wielkości dłoni.</string>
+    <string name="palm_strong_desc">Jak Standardowe, ale dłużej po uniesieniu pióra i także dla węższych dotknięć. Jeden palec nic nie robi; dwa palce przesuwają stronę.</string>
     <string name="settings_pressure">Uwzględniaj nacisk pióra</string>
     <string name="settings_pressure_desc">Im mocniej naciskasz, tym szersza linia.</string>
     <string name="settings_pen_button">Przycisk pióra otwiera menu narzędzi</string>
-    <string name="settings_pen_button_desc">Kliknij przycisk tyle razy, trzymając pióro nad stroną. Przytrzymany podczas pisania przycisk zawsze wymazuje.</string>
+    <string name="settings_pen_button_desc">Kliknij przycisk tyle razy, trzymając pióro w powietrzu. Przytrzymanie go podczas pisania zawsze wymazuje.</string>
     <string name="settings_hand_languages">Języki pisma odręcznego</string>
-    <string name="settings_hand_languages_desc">W jakich językach odczytywane jest pismo odręczne, do wyszukiwania i zamiany na tekst. Każdy model ma około 20 MB i jest pobierany raz; samo odczytywanie odbywa się na urządzeniu.</string>
+    <string name="settings_hand_languages_desc">Języki wyszukiwania i zamiany pisma odręcznego. Każdy model ma około 20 MB, jest pobierany raz i działa na urządzeniu.</string>
     <string name="settings_read_candidates">Inne odczyty po zamianie</string>
-    <string name="settings_read_candidates_desc">Po zamianie pisma odręcznego na pole tekstowe pasek pokazuje, jak na klawiaturze, inne możliwe odczyty każdego wiersza, by poprawić pomyłkę jednym dotknięciem. Wybór jest używany od razu następnym razem.</string>
+    <string name="settings_read_candidates_desc">Po zamianie pasek pokazuje inne możliwe odczyty każdego wiersza. Dotknij jednego, aby poprawić pomyłkę; wybór zostanie zapamiętany.</string>
     <string name="read_line_previous">Poprzedni wiersz</string>
     <string name="read_line_next">Następny wiersz</string>
     <string name="hand_model_ready">Pobrano</string>
@@ -681,12 +685,13 @@
     <string name="dial_clicks_one">Jedno kliknięcie</string>
     <string name="dial_clicks_two">Dwa kliknięcia</string>
     <string name="settings_custom_cursor">Własny kursor</string>
-    <string name="settings_custom_cursor_desc">Gdy pióro unosi się nad stroną, pierścień o szerokości kreski pokazuje, gdzie dotknie, zamiast wskaźnika systemu.</string>
+    <string name="settings_custom_cursor_desc">Pierścień o szerokości kreski pokazuje, gdzie uniesione pióro dotknie strony, zamiast wskaźnika systemu.</string>
     <string name="zoom_lock">Zablokuj powiększenie</string>
     <string name="zoom_unlock">Odblokuj powiększenie</string>
     <string name="action_zoom_in">Powiększ</string>
     <string name="action_zoom_out">Pomniejsz</string>
     <string name="action_zoom_reset">Rzeczywisty rozmiar</string>
+    <string name="settings_notes_app_desc">Otwiera nową notatkę przyciskiem S Pen i z ekranu blokady oraz może przechwycić ekran widoczny za nią.</string>
     <string name="move_pages_title">Do której notatki przenieść?</string>
     <string name="move_pages_none">Nie ma innej notatki.</string>
     <string name="pages_moved">Przeniesiono na koniec notatki „%1$s”.</string>
@@ -773,7 +778,7 @@
     <string name="sync_connect_failed">Nie udało się połączyć</string>
     <string name="sync_copy_name">%s (kopia z tego urządzenia)</string>
     <string name="sync_conflicts_title">Zmienione po obu stronach</string>
-    <string name="sync_conflicts_hint">Te notatki zmieniono na tym i na innym urządzeniu przed synchronizacją. Zachowaj jedną albo scal obie w jedną notatkę: to, co ma tylko jedna strona, zostaje, a to, co mają obie, zostaje raz. To, co nie zostaje, trafia do kosza, gdzie pozostaje 30 dni.</string>
+    <string name="sync_conflicts_hint">Te notatki zmieniono na dwóch urządzeniach przed synchronizacją. Zachowaj jedną albo je scal: to, co ma tylko jedna, zostaje, a to, co mają obie, zostaje raz. Reszta trafia do kosza na 30 dni.</string>
     <string name="sync_conflicts_choose">Wybierz, którą zachować</string>
     <string name="sync_conflict_here">To urządzenie</string>
     <string name="sync_conflict_drive">Z dysku</string>
@@ -800,10 +805,10 @@
     <string name="graph_parameters">Parametry</string>
     <string name="graph_parameters_hint">Litera inna niż x i y, na przykład a lub k, to liczba z suwakiem.</string>
     <string name="template_add">Dodaj szablon</string>
-    <string name="template_not_readable">Ten plik nie jest szablonem. Potrzebny jest PDF lub plik JSON z szablonami.</string>
+    <string name="template_not_readable">To nie jest plik szablonu. Wybierz PDF lub plik JSON szablonu.</string>
     <string name="template_missing">Plik tego szablonu zniknął.</string>
     <string name="settings_templates">Moje szablony papieru</string>
-    <string name="templates_none">Jeszcze żadnych. PDF lub plik JSON z szablonami staje się szablonem.</string>
+    <string name="templates_none">Brak szablonów. Dodaj PDF lub plik JSON szablonu.</string>
     <string name="template_delete_title">Usunąć ten szablon?</string>
     <string name="template_delete_desc">Strony zrobione z jego użyciem zostają takie, jakie są.</string>
     <string name="template_pdf_sheet">Arkusz PDF</string>
@@ -839,7 +844,7 @@
     <string name="screen_record_start">Rozpocznij</string>
     <string name="screen_record_stop">Zatrzymaj nagrywanie</string>
     <string name="screen_record_running">Nagrywanie ekranu</string>
-    <string name="screen_record_hint">Nagrywane jest to, co jest na stronie i co piszesz; menu, okna dialogowe i ta karta nie. Nagrywanie kończy się, gdy aplikacja przejdzie w tło.</string>
+    <string name="screen_record_hint">Nagrywa stronę i to, co piszesz, bez menu, okien dialogowych i tej karty. Nagrywanie kończy się, gdy aplikacja przejdzie w tło.</string>
     <string name="screen_record_saved_title">Nagranie zapisane</string>
     <string name="screen_record_saved_text">„%1$s” jest w Movies/Flexi-Note, razem z filmami urządzenia.</string>
     <string name="screen_record_share">Udostępnij</string>
@@ -851,7 +856,7 @@
     <string name="screen_share_no_way">To urządzenie nie ma ustawień ekranu bezprzewodowego, które można otworzyć.</string>
     <string name="screen_share_onto">Pokazywane na</string>
     <string name="screen_share_area">Co jest pokazywane</string>
-    <string name="screen_share_hint">Drugi ekran pokazuje tylko notatkę: bez powiadomień, innych aplikacji, menu i okien dialogowych. Zanim udostępnianie się zacznie i gdy się skończy, pokazuje jak zwykle całe urządzenie.</string>
+    <string name="screen_share_hint">Drugi ekran pokazuje tylko notatkę, bez powiadomień, innych aplikacji, menu i okien dialogowych. Przed udostępnianiem i po nim pokazuje całe urządzenie.</string>
     <string name="screen_share_running">Udostępnianie ekranu</string>
     <string name="screen_share_held">Udostępnianie wstrzymane</string>
     <string name="screen_share_hold">Zatrzymaj obraz</string>
@@ -888,7 +893,7 @@
     <string name="tour_ai_text">Połącz AI w ustawieniach: własnym kluczem API albo tokenami planu AI. Potem zapytaj o stronę albo oddaj rozwiązanie do sprawdzenia.</string>
     <string name="tour_note_title">Przewodnik po Flexi-Note</string>
     <string name="about_tour_note">Utwórz notatkę przewodnika</string>
-    <string name="about_tour_note_desc">Notatka pokazująca każdą funkcję, do pisania i wypróbowania</string>
+    <string name="about_tour_note_desc">Notatka pokazująca każdą funkcję. Pisz po niej swobodnie.</string>
     <string name="tour_note_welcome">Ta notatka pokazuje, co potrafi Flexi-Note, po jednej funkcji na stronę, z samą funkcją na stronie: pisz po niej, przesuwaj, ścieraj. Nic tu nie jest cenne. Wyrzuć ją, gdy skończysz; Ustawienia > Informacje utworzą ją ponownie.</string>
     <string name="tour_note_write">Na pasku narzędzi jest pióro, którego kreska zależy od nacisku, długopis o stałej grubości, pisaki kreskowany i kropkowany oraz zakreślacz, który leży pod pismem. Stuknij jeszcze raz trzymane narzędzie, aby otworzyć jego ustawienia; przytrzymaj kolor lub grubość, aby je zmienić. Gumka usuwa całe kreski lub ich części, a bazgranie po piśmie też je ściera. Oprzyj dłoń o ekran: pisze tylko rysik. Wypróbuj na liniach poniżej.</string>
     <string name="tour_note_shape">Narzędzie kształtów rysuje linie, strzałki, prostokąty, koła, trójkąty i romby. Albo narysuj dowolną linię i przytrzymaj rysik nieruchomo na końcu: zamieni się w równy kształt w kolorze i grubości pióra; porusz rysikiem przed uniesieniem, aby zmienić rozmiar. Linijka rysuje proste linie wzdłuż swojej krawędzi. Wypróbuj na gwieździe narysowanej odręcznie poniżej.</string>
@@ -922,4 +927,6 @@
     <string name="tour_note_ai">Połącz AI w Ustawieniach, własnym kluczem API albo tokenami planu AI. Potem pytaj o stronę, każ sprawdzić rozwiązanie krok po kroku albo wpisać odpowiedź do notatki. To, co pisze AI, jest oznaczone, więc da się to znaleźć i usunąć. Pismo odręczne jest czytane takie, jakie jest: nabazgraj pytanie i zapytaj.</string>
     <string name="tour_note_sync_title">Synchronizacja, kopia zapasowa i inne aplikacje</string>
     <string name="tour_note_sync">Połącz Dysk Google w Ustawieniach, aby przenosić notatki między urządzeniami, albo trzymaj plik kopii zapasowej wszystkiego. Importuj pliki PDF, pliki Samsung Notes i notesy Noteshelf z ich pismem odręcznym; z innych aplikacji importuj PDF. Eksportuj notatkę jako PDF lub obrazy, aby ją udostępnić. To koniec przewodnika. Ta notatka jest twoja, do zachowania lub wyrzucenia.</string>
+    <string name="ondevice_ready">Gotowe. Streszcza, poprawia i przeredagowuje zaznaczony tekst na tym urządzeniu, offline.</string>
+    <string name="meaning_ready">Znajduje też notatki, które mówią to innymi słowami. Zindeksowane strony: %1$d.</string>
 </resources>

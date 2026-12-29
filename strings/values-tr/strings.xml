@@ -15,7 +15,7 @@
     <string name="action_add_page">Sayfa ekle</string>
     <string name="action_add_page_other">Başka tür sayfa ekle</string>
     <string name="action_back_to_library">Kitaplığa dön</string>
-    <string name="save_failed">Son değişiklikleriniz kaydedilemedi. Cihazda boş depolama alanı olduğundan emin olun.</string>
+    <string name="save_failed">Kaydedilemedi. Cihazın boş depolama alanını kontrol edin.</string>
 
     <string name="action_cancel">İptal</string>
     <string name="action_close">Kapat</string>
@@ -354,23 +354,23 @@
     <string name="settings_library_root">Kitaplık düzeni</string>
     <string name="settings_show_dates">Kitaplıkta tarihleri göster</string>
     <string name="settings_show_dates_desc">Her notun adının altında en son ne zaman değiştirildiği.</string>
-    <string name="settings_full_screen_desc">Bir not açıkken ekranın kenarlarındaki saat ve düğmeler gizlenir. Kenardan kaydırmak onları bir an geri getirir.</string>
+    <string name="settings_full_screen_desc">Bir not açıkken durum çubuğunu ve gezinme çubuğunu gizler. Göstermek için kenardan kaydırın.</string>
     <string name="settings_back_goes">Notta geri</string>
     <string name="back_goes_close_library">Sekmeyi kapatır ve kitaplığı gösterir</string>
     <string name="back_goes_close_previous">Sekmeyi kapatır ve önce bakılan sekmeyi gösterir</string>
     <string name="back_goes_keep_library">Sekmeyi açık bırakır ve kitaplığı gösterir</string>
     <string name="settings_kept_tabs">Hazır tutulan not sekmeleri</string>
-    <string name="settings_kept_tabs_desc">Gösterilmeyen sekmeler notunu yüklü tutar, böylece onlara geçiş anında olur. Daha çok sekme daha çok bellek kullanır.</string>
+    <string name="settings_kept_tabs_desc">Gizli sekmeler yüklü kalır, böylece geçiş anında olur. Daha çok sekme daha çok bellek kullanır.</string>
     <string name="settings_customize_toolbar_desc">Araç çubuğunda hangi araçların hangi sırada olduğu.</string>
     <string name="settings_toolbar_rows">Araç çubuğunda ikinci sıra</string>
-    <string name="settings_toolbar_rows_desc">Eldeki aracın renkleri, kalınlıkları ve kalem türleri, araçların altında kendi sırasında. Kapalıyken araçlarla aynı sırada devam eder. Kenara alınan araç çubuğu her durumda tek sütundur.</string>
+    <string name="settings_toolbar_rows_desc">Renkler, kalınlıklar ve kalem türleri araçların altında ayrı bir sırada. Kapalıyken her şey tek sırada. Yandaki araç çubuğuna uygulanmaz.</string>
     <string name="settings_toolbar_align">Araç çubuğu hizalaması</string>
-    <string name="settings_toolbar_align_desc">Araç çubuğu üstte veya alttayken araçların yeri. Yanda tek sütundur.</string>
+    <string name="settings_toolbar_align_desc">Araç çubuğu üstte veya alttayken araçların yeri.</string>
     <string name="toolbar_align_start">Sol</string>
     <string name="toolbar_align_center">Orta</string>
     <string name="toolbar_align_end">Sağ</string>
     <string name="settings_side_notes">Yan listede notları göster</string>
-    <string name="settings_side_notes_desc">Notlar yalnızca ızgarada değil, soldaki listede klasörlerin altında da görünür.</string>
+    <string name="settings_side_notes_desc">Notları kenar çubuğunda klasörlerin altında da listeler.</string>
     <string name="settings_diagnostics">Tanılama</string>
     <string name="diagnostics_export">Günlükleri ve el yazısı örneklerini dışa aktar</string>
     <string name="diagnostics_export_failed">Günlükler dışa aktarılamadı.</string>
@@ -385,7 +385,7 @@
     <string name="backup_saved">Yedek kaydedildi.</string>
     <string name="backup_failed">Yedek kaydedilemedi.</string>
     <string name="restore_done">Geri yüklenen not: %1$d</string>
-    <string name="restore_none">Geri yüklenecek bir şey yok: yedekteki tüm notlar zaten burada.</string>
+    <string name="restore_none">Geri yüklenecek bir şey yok. Yedekteki tüm notlar zaten burada.</string>
     <string name="restore_not_backup">Bu dosya bir Flexi-Note yedeği değil.</string>
     <string name="restore_failed">Yedek okunamadı.</string>
     <string name="settings_about">Hakkında</string>
@@ -414,7 +414,7 @@
     <string name="ai_grading_history_of">Puanlama geçmişi: %1$s</string>
     <string name="ai_grading_history_empty">Bu notta henüz puanlanan çözüm yok.</string>
     <string name="ai_empty_title">Notunuzun bir bölümünü yapay zekaya verin</string>
-    <string name="ai_empty_text">Kementle bir şeyi çevreleyip AI düğmesine basın ya da aşağıya bir soru yazın. Çıkarmazsanız görünen sayfa da birlikte gönderilir.</string>
+    <string name="ai_empty_text">Kementle bir şeyi çevreleyip AI\'ya basın ya da aşağıya bir soru yazın. Çıkarmazsanız görünen sayfa da gönderilir.</string>
     <string name="ai_input_hint">Herhangi bir şey sorun</string>
     <string name="ai_send">Gönder</string>
     <string name="ai_stop">Durdur</string>
@@ -472,7 +472,7 @@
     <string name="quick_insert">Sonucu nota ekle</string>
     <string name="ai_apply_now">AI düzenlemelerini hemen uygula</string>
     <string name="ai_use_web">AI web\'i kullanabilsin</string>
-    <string name="ai_use_web_note">Bilgi arayabilir; resim, video ve sesleri nota getirebilir. Aradığı sözcükler AI şirketine ve Wikimedia Commons\'a gönderilir.</string>
+    <string name="ai_use_web_note">Bilgi arar; nota resim, video ve ses ekler. Arama terimleri yapay zeka şirketine ve Wikimedia Commons\'a gönderilir.</string>
     <string name="scope_region">%1$s, %2$d. sayfanın bir bölümü</string>
     <string name="scope_page">%1$s, sayfa %2$d</string>
     <string name="scope_current_page">Görünen sayfa</string>
@@ -504,8 +504,8 @@
     <string name="quick_reset_text">Oluşturduğunuz hızlı istekler silinir ve ilk ikisi geri gelir.</string>
     <string name="quick_none">Hızlı istek yok.</string>
     <string name="ai_consent_title">İlk istekten önce</string>
-    <string name="ai_consent_text">Notlarınızın verdiğiniz bölümleri resme dönüştürülerek girdiğiniz anahtarla %1$s hizmetine gönderilir. Notun adı, sayfa numarası ve yazdıklarınız da bunlarla birlikte gider. Notlarınızdan başka hiçbir şey gönderilmez. Bunlarla ne yapıldığı %1$s hizmetinin kendi koşullarına bağlıdır.</string>
-    <string name="ai_consent_text_provided">Notlarınızın verdiğiniz bölümleri resme dönüştürülerek, hiçbirini saklamayan Flexi-Note sunucusu üzerinden %1$s hizmetine gönderilir. Notun adı, sayfa numarası ve yazdıklarınız da bunlarla birlikte gider. Notlarınızdan başka hiçbir şey gönderilmez. Bunlarla ne yapıldığı %1$s hizmetinin kendi koşullarına bağlıdır.</string>
+    <string name="ai_consent_text">Notun gönderdiğiniz bölümleri resme dönüştürülür ve anahtarınızla %1$s hizmetine gönderilir. Notun adı, sayfa numarası ve metniniz de birlikte gider; başka hiçbir şey gönderilmez. %1$s bunları kendi koşullarına göre işler.</string>
+    <string name="ai_consent_text_provided">Notun gönderdiğiniz bölümleri resme dönüştürülür ve hiçbir şey saklamayan Flexi-Note sunucusu üzerinden %1$s hizmetine gönderilir. Notun adı, sayfa numarası ve metniniz de birlikte gider; başka hiçbir şey gönderilmez. %1$s bunları kendi koşullarına göre işler.</string>
     <string name="ai_consent_agree">Kabul et ve gönder</string>
     <string name="grading_wait_solution">Nottaki çözümü kementle çevreleyin, ardından AI düğmesine basıp “Puanlanacak çözüm olarak kullan”ı seçin.</string>
     <string name="grading_wait_problem">Soruyu kementle çevreleyin, ardından AI düğmesine basıp “Soru olarak ekle”yi seçin. Soru başka bir sekmede ya da pencerede olabilir.</string>
@@ -540,6 +540,8 @@
     <string name="ai_opens_tab">Yeni sekmede</string>
     <string name="ai_method_own_key">Kendi API anahtarım</string>
     <string name="ai_method_provided">Flexi-Note tarafından sağlanır</string>
+    <string name="ai_method_on_device_note">Anahtar veya plan olmadan çevrimdışı çalışır. Yalnızca yazdığınız metni okur, nottaki resimleri okumaz. Not oluşturabilir, bulabilir, açabilir ve notlara metin ekleyebilir.</string>
+    <string name="ai_ondevice_limited">Cihazdaki yapay zeka yalnızca metinle yanıt verir. Puanlama ve resimli istekler için anahtar veya planla bağlanmış bir yapay zeka gerekir.</string>
     <string name="ai_method_soon">Henüz hazır değil</string>
     <string name="ai_method_ai_plan">Yalnızca AI planında</string>
     <string name="ai_no_tokens">AI jetonu kalmadı.</string>
@@ -548,7 +550,7 @@
     <string name="ai_unavailable">Bu yapay zeka şu anda Flexi-Note üzerinden kullanılamıyor. Başka bir şirket seçin veya daha sonra yeniden deneyin.</string>
     <string name="ai_overloaded">Yapay zekâ şirketinin sunucuları şu anda aşırı yüklü. Birazdan tekrar deneyin.</string>
     <string name="plan_title">Planlar</string>
-    <string name="plan_intro">%1$d nota kadar ücretsizdir. Sınırsız not, senkronizasyon ve yapay zeka Plus ile başlar; AI planına AI jetonları dahildir.</string>
+    <string name="plan_intro">%1$d nota kadar ücretsizdir. Plus sınırsız not, senkronizasyon ve yapay zeka ekler; AI planına AI jetonları dahildir.</string>
     <string name="plan_free">Free</string>
     <string name="plan_plus">Plus</string>
     <string name="plan_ai">AI</string>
@@ -560,7 +562,7 @@
     <string name="plan_current">Geçerli plan</string>
     <string name="plan_view">Planları gör</string>
     <string name="plan_change">Planı değiştir</string>
-    <string name="plan_change_terms">Üst plana geçerken geçerli planınızdan kalan süre hemen mahsup edilir. Alt plana geçiş geçerli dönem bittiğinde yürürlüğe girer.</string>
+    <string name="plan_change_terms">Üst plana geçişte geçerli planınızdan kalan süre hemen mahsup edilir. Alt plana geçiş geçerli dönemin sonunda yürürlüğe girer.</string>
     <string name="sync_needs_plus">Senkronizasyon Plus planıyla başlar.</string>
     <string name="notes_full_title">Free planı en fazla %1$d not alır</string>
     <string name="notes_full_message">Yeni bir not oluşturmak için bir notu çöp kutusuna taşıyın ya da Plus planına geçin.</string>
@@ -594,7 +596,7 @@
     <string name="tokens_left_until">%1$s kaldı · abonelik %2$s tarihine kadar</string>
     <string name="tokens_unknown">Kontrol edilemedi.</string>
     <string name="tokens_buy">%1$s jeton satın al</string>
-    <string name="tokens_refund">Satın aldığınız jetonlar kullanılmaya başlandıktan sonra iade edilmez. Kullanılmamış bir satın alma 7 gün içinde iade edilebilir.</string>
+    <string name="tokens_refund">Kullanılan jetonlar iade edilmez. Kullanılmamış satın almalar 7 gün içinde iade edilebilir.</string>
     <string name="ai_pass">Test parolası</string>
     <string name="ai_pass_kept">Parola bu cihazda saklanıyor.</string>
     <string name="ai_pass_clear">Parolayı kaldır</string>
@@ -643,15 +645,17 @@
     <string name="action_note_info">Not bilgisi</string>
     <string name="action_writing_settings">Yazma ayarları</string>
     <string name="settings_finger_writes">Parmakla da yaz</string>
-    <string name="settings_finger_writes_desc">Tek parmak kalem gibi yazar. İki parmak sayfayı kaydırır.</string>
+    <string name="settings_finger_writes_desc">Tek parmak yazar; iki parmak sayfayı kaydırır.</string>
+    <string name="palm_standard_desc">Kalem sayfaya yakınken ve kalktıktan hemen sonraki dokunuşları ve avuç büyüklüğündeki her dokunuşu yok sayar.</string>
+    <string name="palm_strong_desc">Standart gibi, ancak kalem kalktıktan sonra daha uzun süre ve daha dar dokunuşlar için. Tek parmak hiçbir şey yapmaz; iki parmak sayfayı kaydırır.</string>
     <string name="settings_pressure">Kalem basıncını izle</string>
     <string name="settings_pressure_desc">Ne kadar sert bastırırsanız çizgi o kadar kalın olur.</string>
     <string name="settings_pen_button">Kalem düğmesi araç menüsünü açar</string>
-    <string name="settings_pen_button_desc">Kalem sayfanın üzerinde havadayken düğmeye bu kadar kez tıklayın. Yazarken basılı tutulan düğme her zaman siler.</string>
+    <string name="settings_pen_button_desc">Kalem havadayken düğmeye bu kadar kez tıklayın. Yazarken basılı tutmak her zaman siler.</string>
     <string name="settings_hand_languages">El yazısı dilleri</string>
-    <string name="settings_hand_languages_desc">El yazısının hangi dillerde okunacağı; arama ve metne dönüştürme için. Her model yaklaşık 20 MB’dir ve bir kez indirilir; okuma işlemi cihazda kalır.</string>
+    <string name="settings_hand_languages_desc">El yazısı arama ve dönüştürme dilleri. Her model yaklaşık 20 MB\'dir, bir kez indirilir ve cihazda çalışır.</string>
     <string name="settings_read_candidates">Dönüştürdükten sonra diğer okumalar</string>
-    <string name="settings_read_candidates_desc">El yazısı metin kutusuna dönüştürüldükten sonra, her satırın diğer okunuş biçimleri klavyedeki gibi bir çubukta gösterilir; bir hata tek dokunuşla düzeltilir. Seçtiğiniz, bir dahaki sefere baştan kullanılır.</string>
+    <string name="settings_read_candidates_desc">Dönüştürdükten sonra her satırın diğer olası okumaları bir çubukta gösterilir. Bir hatayı düzeltmek için birine dokunun; seçiminiz hatırlanır.</string>
     <string name="read_line_previous">Önceki satır</string>
     <string name="read_line_next">Sonraki satır</string>
     <string name="hand_model_ready">İndirildi</string>
@@ -659,12 +663,13 @@
     <string name="dial_clicks_one">Tek tıklama</string>
     <string name="dial_clicks_two">Çift tıklama</string>
     <string name="settings_custom_cursor">Özel imleç</string>
-    <string name="settings_custom_cursor_desc">Kalem sayfanın üzerinde havadayken, sistem işaretçisi yerine çizgi genişliğinde bir halka nereye değeceğini gösterir.</string>
+    <string name="settings_custom_cursor_desc">Sistem işaretçisi yerine, çizgi genişliğinde bir halka havadaki kalemin nereye değeceğini gösterir.</string>
     <string name="zoom_lock">Yakınlaştırmayı kilitle</string>
     <string name="zoom_unlock">Yakınlaştırma kilidini aç</string>
     <string name="action_zoom_in">Yakınlaştır</string>
     <string name="action_zoom_out">Uzaklaştır</string>
     <string name="action_zoom_reset">Gerçek boyut</string>
+    <string name="settings_notes_app_desc">S Pen düğmesinden ve kilit ekranından yeni not açar; arkasındaki ekranı yakalayabilir.</string>
     <string name="move_pages_title">Hangi nota taşınsın?</string>
     <string name="move_pages_none">Başka not yok.</string>
     <string name="pages_moved">“%1$s” notunun sonuna taşındı.</string>
@@ -745,7 +750,7 @@
     <string name="sync_connect_failed">Bağlanılamadı</string>
     <string name="sync_copy_name">%s (bu cihazdan kopya)</string>
     <string name="sync_conflicts_title">İki tarafta da değiştirildi</string>
-    <string name="sync_conflicts_hint">Bu notlar eşitlenmeden önce bu cihazda ve başka bir cihazda değiştirildi. Birini tutun ya da ikisini tek notta birleştirin: yalnızca bir tarafta olan kalır, iki tarafta da olan bir kez kalır. Tutulmayan çöp kutusuna gider ve 30 gün orada kalır.</string>
+    <string name="sync_conflicts_hint">Bu notlar eşitlenmeden önce iki cihazda değiştirildi. Birini tutun ya da birleştirin: yalnızca birinde olan kalır, ikisinde de olan bir kez kalır. Geri kalanı 30 gün çöp kutusunda durur.</string>
     <string name="sync_conflicts_choose">Hangisi kalacak, seçin</string>
     <string name="sync_conflict_here">Bu cihaz</string>
     <string name="sync_conflict_drive">Drive\'dan</string>
@@ -772,10 +777,10 @@
     <string name="graph_parameters">Parametreler</string>
     <string name="graph_parameters_hint">x ve y dışındaki bir harf, örneğin a ya da k, kaydırıcılı bir sayıdır.</string>
     <string name="template_add">Şablon ekle</string>
-    <string name="template_not_readable">Bu dosya bir şablon değil. Bir PDF ya da şablonların JSON dosyası gerekir.</string>
+    <string name="template_not_readable">Bu bir şablon dosyası değil. Bir PDF veya şablon JSON dosyası seçin.</string>
     <string name="template_missing">Bu şablonun dosyası yok olmuş.</string>
     <string name="settings_templates">Kâğıt şablonlarım</string>
-    <string name="templates_none">Henüz yok. Bir PDF ya da şablonların JSON dosyası şablon olur.</string>
+    <string name="templates_none">Henüz şablon yok. Bir PDF veya şablon JSON dosyası ekleyin.</string>
     <string name="template_delete_title">Bu şablon silinsin mi?</string>
     <string name="template_delete_desc">Onunla yapılan sayfalar olduğu gibi kalır.</string>
     <string name="template_pdf_sheet">PDF sayfası</string>
@@ -811,7 +816,7 @@
     <string name="screen_record_start">Başlat</string>
     <string name="screen_record_stop">Kaydı durdur</string>
     <string name="screen_record_running">Ekran kaydediliyor</string>
-    <string name="screen_record_hint">Sayfadakiler ve yazdıklarınız kaydedilir; menüler, iletişim kutuları ve bu kart kaydedilmez. Uygulama arka plana geçince kayıt biter.</string>
+    <string name="screen_record_hint">Sayfayı ve yazdıklarınızı kaydeder; menüleri, iletişim kutularını ve bu kartı kaydetmez. Uygulama arka plana geçince kayıt durur.</string>
     <string name="screen_record_saved_title">Kayıt kaydedildi</string>
     <string name="screen_record_saved_text">“%1$s” cihazın videolarıyla birlikte Movies/Flexi-Note içinde.</string>
     <string name="screen_record_share">Paylaş</string>
@@ -823,7 +828,7 @@
     <string name="screen_share_no_way">Bu cihazda açılabilecek kablosuz ekran ayarı yok.</string>
     <string name="screen_share_onto">Gösterileceği ekran</string>
     <string name="screen_share_area">Ne gösterilecek</string>
-    <string name="screen_share_hint">Diğer ekranda yalnızca not görünür: bildirimler, diğer uygulamalar, menüler ve iletişim kutuları görünmez. Paylaşım başlamadan önce ve bittikten sonra her zamanki gibi cihazın tamamını gösterir.</string>
+    <string name="screen_share_hint">Diğer ekranda yalnızca not görünür; bildirimler, diğer uygulamalar, menüler ve iletişim kutuları görünmez. Paylaşımdan önce ve sonra cihazın tamamı görünür.</string>
     <string name="screen_share_running">Ekran paylaşılıyor</string>
     <string name="screen_share_held">Paylaşım duraklatıldı</string>
     <string name="screen_share_hold">Görüntüyü dondur</string>
@@ -860,7 +865,7 @@
     <string name="tour_ai_text">Yapay zekayı Ayarlar\'dan bağlayın: kendi API anahtarınızla veya AI planının jetonlarıyla. Sonra bir sayfa hakkında soru sorun ya da çözümünüzü kontrol ettirin.</string>
     <string name="tour_note_title">Flexi-Note Turu</string>
     <string name="about_tour_note">Tur notunu oluştur</string>
-    <string name="about_tour_note_desc">Her özelliği gösteren, üzerine yazıp deneyebileceğiniz bir not</string>
+    <string name="about_tour_note_desc">Her özelliği gösteren bir not. Üzerine serbestçe yazın.</string>
     <string name="tour_note_welcome">Bu not, Flexi-Note\'un neler yaptığını her sayfada bir özellikle, özelliğin kendisi sayfada olacak şekilde gösterir: üzerine yazın, taşıyın, silin. Burada kıymetli bir şey yok. İşiniz bitince atın; Ayarlar > Hakkında yeniden oluşturur.</string>
     <string name="tour_note_write">Araç çubuğunda çizgisi basınca göre değişen bir dolma kalem, tek kalınlıkta bir tükenmez, kesik ve noktalı kalemler ve yazının altında kalan bir fosforlu kalem var. Elinizdeki araca bir kez daha dokunarak ayarlarını açın; bir rengi ya da kalınlığı basılı tutarak değiştirin. Silgi çizgilerin tamamını ya da bir kısmını siler, yazının üstünü karalamak da siler. Avucunuzu ekrana koyun: yalnızca kalem yazar. Aşağıdaki çizgilerde deneyin.</string>
     <string name="tour_note_shape">Şekil aracı çizgi, ok, dikdörtgen, daire, üçgen ve eşkenar dörtgen çizer. Ya da herhangi bir çizgi çizip sonunda kalemi sabit tutun: kalemin rengi ve kalınlığında düzgün bir şekle dönüşür; kaldırmadan önce kalemi oynatarak boyutlandırın. Cetvel kenarı boyunca düz çizgiler çeker. Aşağıdaki elle çizilmiş yıldızda deneyin.</string>
@@ -894,4 +899,6 @@
     <string name="tour_note_ai">Ayarlar\'da yapay zekâyı kendi API anahtarınızla ya da AI planının jetonlarıyla bağlayın. Sonra bir sayfa hakkında sorun, bir çözümü adım adım kontrol ettirin ya da cevabın nota yazılmasını sağlayın. Yapay zekânın yazdıkları işaretlidir; bulunur ve yeniden çıkarılır. El yazısı olduğu gibi okunur: bir soru karalayın ve sorun.</string>
     <string name="tour_note_sync_title">Eşitleme, yedekleme ve diğer uygulamalar</string>
     <string name="tour_note_sync">Notları cihazlar arasında taşımak için Ayarlar\'da Google Drive\'ı bağlayın ya da her şeyin bir yedek dosyasını tutun. PDF\'leri, Samsung Notes dosyalarını ve Noteshelf defterlerini el yazısıyla içe aktarın; diğer uygulamalardan PDF alın. Paylaşmak için bir notu PDF ya da resim olarak dışa aktarın. Tur burada bitiyor. Bu not sizin; saklayın ya da atın.</string>
+    <string name="ondevice_ready">Hazır. Seçili metni bu cihazda, çevrimdışı olarak özetler, düzeltir ve yeniden yazar.</string>
+    <string name="meaning_ready">Aynı şeyi başka sözcüklerle söyleyen notları da bulur. %1$d sayfa dizine eklendi.</string>
 </resources>

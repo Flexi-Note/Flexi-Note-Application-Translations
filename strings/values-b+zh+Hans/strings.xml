@@ -15,7 +15,7 @@
     <string name="action_add_page">添加页面</string>
     <string name="action_add_page_other">添加其他类型的页面</string>
     <string name="action_back_to_library">返回笔记库</string>
-    <string name="save_failed">最近的更改无法保存。请检查设备是否有可用存储空间。</string>
+    <string name="save_failed">无法保存。请检查设备的可用存储空间。</string>
 
     <string name="action_cancel">取消</string>
     <string name="action_close">关闭</string>
@@ -348,23 +348,23 @@
     <string name="settings_library_root">笔记库布局</string>
     <string name="settings_show_dates">在笔记库中显示日期</string>
     <string name="settings_show_dates_desc">在笔记名称下方显示最后修改时间。</string>
-    <string name="settings_full_screen_desc">打开笔记时隐藏屏幕边缘的时钟和按钮。从边缘滑动可暂时显示。</string>
+    <string name="settings_full_screen_desc">打开笔记时隐藏状态栏和导航栏。从边缘滑动可显示。</string>
     <string name="settings_back_goes">笔记中的“返回”</string>
     <string name="back_goes_close_library">关闭标签页并显示笔记库</string>
     <string name="back_goes_close_previous">关闭标签页并显示之前查看的标签页</string>
     <string name="back_goes_keep_library">保留标签页并显示笔记库</string>
     <string name="settings_kept_tabs">保持就绪的笔记标签页</string>
-    <string name="settings_kept_tabs_desc">未显示的标签页也保持笔记已加载，切换过去时立即打开。标签页越多，占用内存越多。</string>
+    <string name="settings_kept_tabs_desc">隐藏的标签页保持已加载，切换即时完成。标签页越多，占用内存越多。</string>
     <string name="settings_customize_toolbar_desc">决定工具栏上放哪些工具以及顺序。</string>
     <string name="settings_toolbar_rows">工具栏第二行</string>
-    <string name="settings_toolbar_rows_desc">将当前工具的颜色、粗细和笔的种类放在工具下方单独一行。关闭后与工具同在一行。放在侧边的工具栏无论如何都是一列。</string>
+    <string name="settings_toolbar_rows_desc">颜色、粗细和笔的种类单独一行，位于工具下方。关闭后全部在一行。不适用于侧边工具栏。</string>
     <string name="settings_toolbar_align">工具栏对齐</string>
-    <string name="settings_toolbar_align_desc">工具栏在顶部或底部时工具的位置。放在侧边时为一列。</string>
+    <string name="settings_toolbar_align_desc">工具栏在顶部或底部时工具的位置。</string>
     <string name="toolbar_align_start">左</string>
     <string name="toolbar_align_center">居中</string>
     <string name="toolbar_align_end">右</string>
     <string name="settings_side_notes">在侧边列表中显示笔记</string>
-    <string name="settings_side_notes_desc">左侧列表中在文件夹下方也显示笔记。</string>
+    <string name="settings_side_notes_desc">侧栏的文件夹下方也列出笔记。</string>
     <string name="settings_diagnostics">诊断</string>
     <string name="diagnostics_export">导出日志和手写样本</string>
     <string name="diagnostics_export_failed">无法导出日志。</string>
@@ -379,7 +379,7 @@
     <string name="backup_saved">备份已保存。</string>
     <string name="backup_failed">无法保存备份。</string>
     <string name="restore_done">已恢复 %1$d 篇笔记</string>
-    <string name="restore_none">没有可恢复的内容：备份中的笔记都已存在。</string>
+    <string name="restore_none">没有可恢复的内容。备份中的笔记都已存在。</string>
     <string name="restore_not_backup">该文件不是 Flexi-Note 备份。</string>
     <string name="restore_failed">无法读取备份。</string>
     <string name="settings_about">关于</string>
@@ -408,7 +408,7 @@
     <string name="ai_grading_history_of">批改记录：%1$s</string>
     <string name="ai_grading_history_empty">此笔记中还没有批改过的解答。</string>
     <string name="ai_empty_title">把笔记的一部分交给 AI</string>
-    <string name="ai_empty_text">用套索圈出内容后按 AI，或在下方输入问题。除非你将其移除，当前页面会一并发送。</string>
+    <string name="ai_empty_text">用套索圈出内容后按 AI，或在下方输入问题。除非移除，当前页面也会一并发送。</string>
     <string name="ai_input_hint">随便问点什么</string>
     <string name="ai_send">发送</string>
     <string name="ai_stop">停止</string>
@@ -466,7 +466,7 @@
     <string name="quick_insert">将结果放入笔记</string>
     <string name="ai_apply_now">立即应用 AI 的编辑</string>
     <string name="ai_use_web">允许 AI 使用网络</string>
-    <string name="ai_use_web_note">AI 可以上网查找，并把图片、视频和声音放进笔记。搜索的词语会发送给 AI 公司和维基共享资源。</string>
+    <string name="ai_use_web_note">上网查找，并把图片、视频和声音添加到笔记。搜索词会发送给 AI 公司和维基共享资源。</string>
     <string name="scope_region">%1$s，第 %2$d 页的一部分</string>
     <string name="scope_page">%1$s，第 %2$d 页</string>
     <string name="scope_current_page">当前页</string>
@@ -498,8 +498,8 @@
     <string name="quick_reset_text">你创建的快捷请求将被删除，并恢复为原来的两个。</string>
     <string name="quick_none">没有快捷请求。</string>
     <string name="ai_consent_title">首次发送前</string>
-    <string name="ai_consent_text">你交给 AI 的笔记部分会转换为图片，并使用你填写的密钥发送给 %1$s。笔记名称、页码和你输入的文字会一同发送。笔记的其他内容不会发送。%1$s 如何处理这些内容，以其自身的条款为准。</string>
-    <string name="ai_consent_text_provided">你交给 AI 的笔记部分会转换为图片，经由 Flexi-Note 服务器发送给 %1$s，服务器不会保留任何内容。笔记名称、页码和你输入的文字会一同发送。笔记的其他内容不会发送。%1$s 如何处理这些内容，以其自身的条款为准。</string>
+    <string name="ai_consent_text">你发送的笔记部分会转换为图片，并用你的密钥发送给 %1$s。笔记名称、页码和你输入的文字会一同发送，其他内容不会发送。%1$s 按其自身条款处理这些内容。</string>
+    <string name="ai_consent_text_provided">你发送的笔记部分会转换为图片，经由不保存任何内容的 Flexi-Note 服务器发送给 %1$s。笔记名称、页码和你输入的文字会一同发送，其他内容不会发送。%1$s 按其自身条款处理这些内容。</string>
     <string name="ai_consent_agree">同意并发送</string>
     <string name="grading_wait_solution">在笔记中用套索圈出解答，然后按 AI 并选择“用作要批改的解答”。</string>
     <string name="grading_wait_problem">用套索圈出题目，然后按 AI 并选择“添加为题目”。题目可以在其他标签页或窗口中。</string>
@@ -534,6 +534,8 @@
     <string name="ai_opens_tab">在新标签页中</string>
     <string name="ai_method_own_key">我的 API 密钥</string>
     <string name="ai_method_provided">由 Flexi-Note 提供</string>
+    <string name="ai_method_on_device_note">无需密钥或方案，可离线使用。只读取你输入的文字，不看笔记中的图片。可以新建、查找和打开笔记，以及向笔记添加文字。</string>
+    <string name="ai_ondevice_limited">设备端 AI 只以文字回答。批改和含图片的请求需要用密钥或方案连接的 AI。</string>
     <string name="ai_method_soon">尚未就绪</string>
     <string name="ai_method_ai_plan">仅限 AI 方案</string>
     <string name="ai_no_tokens">AI 令牌已用完。</string>
@@ -542,7 +544,7 @@
     <string name="ai_unavailable">目前无法通过 Flexi-Note 使用这个 AI。请选择其他公司，或稍后再试。</string>
     <string name="ai_overloaded">AI 公司的服务器目前繁忙。请稍后再试。</string>
     <string name="plan_title">方案</string>
-    <string name="plan_intro">最多 %1$d 篇笔记免费。Plus 方案起可使用无限笔记、同步和 AI；AI 方案包含 AI 令牌。</string>
+    <string name="plan_intro">最多 %1$d 篇笔记免费。Plus 增加无限笔记、同步和 AI；AI 方案包含 AI 令牌。</string>
     <string name="plan_free">Free</string>
     <string name="plan_plus">Plus</string>
     <string name="plan_ai">AI</string>
@@ -554,7 +556,7 @@
     <string name="plan_current">当前方案</string>
     <string name="plan_view">查看方案</string>
     <string name="plan_change">更改方案</string>
-    <string name="plan_change_terms">升级时，当前方案的剩余时间会立即折抵。降级时，更改在当前周期结束后生效。</string>
+    <string name="plan_change_terms">升级时，当前方案的剩余时间立即折抵。降级在当前周期结束后生效。</string>
     <string name="sync_needs_plus">同步功能从 Plus 方案开始提供。</string>
     <string name="notes_full_title">Free 方案最多可保存 %1$d 篇笔记</string>
     <string name="notes_full_message">请将一篇笔记移到回收站，或升级到 Plus 方案，以创建新笔记。</string>
@@ -586,7 +588,7 @@
     <string name="tokens_left_until">剩余 %1$s · 订阅有效期至 %2$s</string>
     <string name="tokens_unknown">无法查询。</string>
     <string name="tokens_buy">购买 %1$s 个令牌</string>
-    <string name="tokens_refund">购买的令牌一旦开始使用即不予退款。未使用的购买可在 7 天内退款。</string>
+    <string name="tokens_refund">已使用的令牌不可退款。未使用的购买可在 7 天内退款。</string>
     <string name="ai_pass">测试口令</string>
     <string name="ai_pass_kept">口令已保存在此设备上。</string>
     <string name="ai_pass_clear">移除口令</string>
@@ -632,15 +634,17 @@
     <string name="action_note_info">笔记详情</string>
     <string name="action_writing_settings">书写设置</string>
     <string name="settings_finger_writes">也可用手指书写</string>
-    <string name="settings_finger_writes_desc">单指像笔一样书写，双指移动页面。</string>
+    <string name="settings_finger_writes_desc">单指书写，双指移动页面。</string>
+    <string name="palm_standard_desc">忽略笔靠近页面时和刚抬笔后的触摸，以及手掌大小的触摸。</string>
+    <string name="palm_strong_desc">与“标准”相同，但抬笔后忽略的时间更长，也忽略更窄的触摸。单指无作用，双指移动页面。</string>
     <string name="settings_pressure">跟随笔的压感</string>
     <string name="settings_pressure_desc">按得越用力，线条越粗。</string>
     <string name="settings_pen_button">用笔按钮打开工具菜单</string>
-    <string name="settings_pen_button_desc">笔悬停在页面上方时，按此次数点击笔按钮即可打开工具菜单。按住按钮书写时始终为擦除。</string>
+    <string name="settings_pen_button_desc">笔悬空时按此次数点击按钮。按住按钮书写始终为擦除。</string>
     <string name="settings_hand_languages">手写识别语言</string>
-    <string name="settings_hand_languages_desc">决定以哪些语言识别手写内容，用于搜索和转换为文本。每种语言的模型约 20 MB，只下载一次；识别在设备上完成。</string>
+    <string name="settings_hand_languages_desc">用于手写搜索和转换的语言。每个模型约 20 MB，只下载一次，在设备上运行。</string>
     <string name="settings_read_candidates">转换后显示其他识别结果</string>
-    <string name="settings_read_candidates_desc">手写转换为文本框后，像键盘一样在一栏中显示每行的其他识别结果，点一下即可改正。所选结果下次会直接使用。</string>
+    <string name="settings_read_candidates_desc">转换后，每行的其他识别结果会显示在一栏中。点按即可改正，所选结果会被记住。</string>
     <string name="read_line_previous">上一行</string>
     <string name="read_line_next">下一行</string>
     <string name="hand_model_ready">已下载</string>
@@ -648,12 +652,13 @@
     <string name="dial_clicks_one">单击一次</string>
     <string name="dial_clicks_two">点击两次</string>
     <string name="settings_custom_cursor">自定义光标</string>
-    <string name="settings_custom_cursor_desc">笔悬停在页面上方时，以与笔画同宽的圆环代替系统指针，显示落笔位置。</string>
+    <string name="settings_custom_cursor_desc">笔悬停时，用与笔刷同宽的圆环代替系统指针，显示落笔位置。</string>
     <string name="zoom_lock">锁定缩放</string>
     <string name="zoom_unlock">解除缩放锁定</string>
     <string name="action_zoom_in">放大</string>
     <string name="action_zoom_out">缩小</string>
     <string name="action_zoom_reset">实际大小</string>
+    <string name="settings_notes_app_desc">通过 S Pen 按钮和锁定屏幕打开新笔记，并可截取其后方的屏幕。</string>
     <string name="move_pages_title">移动到哪篇笔记？</string>
     <string name="move_pages_none">没有其他笔记。</string>
     <string name="pages_moved">已移到“%1$s”的末尾。</string>
@@ -731,7 +736,7 @@
     <string name="sync_connect_failed">无法连接</string>
     <string name="sync_copy_name">%s（来自此设备的副本）</string>
     <string name="sync_conflicts_title">两边都修改过的笔记</string>
-    <string name="sync_conflicts_hint">这些笔记在同步前分别在本设备和另一台设备上被修改。可以保留其中一个，或把两个合并为一个笔记：只有一方有的内容会保留，双方都有的内容只保留一份。未保留的一方将移至回收站并保留 30 天。</string>
+    <string name="sync_conflicts_hint">这些笔记在同步前于两台设备上都被修改过。保留其中一个，或合并两者：只有一方有的内容保留，双方都有的只保留一份。其余内容移至回收站，保留 30 天。</string>
     <string name="sync_conflicts_choose">选择要保留的</string>
     <string name="sync_conflict_here">本设备</string>
     <string name="sync_conflict_drive">来自云端</string>
@@ -758,10 +763,10 @@
     <string name="graph_parameters">参数</string>
     <string name="graph_parameters_hint">x 和 y 以外的字母（如 a、k）是可用滑块调节的数。</string>
     <string name="template_add">添加模板</string>
-    <string name="template_not_readable">这不是模板文件。需要 PDF 或模板 JSON 文件。</string>
+    <string name="template_not_readable">不是模板文件。请选择 PDF 或模板 JSON 文件。</string>
     <string name="template_missing">此模板的文件已丢失。</string>
     <string name="settings_templates">我的纸张模板</string>
-    <string name="templates_none">尚无。放入 PDF 或模板 JSON 文件即可成为模板。</string>
+    <string name="templates_none">暂无模板。请添加 PDF 或模板 JSON 文件。</string>
     <string name="template_delete_title">要删除此模板吗？</string>
     <string name="template_delete_desc">用它创建的页面会保持原样。</string>
     <string name="template_pdf_sheet">PDF 页</string>
@@ -797,7 +802,7 @@
     <string name="screen_record_start">开始</string>
     <string name="screen_record_stop">停止录制</string>
     <string name="screen_record_running">正在录制屏幕</string>
-    <string name="screen_record_hint">页面上的内容和书写会被录下；菜单、对话框和此卡片不会。应用切到后台时录制会结束。</string>
+    <string name="screen_record_hint">录制页面和你的书写，不录制菜单、对话框和此卡片。应用切到后台时录制停止。</string>
     <string name="screen_record_saved_title">录制已保存</string>
     <string name="screen_record_saved_text">“%1$s”已保存在 Movies/Flexi-Note，与设备的视频放在一起。</string>
     <string name="screen_record_share">分享</string>
@@ -809,7 +814,7 @@
     <string name="screen_share_no_way">此设备没有可打开的无线显示设置。</string>
     <string name="screen_share_onto">显示到</string>
     <string name="screen_share_area">显示的范围</string>
-    <string name="screen_share_hint">另一块屏幕上只显示笔记：不显示通知、其他应用、菜单和对话框。开始共享之前和结束之后，它照常显示整个设备的画面。</string>
+    <string name="screen_share_hint">另一块屏幕只显示笔记，不显示通知、其他应用、菜单或对话框。共享前后显示整个设备画面。</string>
     <string name="screen_share_running">正在共享屏幕</string>
     <string name="screen_share_held">共享已暂停</string>
     <string name="screen_share_hold">定住画面</string>
@@ -846,7 +851,7 @@
     <string name="tour_ai_text">在设置中连接 AI：输入自己的 API 密钥，或使用 AI 方案的代币。然后就可以询问页面内容，或让它检查你的解答。</string>
     <string name="tour_note_title">Flexi-Note 导览</string>
     <string name="about_tour_note">创建导览笔记</string>
-    <string name="about_tour_note_desc">逐一展示各项功能的笔记,可以随意书写试用</string>
+    <string name="about_tour_note_desc">逐一展示各项功能的笔记。可随意书写。</string>
     <string name="tour_note_welcome">这本笔记一页一个功能地展示 Flexi-Note 能做什么,功能本身就放在页面上:写一写、挪一挪、擦一擦。这里没有什么需要爱惜的。看完可以扔掉,在“设置 > 关于”里可以再次创建。</string>
     <string name="tour_note_write">工具栏里有随压力变化粗细的钢笔、粗细不变的圆珠笔、虚线和点线笔,还有垫在字迹下面的荧光笔。再次点按手中的工具可打开其设置;长按颜色或粗细可以更改。橡皮擦可以擦掉整条或部分笔画,在字迹上来回涂抹也能擦除。手掌放在屏幕上也没关系,只有笔会写。试试下面这几行。</string>
     <string name="tour_note_shape">形状工具可以画直线、箭头、方框、圆、三角形和菱形。也可以随手画一条线,在末尾按住笔不动:它会变成整齐的形状,保留笔的颜色和粗细;抬笔前移动笔可以调整大小。直尺沿边缘画直线。试试下面手绘的星星。</string>
@@ -880,4 +885,6 @@
     <string name="tour_note_ai">在设置中连接 AI,用自己的 API 密钥或 AI 套餐的代币。然后可以询问某一页、让它逐步检查解答,或让它把答案写进笔记。AI 写的内容有标记,可以找到并再次去掉。手写会直接被读取:随手写下问题就能问。</string>
     <string name="tour_note_sync_title">同步、备份和其他应用</string>
     <string name="tour_note_sync">在设置中连接 Google 云端硬盘,笔记可在设备间同步,也可以把全部内容保存为备份文件。可导入 PDF、Samsung Notes 文件和 Noteshelf 笔记本,手写原样保留;其他应用则导入 PDF。笔记可导出为 PDF 或图片分享。导览到此结束。这本笔记留着或扔掉都可以。</string>
+    <string name="ondevice_ready">已就绪。在本设备上离线总结、纠正和改写所选文字。</string>
+    <string name="meaning_ready">也能找到用其他说法写的笔记。已索引 %1$d 页。</string>
 </resources>

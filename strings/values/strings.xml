@@ -19,7 +19,7 @@
     <string name="action_add_page">Add page</string>
     <string name="action_add_page_other">Add another kind of page</string>
     <string name="action_back_to_library">Back to library</string>
-    <string name="save_failed">Your last changes could not be saved. Check that the device has free storage.</string>
+    <string name="save_failed">Couldn\'t save. Check the device\'s free storage.</string>
 
     <string name="page_indicator">%1$d / %2$d</string>
 
@@ -381,24 +381,24 @@
     <string name="settings_show_dates">Show dates in the library</string>
     <!-- The line under the switch for dates in the library. -->
     <string name="settings_show_dates_desc">When each note was last changed, under its name.</string>
-    <string name="settings_full_screen_desc">While a note is open, the clock and the buttons at the edges of the screen are put away. A swipe from the edge brings them back for a moment.</string>
+    <string name="settings_full_screen_desc">Hides the status bar and navigation bar while a note is open. Swipe from the edge to show them.</string>
     <string name="settings_back_goes">Back in a note</string>
     <string name="back_goes_close_library">Closes the tab and shows the library</string>
     <string name="back_goes_close_previous">Closes the tab and shows the tab looked at before</string>
     <string name="back_goes_keep_library">Keeps the tab open and shows the library</string>
     <string name="settings_kept_tabs">Note tabs kept ready</string>
-    <string name="settings_kept_tabs_desc">Tabs that are not shown keep their note loaded, so switching to them is instant. More tabs take more memory.</string>
+    <string name="settings_kept_tabs_desc">Hidden tabs stay loaded, so switching is instant. More tabs use more memory.</string>
     <string name="settings_customize_toolbar_desc">Which tools are on the toolbar, and in what order.</string>
     <string name="settings_toolbar_rows">Second toolbar row</string>
-    <string name="settings_toolbar_rows_desc">The colours, widths and pen kinds of the tool in hand on a row of their own under the tools. Off, they follow the tools on one row. Along a side the toolbar is one column either way.</string>
+    <string name="settings_toolbar_rows_desc">Colours, widths and pen types on their own row under the tools. Off, everything is on one row. Does not apply to a toolbar along a side.</string>
     <string name="settings_toolbar_align">Toolbar alignment</string>
-    <string name="settings_toolbar_align_desc">Where the tools sit when the toolbar is along the top or the bottom. Along a side it is one column.</string>
+    <string name="settings_toolbar_align_desc">Where the tools sit on a toolbar along the top or bottom.</string>
     <string name="toolbar_align_start">Left</string>
     <string name="toolbar_align_center">Centre</string>
     <string name="toolbar_align_end">Right</string>
     <string name="settings_side_notes">Show notes in the side list</string>
     <!-- The line under the switch for notes in the side list. -->
-    <string name="settings_side_notes_desc">Notes are listed on the left under the folders, not only in the grid.</string>
+    <string name="settings_side_notes_desc">Lists notes under the folders in the sidebar too.</string>
     <string name="settings_diagnostics">Diagnostics</string>
     <string name="diagnostics_export">Export logs and handwriting samples</string>
     <string name="diagnostics_export_failed">The logs could not be exported.</string>
@@ -413,7 +413,7 @@
     <string name="backup_saved">Backup saved.</string>
     <string name="backup_failed">The backup could not be saved.</string>
     <string name="restore_done">Notes restored: %1$d</string>
-    <string name="restore_none">Nothing to restore: every note in the backup is already here.</string>
+    <string name="restore_none">Nothing to restore. All notes in the backup are already here.</string>
     <string name="restore_not_backup">That file is not a Flexi-Note backup.</string>
     <string name="restore_failed">The backup could not be read.</string>
     <string name="settings_about">About</string>
@@ -443,7 +443,7 @@
     <string name="ai_grading_history_of">Grading history: %1$s</string>
     <string name="ai_grading_history_empty">No solution in this note has been graded yet.</string>
     <string name="ai_empty_title">Hand a part of your note to the AI</string>
-    <string name="ai_empty_text">Circle something with the lasso and press AI, or type a question below. The page in view goes along unless you take it off.</string>
+    <string name="ai_empty_text">Circle something with the lasso and press AI, or type a question below. The page in view is sent too unless you remove it.</string>
     <string name="ai_input_hint">Ask anything</string>
     <string name="ai_send">Send</string>
     <string name="ai_stop">Stop</string>
@@ -501,7 +501,7 @@
     <string name="quick_insert">Put the result into the note</string>
     <string name="ai_apply_now">Apply AI edits right away</string>
     <string name="ai_use_web">Let the AI use the web</string>
-    <string name="ai_use_web_note">It can look things up, and bring pictures, videos and sounds into the note. What it searches for goes to the AI company and to Wikimedia Commons.</string>
+    <string name="ai_use_web_note">Looks things up and adds pictures, videos and sounds to the note. Search terms go to the AI company and Wikimedia Commons.</string>
     <string name="scope_region">%1$s, part of page %2$d</string>
     <string name="scope_page">%1$s, page %2$d</string>
     <string name="scope_current_page">Page in view</string>
@@ -533,8 +533,8 @@
     <string name="quick_reset_text">Quick requests you made are deleted and the original two come back.</string>
     <string name="quick_none">No quick requests.</string>
     <string name="ai_consent_title">Before the first request</string>
-    <string name="ai_consent_text">The parts of your notes you hand over are turned into pictures and sent to %1$s with the key you put in. The name of the note, the page number and what you type go with them. Nothing else of your notes is sent. What %1$s does with them is set by its own terms.</string>
-    <string name="ai_consent_text_provided">The parts of your notes you hand over are turned into pictures and sent to %1$s through the Flexi-Note server, which keeps none of it. The name of the note, the page number and what you type go with them. Nothing else of your notes is sent. What %1$s does with them is set by its own terms.</string>
+    <string name="ai_consent_text">The parts of the note you send are converted to pictures and sent to %1$s with your key. The note\'s name, page number and your text go with them; nothing else is sent. %1$s handles them under its own terms.</string>
+    <string name="ai_consent_text_provided">The parts of the note you send are converted to pictures and sent to %1$s through the Flexi-Note server, which stores nothing. The note\'s name, page number and your text go with them; nothing else is sent. %1$s handles them under its own terms.</string>
     <string name="ai_consent_agree">Agree and send</string>
     <string name="grading_wait_solution">Circle the solution in the note with the lasso, then press AI and “Use as the solution to grade”.</string>
     <string name="grading_wait_problem">Circle the problem with the lasso, then press AI and “Add as the problem”. It can be in another tab or window.</string>
@@ -570,8 +570,8 @@
     <string name="ai_method_own_key">My API key</string>
     <string name="ai_method_provided">Provided by Flexi-Note</string>
     <string name="ai_method_on_device">On this device (Gemini Nano)</string>
-    <string name="ai_method_on_device_note">No connection, key or plan. It reads what you type, not the pictures of your notes, and it can make notes, find them, add text at their end and open them.</string>
-    <string name="ai_ondevice_limited">The AI on this device answers in words only. Checking a solution and requests with pictures need an AI connected with a key or a plan.</string>
+    <string name="ai_method_on_device_note">Works offline without a key or plan. Reads your typed text only, not the note\'s pictures. Can make, find and open notes and add text to them.</string>
+    <string name="ai_ondevice_limited">The on-device AI answers in text only. Grading and requests with pictures need an AI connected with a key or plan.</string>
     <!-- What the system shows the user about the app's AppFunctions (xml/app_metadata.xml). -->
     <string name="appfunctions_display_description">Make, find and open notes, and add text to a note, through the assistant.</string>
     <string name="ai_method_soon">Not ready yet</string>
@@ -579,11 +579,11 @@
     <string name="ai_no_tokens">No AI tokens left.</string>
     <string name="ai_not_subscribed">The AI starts with the Plus plan.</string>
     <string name="ai_busy">Two answers are already on the way. Wait for one to finish.</string>
-    <string name="ai_unavailable">This AI isn\'t available through Flexi-Note right now. Choose another company, or try again later.</string>
+    <string name="ai_unavailable">This AI isn\'t available through Flexi-Note right now. Choose another company or try again later.</string>
     <!-- The company's servers answered 5xx or "overloaded", or the relay could not reach them, after the app had asked again a few times. -->
     <string name="ai_overloaded">The AI company\'s servers are overloaded right now. Try again in a moment.</string>
     <string name="plan_title">Plans</string>
-    <string name="plan_intro">Up to %1$d notes are free. Unlimited notes, sync and the AI start with Plus; the AI plan includes AI tokens.</string>
+    <string name="plan_intro">Up to %1$d notes are free. Plus adds unlimited notes, sync and the AI; the AI plan includes AI tokens.</string>
     <string name="plan_free">Free</string>
     <string name="plan_plus">Plus</string>
     <string name="plan_ai">AI</string>
@@ -595,7 +595,7 @@
     <string name="plan_current">Current plan</string>
     <string name="plan_view">See plans</string>
     <string name="plan_change">Change plan</string>
-    <string name="plan_change_terms">Moving up, the time left on your current plan is credited at once. Moving down, the change takes effect when the current period ends.</string>
+    <string name="plan_change_terms">Upgrading credits the time left on your current plan at once. Downgrading takes effect at the end of the current period.</string>
     <string name="sync_needs_plus">Sync starts with the Plus plan.</string>
     <string name="notes_full_title">The Free plan holds up to %1$d notes</string>
     <string name="notes_full_message">Put a note in the trash, or move up to the Plus plan, to make another.</string>
@@ -630,7 +630,7 @@
     <string name="tokens_left_until">%1$s left · subscription runs to %2$s</string>
     <string name="tokens_unknown">Could not be checked.</string>
     <string name="tokens_buy">Buy %1$s tokens</string>
-    <string name="tokens_refund">Tokens you buy are not refunded once you start using them. A purchase you have not used can be refunded within 7 days.</string>
+    <string name="tokens_refund">Tokens cannot be refunded once used. Unused purchases can be refunded within 7 days.</string>
     <string name="ai_pass">Test pass</string>
     <string name="ai_pass_kept">The pass is kept on this device.</string>
     <string name="ai_pass_clear">Remove pass</string>
@@ -696,25 +696,25 @@
     <string name="action_writing_settings">Writing settings</string>
     <string name="settings_finger_writes">Write with a finger too</string>
     <!-- The line under the finger-writing switch. -->
-    <string name="settings_finger_writes_desc">One finger writes as the pen does. Two fingers move the page.</string>
+    <string name="settings_finger_writes_desc">One finger writes; two fingers move the page.</string>
     <string name="settings_palm_rejection">Palm rejection</string>
     <!-- The three choices of palm rejection and the line under each. -->
     <string name="palm_off">Off</string>
     <string name="palm_off_desc">Touches are ignored only while the pen is on the page.</string>
     <string name="palm_standard">Standard</string>
-    <string name="palm_standard_desc">While the pen is near the page, and for a moment after it leaves, touches are taken for the hand. So is a touch as wide as a palm.</string>
+    <string name="palm_standard_desc">Ignores touches while the pen is near the page and just after it lifts, and any palm-sized touch.</string>
     <string name="palm_strong">Strong</string>
-    <string name="palm_strong_desc">As Standard, but for longer after the pen leaves and for narrower touches. One finger alone neither moves the page nor opens a menu; two fingers move it.</string>
+    <string name="palm_strong_desc">Like Standard, but for longer after the pen lifts and for narrower touches. One finger does nothing; two fingers move the page.</string>
     <string name="settings_pressure">Follow how hard the pen is pressed</string>
     <!-- The line under the pressure switch. -->
     <string name="settings_pressure_desc">Pressing harder makes the line wider.</string>
     <!-- The pen-button row of the writing settings: how many clicks in the air open the tool menu, and the line under it. -->
     <string name="settings_pen_button">Pen button opens the tool menu</string>
-    <string name="settings_pen_button_desc">Click the button this many times with the pen held above the page. Held while writing, the button always erases.</string>
+    <string name="settings_pen_button_desc">Click the button this many times with the pen in the air. Holding it while writing always erases.</string>
     <string name="settings_hand_languages">Handwriting languages</string>
-    <string name="settings_hand_languages_desc">Which languages handwriting is read as, for search and for turning it into text. Each model is about 20 MB and is fetched once; the reading itself stays on the device.</string>
+    <string name="settings_hand_languages_desc">Languages for handwriting search and conversion. Each model is about 20 MB, downloaded once, and runs on the device.</string>
     <string name="settings_read_candidates">Other readings after converting</string>
-    <string name="settings_read_candidates_desc">After handwriting is turned into a text box, the other ways each line could be read are shown in a bar, as a keyboard shows them, to fix a slip with a tap. What you pick is used from the start next time.</string>
+    <string name="settings_read_candidates_desc">After converting, each line\'s other possible readings appear in a bar. Tap one to fix a mistake; your pick is remembered.</string>
     <string name="read_line_previous">Previous line</string>
     <string name="read_line_next">Next line</string>
     <string name="hand_model_ready">Downloaded</string>
@@ -723,7 +723,7 @@
     <string name="dial_clicks_one">One click</string>
     <string name="dial_clicks_two">Two clicks</string>
     <string name="settings_custom_cursor">Custom cursor</string>
-    <string name="settings_custom_cursor_desc">With the pen held above the page, a ring as wide as the brush shows where it will land, in place of the pointer the system draws.</string>
+    <string name="settings_custom_cursor_desc">A ring the width of the brush shows where the hovering pen will land, instead of the system pointer.</string>
     <string name="zoom_lock">Lock the zoom</string>
     <string name="zoom_unlock">Unlock the zoom</string>
     <!-- The desktop's zoom buttons (desktopApp). -->
@@ -732,7 +732,7 @@
     <string name="action_zoom_reset">Actual size</string>
     <!-- The default notes app (Android 14, on devices that have the choice). -->
     <string name="settings_notes_app">Default notes app</string>
-    <string name="settings_notes_app_desc">As the default, Flexi-Note opens a new note at once from the stylus button and the lock screen shortcut, and can capture the screen behind the note.</string>
+    <string name="settings_notes_app_desc">Opens a new note from the S Pen button and the lock screen, and can capture the screen behind it.</string>
     <string name="notes_app_other">Another app</string>
     <string name="move_pages_title">Move to which note?</string>
     <string name="move_pages_none">There is no other note.</string>
@@ -815,7 +815,7 @@
     <string name="sync_connect_failed">Could not connect</string>
     <string name="sync_copy_name">%s (copy from this device)</string>
     <string name="sync_conflicts_title">Changed on both sides</string>
-    <string name="sync_conflicts_hint">These notes were changed on this device and on another before they synced. Keep one, or merge them into one note: what only one side has is kept, what both have is kept once. What is not kept goes to the trash, where it stays for 30 days.</string>
+    <string name="sync_conflicts_hint">These notes were changed on two devices before syncing. Keep one, or merge them: what only one has is kept, what both have is kept once. The rest goes to the trash for 30 days.</string>
     <string name="sync_conflicts_choose">Choose which to keep</string>
     <string name="sync_conflict_here">This device</string>
     <string name="sync_conflict_drive">From the drive</string>
@@ -842,10 +842,10 @@
     <string name="graph_parameters">Parameters</string>
     <string name="graph_parameters_hint">A letter other than x and y, such as a or k, is a number with a slider.</string>
     <string name="template_add">Add a template</string>
-    <string name="template_not_readable">That file is not a template. A PDF, or a JSON file of templates, is needed.</string>
+    <string name="template_not_readable">Not a template file. Choose a PDF or a template JSON file.</string>
     <string name="template_missing">The file of this template is gone.</string>
     <string name="settings_templates">My paper templates</string>
-    <string name="templates_none">None yet. A PDF, or a JSON file of templates, becomes one.</string>
+    <string name="templates_none">No templates yet. Add a PDF or a template JSON file.</string>
     <string name="template_delete_title">Delete this template?</string>
     <string name="template_delete_desc">Pages made with it keep what they have.</string>
     <string name="template_pdf_sheet">PDF sheet</string>
@@ -896,7 +896,7 @@
     <string name="screen_record_start">Start</string>
     <string name="screen_record_stop">Stop recording</string>
     <string name="screen_record_running">Recording the screen</string>
-    <string name="screen_record_hint">What is on the page and what you write go in; menus, dialogs and this card do not. The recording ends when the app goes behind another.</string>
+    <string name="screen_record_hint">Records the page and your writing, not menus, dialogs or this card. Recording stops when the app goes to the background.</string>
     <string name="screen_record_saved_title">Recording saved</string>
     <string name="screen_record_saved_text">“%1$s” is in Movies/Flexi-Note, with the device’s videos.</string>
     <string name="screen_record_share">Share</string>
@@ -908,7 +908,7 @@
     <string name="screen_share_no_way">This device has no wireless display settings to open.</string>
     <string name="screen_share_onto">Shown on</string>
     <string name="screen_share_area">What is shown</string>
-    <string name="screen_share_hint">The other screen shows only the note: no notifications, other apps, menus or dialogs. Before sharing starts and after it stops, it shows the whole device as usual.</string>
+    <string name="screen_share_hint">The other screen shows only the note, without notifications, other apps, menus or dialogs. Before and after sharing it shows the whole device.</string>
     <string name="screen_share_running">Sharing the screen</string>
     <string name="screen_share_held">Sharing paused</string>
     <string name="screen_share_margin">Edge margin</string>
@@ -954,7 +954,7 @@
     <!-- In tour_note_memo_s1..s3 the word in square brackets is hidden under tape; keep the brackets round one word of the sentence. -->
     <string name="tour_note_title">Tour of Flexi-Note</string>
     <string name="about_tour_note">Make the tour note</string>
-    <string name="about_tour_note_desc">A note that shows each feature, to write on and try</string>
+    <string name="about_tour_note_desc">A note that shows each feature. Write on it freely.</string>
     <string name="tour_note_welcome">This note shows what Flexi-Note does, a page at a time, with the thing itself on the page: write on it, move things, erase. Nothing here is precious. Throw it away when you are done; Settings > About makes it again.</string>
     <string name="tour_note_write">The toolbar holds a fountain pen whose line follows pressure, a ballpoint of one width, dashed and dotted pens, and a highlighter that lies under the writing. Tap the tool in hand once more for its settings; hold a colour or a width to change it. The eraser takes whole strokes or parts of them, and scribbling over writing erases it. Rest your palm on the screen: only the pen writes. Try the lines below.</string>
     <string name="tour_note_shape">The shape tool draws lines, arrows, boxes, circles, triangles and diamonds. Or draw any line and hold the pen still at its end: it becomes a tidy shape in the pen\'s colour and width; move the pen before lifting it to size it. The ruler draws straight lines along its edge. Try the star drawn by hand below.</string>
@@ -993,7 +993,7 @@
     <string name="ondevice_summarize">Summarize on this device</string>
     <string name="ondevice_proofread">Correct on this device</string>
     <string name="ondevice_rewrite">Rewrite on this device</string>
-    <string name="ondevice_ready">Ready. What you pick is summarized, corrected or rewritten on this device, with no connection.</string>
+    <string name="ondevice_ready">Ready. Summarizes, corrects and rewrites selected text on this device, offline.</string>
     <string name="ondevice_downloadable">Download the model once to use it</string>
     <string name="ondevice_downloading">Downloading the model… %1$d%%</string>
     <string name="ondevice_download_started">The model is being downloaded. Try again when it is done.</string>
@@ -1004,5 +1004,5 @@
     <string name="ondevice_too_long">Too much text at once. Pick less.</string>
     <string name="ondevice_failed">The AI on the device could not do it.</string>
     <string name="meaning_search">Search by meaning</string>
-    <string name="meaning_ready">Search also finds notes that say it in other words. %1$d pages indexed.</string>
+    <string name="meaning_ready">Also finds notes that say it in other words. %1$d pages indexed.</string>
 </resources>

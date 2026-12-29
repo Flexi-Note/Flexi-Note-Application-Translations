@@ -15,7 +15,7 @@
     <string name="action_add_page">新增頁面</string>
     <string name="action_add_page_other">新增其他類型的頁面</string>
     <string name="action_back_to_library">返回書庫</string>
-    <string name="save_failed">無法儲存最近的變更。請確認裝置還有可用空間。</string>
+    <string name="save_failed">無法儲存。請檢查裝置的可用空間。</string>
 
     <string name="action_cancel">取消</string>
     <string name="action_close">關閉</string>
@@ -348,23 +348,23 @@
     <string name="settings_library_root">書庫版面</string>
     <string name="settings_show_dates">在書庫顯示日期</string>
     <string name="settings_show_dates_desc">在筆記名稱下方顯示最後修改時間。</string>
-    <string name="settings_full_screen_desc">開啟筆記時隱藏螢幕邊緣的時鐘和按鈕。從邊緣滑動可暫時顯示。</string>
+    <string name="settings_full_screen_desc">開啟筆記時隱藏狀態列和導覽列。從邊緣滑動可顯示。</string>
     <string name="settings_back_goes">筆記中的「返回」</string>
     <string name="back_goes_close_library">關閉分頁並顯示書庫</string>
     <string name="back_goes_close_previous">關閉分頁並顯示先前檢視的分頁</string>
     <string name="back_goes_keep_library">保留分頁並顯示書庫</string>
     <string name="settings_kept_tabs">保持就緒的筆記分頁</string>
-    <string name="settings_kept_tabs_desc">未顯示的分頁也保持筆記已載入，切換過去時立即開啟。分頁越多，佔用記憶體越多。</string>
+    <string name="settings_kept_tabs_desc">隱藏的分頁保持已載入，切換即時完成。分頁越多，佔用記憶體越多。</string>
     <string name="settings_customize_toolbar_desc">決定工具列上放哪些工具以及順序。</string>
     <string name="settings_toolbar_rows">工具列第二列</string>
-    <string name="settings_toolbar_rows_desc">將目前工具的顏色、粗細和筆的種類放在工具下方單獨一列。關閉後與工具同在一列。放在側邊的工具列無論如何都是一欄。</string>
+    <string name="settings_toolbar_rows_desc">顏色、粗細和筆的種類單獨一列，位於工具下方。關閉後全部在同一列。不適用於側邊工具列。</string>
     <string name="settings_toolbar_align">工具列對齊</string>
-    <string name="settings_toolbar_align_desc">工具列在頂部或底部時工具的位置。放在側邊時為一欄。</string>
+    <string name="settings_toolbar_align_desc">工具列在頂部或底部時工具的位置。</string>
     <string name="toolbar_align_start">靠左</string>
     <string name="toolbar_align_center">置中</string>
     <string name="toolbar_align_end">靠右</string>
     <string name="settings_side_notes">在側邊清單顯示筆記</string>
-    <string name="settings_side_notes_desc">左側清單中在資料夾下方也顯示筆記。</string>
+    <string name="settings_side_notes_desc">側欄的資料夾下方也列出筆記。</string>
     <string name="settings_diagnostics">診斷</string>
     <string name="diagnostics_export">匯出記錄檔和手寫樣本</string>
     <string name="diagnostics_export_failed">無法匯出記錄檔。</string>
@@ -379,7 +379,7 @@
     <string name="backup_saved">備份已儲存。</string>
     <string name="backup_failed">無法儲存備份。</string>
     <string name="restore_done">已還原 %1$d 份筆記</string>
-    <string name="restore_none">沒有需要還原的項目：備份中的筆記都已存在。</string>
+    <string name="restore_none">沒有需要還原的項目。備份中的筆記都已存在。</string>
     <string name="restore_not_backup">這個檔案不是 Flexi-Note 的備份。</string>
     <string name="restore_failed">無法讀取備份。</string>
     <string name="settings_about">關於</string>
@@ -408,7 +408,7 @@
     <string name="ai_grading_history_of">批改記錄：%1$s</string>
     <string name="ai_grading_history_empty">這份筆記還沒有批改過任何解答。</string>
     <string name="ai_empty_title">把筆記的一部分交給 AI</string>
-    <string name="ai_empty_text">用套索圈選內容後按 AI，或在下方輸入問題。除非你取消，目前看到的頁面會一起送出。</string>
+    <string name="ai_empty_text">用套索圈選內容後按 AI，或在下方輸入問題。除非移除，目前的頁面也會一起送出。</string>
     <string name="ai_input_hint">想問什麼都可以</string>
     <string name="ai_send">傳送</string>
     <string name="ai_stop">停止</string>
@@ -466,7 +466,7 @@
     <string name="quick_insert">將結果放入筆記</string>
     <string name="ai_apply_now">立即套用 AI 的編輯</string>
     <string name="ai_use_web">允許 AI 使用網路</string>
-    <string name="ai_use_web_note">AI 可以上網查找，並把圖片、影片和聲音放進筆記。搜尋的字詞會傳送給 AI 公司和維基共享資源。</string>
+    <string name="ai_use_web_note">上網查找，並把圖片、影片和聲音加入筆記。搜尋字詞會傳送給 AI 公司和維基共享資源。</string>
     <string name="scope_region">%1$s，第 %2$d 頁的一部分</string>
     <string name="scope_page">%1$s，第 %2$d 頁</string>
     <string name="scope_current_page">目前頁面</string>
@@ -498,8 +498,8 @@
     <string name="quick_reset_text">你建立的快速指令會被刪除，並恢復原本的兩個。</string>
     <string name="quick_none">沒有快速指令。</string>
     <string name="ai_consent_title">第一次送出之前</string>
-    <string name="ai_consent_text">你交出的筆記部分會轉成圖片，並以你輸入的金鑰送至 %1$s。筆記名稱、頁碼和你輸入的文字也會一併送出。筆記的其他內容不會送出。%1$s 如何處理這些資料，依其自身的條款而定。</string>
-    <string name="ai_consent_text_provided">你交出的筆記部分會轉成圖片，經由 Flexi-Note 伺服器送至 %1$s；伺服器不會保留任何內容。筆記名稱、頁碼和你輸入的文字也會一併送出。筆記的其他內容不會送出。%1$s 如何處理這些資料，依其自身的條款而定。</string>
+    <string name="ai_consent_text">你送出的筆記部分會轉成圖片，並以你的金鑰送至 %1$s。筆記名稱、頁碼和你輸入的文字會一併送出，其他內容不會送出。%1$s 依其自身條款處理這些資料。</string>
+    <string name="ai_consent_text_provided">你送出的筆記部分會轉成圖片，經由不保留任何內容的 Flexi-Note 伺服器送至 %1$s。筆記名稱、頁碼和你輸入的文字會一併送出，其他內容不會送出。%1$s 依其自身條款處理這些資料。</string>
     <string name="ai_consent_agree">同意並送出</string>
     <string name="grading_wait_solution">在筆記中用套索圈選解答，然後按 AI 並選擇「作為要批改的解答」。</string>
     <string name="grading_wait_problem">用套索圈選題目，然後按 AI 並選擇「作為題目加入」。題目可以在其他分頁或視窗中。</string>
@@ -534,6 +534,8 @@
     <string name="ai_opens_tab">在新分頁</string>
     <string name="ai_method_own_key">我的 API 金鑰</string>
     <string name="ai_method_provided">由 Flexi-Note 提供</string>
+    <string name="ai_method_on_device_note">不需金鑰或方案，可離線使用。只讀取你輸入的文字，不看筆記中的圖片。可以新增、尋找和開啟筆記，以及在筆記中加入文字。</string>
+    <string name="ai_ondevice_limited">裝置端 AI 只以文字回答。批改和含圖片的要求需要以金鑰或方案連接的 AI。</string>
     <string name="ai_method_soon">尚未推出</string>
     <string name="ai_method_ai_plan">僅限 AI 方案</string>
     <string name="ai_no_tokens">AI Token 已用完。</string>
@@ -542,7 +544,7 @@
     <string name="ai_unavailable">目前無法透過 Flexi-Note 使用這個 AI。請選擇其他公司，或稍後再試。</string>
     <string name="ai_overloaded">AI 公司的伺服器目前繁忙。請稍後再試。</string>
     <string name="plan_title">方案</string>
-    <string name="plan_intro">最多 %1$d 份筆記免費。Plus 方案起可使用無限筆記、同步和 AI；AI 方案則包含 AI Token。</string>
+    <string name="plan_intro">最多 %1$d 份筆記免費。Plus 增加無限筆記、同步和 AI；AI 方案包含 AI Token。</string>
     <string name="plan_free">Free</string>
     <string name="plan_plus">Plus</string>
     <string name="plan_ai">AI</string>
@@ -554,7 +556,7 @@
     <string name="plan_current">目前方案</string>
     <string name="plan_view">查看方案</string>
     <string name="plan_change">變更方案</string>
-    <string name="plan_change_terms">升級時，目前方案剩餘的時間會立即折抵。降級時，變更會在目前週期結束後生效。</string>
+    <string name="plan_change_terms">升級時，目前方案剩餘的時間立即折抵。降級在目前週期結束後生效。</string>
     <string name="sync_needs_plus">同步功能自 Plus 方案起提供。</string>
     <string name="notes_full_title">Free 方案最多可存放 %1$d 份筆記</string>
     <string name="notes_full_message">請將筆記移至垃圾桶，或升級到 Plus 方案，才能再建立筆記。</string>
@@ -586,7 +588,7 @@
     <string name="tokens_left_until">剩餘 %1$s 個 · 訂閱有效至 %2$s</string>
     <string name="tokens_unknown">無法查詢。</string>
     <string name="tokens_buy">購買 %1$s 個 Token</string>
-    <string name="tokens_refund">購買的 Token 一旦開始使用即不可退款。尚未使用的購買項目可在 7 天內退款。</string>
+    <string name="tokens_refund">已使用的 Token 不可退款。未使用的購買項目可在 7 天內退款。</string>
     <string name="ai_pass">測試通行碼</string>
     <string name="ai_pass_kept">通行碼已儲存在這部裝置上。</string>
     <string name="ai_pass_clear">移除通行碼</string>
@@ -632,15 +634,17 @@
     <string name="action_note_info">筆記資訊</string>
     <string name="action_writing_settings">書寫設定</string>
     <string name="settings_finger_writes">也可用手指書寫</string>
-    <string name="settings_finger_writes_desc">單指像筆一樣書寫，雙指移動頁面。</string>
+    <string name="settings_finger_writes_desc">單指書寫，雙指移動頁面。</string>
+    <string name="palm_standard_desc">忽略筆靠近頁面時和剛抬筆後的觸碰，以及手掌大小的觸碰。</string>
+    <string name="palm_strong_desc">與「標準」相同，但抬筆後忽略的時間更長，也忽略更窄的觸碰。單指無作用，雙指移動頁面。</string>
     <string name="settings_pressure">依筆壓調整粗細</string>
     <string name="settings_pressure_desc">按得越用力，線條越粗。</string>
     <string name="settings_pen_button">用筆按鈕開啟工具選單</string>
-    <string name="settings_pen_button_desc">筆懸停在頁面上方時，按此次數點擊筆按鈕即可開啟工具選單。按住按鈕書寫時一律為擦除。</string>
+    <string name="settings_pen_button_desc">筆懸空時按此次數點擊按鈕。按住按鈕書寫一律為擦除。</string>
     <string name="settings_hand_languages">手寫辨識語言</string>
-    <string name="settings_hand_languages_desc">決定以哪些語言辨識手寫內容，用於搜尋和轉換為文字。每種語言的模型約 20 MB，只下載一次；辨識在裝置上完成。</string>
+    <string name="settings_hand_languages_desc">用於手寫搜尋和轉換的語言。每個模型約 20 MB，只下載一次，在裝置上執行。</string>
     <string name="settings_read_candidates">轉換後顯示其他辨識結果</string>
-    <string name="settings_read_candidates_desc">手寫轉換為文字方塊後，像鍵盤一樣在一列中顯示每行的其他辨識結果，點一下即可改正。所選結果下次會直接使用。</string>
+    <string name="settings_read_candidates_desc">轉換後，每行的其他辨識結果會顯示在一列中。點一下即可改正，所選結果會被記住。</string>
     <string name="read_line_previous">上一行</string>
     <string name="read_line_next">下一行</string>
     <string name="hand_model_ready">已下載</string>
@@ -648,12 +652,13 @@
     <string name="dial_clicks_one">點擊一次</string>
     <string name="dial_clicks_two">點擊兩次</string>
     <string name="settings_custom_cursor">自訂游標</string>
-    <string name="settings_custom_cursor_desc">筆懸停在頁面上方時，以與筆畫同寬的圓環代替系統指標，顯示落筆位置。</string>
+    <string name="settings_custom_cursor_desc">筆懸停時，以與筆刷同寬的圓環代替系統指標，顯示落筆位置。</string>
     <string name="zoom_lock">鎖定縮放</string>
     <string name="zoom_unlock">解除縮放鎖定</string>
     <string name="action_zoom_in">放大</string>
     <string name="action_zoom_out">縮小</string>
     <string name="action_zoom_reset">實際大小</string>
+    <string name="settings_notes_app_desc">從 S Pen 按鈕和鎖定畫面開啟新筆記，並可擷取其後方的畫面。</string>
     <string name="move_pages_title">要移到哪份筆記？</string>
     <string name="move_pages_none">沒有其他筆記。</string>
     <string name="pages_moved">已移到「%1$s」的最後。</string>
@@ -731,7 +736,7 @@
     <string name="sync_connect_failed">無法連接</string>
     <string name="sync_copy_name">%s（這部裝置的副本）</string>
     <string name="sync_conflicts_title">兩邊都修改過的筆記</string>
-    <string name="sync_conflicts_hint">這些筆記在同步前分別在此裝置和另一台裝置上被修改。可以保留其中一個，或把兩個合併成一個筆記：只有一方有的內容會保留，雙方都有的內容只保留一份。未保留的一方會移到垃圾桶並保留 30 天。</string>
+    <string name="sync_conflicts_hint">這些筆記在同步前於兩台裝置上都被修改過。保留其中一個，或合併兩者：只有一方有的內容會保留，雙方都有的只保留一份。其餘內容移至垃圾桶，保留 30 天。</string>
     <string name="sync_conflicts_choose">選擇要保留的</string>
     <string name="sync_conflict_here">此裝置</string>
     <string name="sync_conflict_drive">來自雲端</string>
@@ -758,10 +763,10 @@
     <string name="graph_parameters">參數</string>
     <string name="graph_parameters_hint">x 和 y 以外的字母（如 a、k）是可用滑桿調整的數。</string>
     <string name="template_add">新增範本</string>
-    <string name="template_not_readable">這不是範本檔案。需要 PDF 或範本 JSON 檔案。</string>
+    <string name="template_not_readable">不是範本檔案。請選擇 PDF 或範本 JSON 檔案。</string>
     <string name="template_missing">此範本的檔案已遺失。</string>
     <string name="settings_templates">我的紙張範本</string>
-    <string name="templates_none">尚無。放入 PDF 或範本 JSON 檔案即可成為範本。</string>
+    <string name="templates_none">尚無範本。請新增 PDF 或範本 JSON 檔案。</string>
     <string name="template_delete_title">要刪除此範本嗎？</string>
     <string name="template_delete_desc">用它建立的頁面會保持原樣。</string>
     <string name="template_pdf_sheet">PDF 頁</string>
@@ -797,7 +802,7 @@
     <string name="screen_record_start">開始</string>
     <string name="screen_record_stop">停止錄製</string>
     <string name="screen_record_running">正在錄製畫面</string>
-    <string name="screen_record_hint">頁面上的內容和書寫會被錄下；選單、對話框和這張卡片不會。應用程式退到背景時錄製會結束。</string>
+    <string name="screen_record_hint">錄製頁面和你的書寫，不錄製選單、對話框和這張卡片。應用程式退到背景時錄製停止。</string>
     <string name="screen_record_saved_title">錄製已儲存</string>
     <string name="screen_record_saved_text">「%1$s」已存在 Movies/Flexi-Note，與裝置的影片放在一起。</string>
     <string name="screen_record_share">分享</string>
@@ -809,7 +814,7 @@
     <string name="screen_share_no_way">此裝置沒有可開啟的無線顯示設定。</string>
     <string name="screen_share_onto">顯示到</string>
     <string name="screen_share_area">顯示的範圍</string>
-    <string name="screen_share_hint">另一個螢幕上只顯示筆記：不顯示通知、其他應用程式、選單和對話框。開始分享之前和結束之後，它照常顯示整個裝置的畫面。</string>
+    <string name="screen_share_hint">另一個螢幕只顯示筆記，不顯示通知、其他應用程式、選單或對話框。分享前後顯示整個裝置的畫面。</string>
     <string name="screen_share_running">正在分享螢幕</string>
     <string name="screen_share_held">分享已暫停</string>
     <string name="screen_share_hold">定住畫面</string>
@@ -846,7 +851,7 @@
     <string name="tour_ai_text">在設定中連接 AI：輸入自己的 API 金鑰，或使用 AI 方案的代幣。然後就可以詢問頁面內容，或讓它檢查你的解答。</string>
     <string name="tour_note_title">Flexi-Note 導覽</string>
     <string name="about_tour_note">建立導覽筆記</string>
-    <string name="about_tour_note_desc">逐一展示各項功能的筆記,可以隨意書寫試用</string>
+    <string name="about_tour_note_desc">逐一展示各項功能的筆記。可隨意書寫。</string>
     <string name="tour_note_welcome">這本筆記一頁一個功能地展示 Flexi-Note 能做什麼,功能本身就放在頁面上:寫一寫、挪一挪、擦一擦。這裡沒有什麼需要愛惜的。看完可以丟掉,在「設定 > 關於」裡可以再次建立。</string>
     <string name="tour_note_write">工具列裡有隨壓力變化粗細的鋼筆、粗細不變的原子筆、虛線和點線筆,還有墊在字跡下面的螢光筆。再次點按手中的工具可開啟其設定;長按顏色或粗細可以更改。橡皮擦可以擦掉整條或部分筆畫,在字跡上來回塗抹也能擦除。手掌放在螢幕上也沒關係,只有筆會寫。試試下面這幾行。</string>
     <string name="tour_note_shape">形狀工具可以畫直線、箭頭、方框、圓、三角形和菱形。也可以隨手畫一條線,在末尾按住筆不動:它會變成整齊的形狀,保留筆的顏色和粗細;抬筆前移動筆可以調整大小。直尺沿邊緣畫直線。試試下面手繪的星星。</string>
@@ -880,4 +885,6 @@
     <string name="tour_note_ai">在設定中連接 AI,用自己的 API 金鑰或 AI 方案的代幣。然後可以詢問某一頁、讓它逐步檢查解答,或讓它把答案寫進筆記。AI 寫的內容有標記,可以找到並再次移除。手寫會直接被讀取:隨手寫下問題就能問。</string>
     <string name="tour_note_sync_title">同步、備份和其他應用程式</string>
     <string name="tour_note_sync">在設定中連接 Google 雲端硬碟,筆記可在裝置間同步,也可以把全部內容存成備份檔。可匯入 PDF、Samsung Notes 檔案和 Noteshelf 筆記本,手寫原樣保留;其他應用程式則匯入 PDF。筆記可匯出為 PDF 或圖片分享。導覽到此結束。這本筆記留著或丟掉都可以。</string>
+    <string name="ondevice_ready">已就緒。在此裝置上離線摘要、校正和改寫所選文字。</string>
+    <string name="meaning_ready">也能找到用其他說法寫的筆記。已建立 %1$d 頁索引。</string>
 </resources>
