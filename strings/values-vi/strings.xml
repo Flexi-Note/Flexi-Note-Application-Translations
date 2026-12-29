@@ -757,6 +757,15 @@
     <string name="lasso_free">Tự do</string>
     <string name="lasso_box">Khung</string>
     <string name="option_shape_snap">Bám vào hình khác</string>
+    <string name="shape_outline">Đường viền</string>
+    <string name="shape_fill">Tô màu</string>
+    <string name="shape_fill_see_through">Tô màu trong mờ</string>
+    <string name="fill_none">Không tô màu</string>
+    <string name="fill_color_slot">Màu tô %1$d</string>
+    <string name="slot_fill_title">Màu tô</string>
+    <string name="color_none">Không</string>
+    <string name="action_pick_screen_color">Lấy màu từ màn hình</string>
+    <string name="pick_color_hint">Chạm vào màu bạn muốn rồi nhấc ngón tay</string>
     <string name="graph_axes">Trục</string>
     <string name="graph_grid">Lưới</string>
     <string name="graph_numbers">Số</string>

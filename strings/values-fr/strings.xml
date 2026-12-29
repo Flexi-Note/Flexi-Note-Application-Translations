@@ -785,6 +785,15 @@
     <string name="lasso_free">Libre</string>
     <string name="lasso_box">Rectangle</string>
     <string name="option_shape_snap">Aimanter aux autres formes</string>
+    <string name="shape_outline">Contour</string>
+    <string name="shape_fill">Remplissage</string>
+    <string name="shape_fill_see_through">Remplissage translucide</string>
+    <string name="fill_none">Sans remplissage</string>
+    <string name="fill_color_slot">Couleur de remplissage %1$d</string>
+    <string name="slot_fill_title">Couleur de remplissage</string>
+    <string name="color_none">Aucun</string>
+    <string name="action_pick_screen_color">Prélever une couleur à l\'écran</string>
+    <string name="pick_color_hint">Touchez la couleur voulue, puis levez le doigt</string>
     <string name="graph_axes">Axes</string>
     <string name="graph_grid">Grille</string>
     <string name="graph_numbers">Nombres</string>

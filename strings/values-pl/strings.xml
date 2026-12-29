@@ -799,6 +799,15 @@
     <string name="lasso_free">Pętla</string>
     <string name="lasso_box">Ramka</string>
     <string name="option_shape_snap">Przyciągaj do innych kształtów</string>
+    <string name="shape_outline">Obrys</string>
+    <string name="shape_fill">Wypełnienie</string>
+    <string name="shape_fill_see_through">Półprzezroczyste wypełnienie</string>
+    <string name="fill_none">Bez wypełnienia</string>
+    <string name="fill_color_slot">Kolor wypełnienia %1$d</string>
+    <string name="slot_fill_title">Kolor wypełnienia</string>
+    <string name="color_none">Brak</string>
+    <string name="action_pick_screen_color">Pobierz kolor z ekranu</string>
+    <string name="pick_color_hint">Dotknij wybranego koloru i unieś palec</string>
     <string name="graph_axes">Osie</string>
     <string name="graph_grid">Siatka</string>
     <string name="graph_numbers">Liczby</string>

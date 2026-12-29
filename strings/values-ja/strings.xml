@@ -757,6 +757,15 @@
     <string name="lasso_free">自由形</string>
     <string name="lasso_box">長方形</string>
     <string name="option_shape_snap">他の図形に吸着</string>
+    <string name="shape_outline">輪郭線</string>
+    <string name="shape_fill">塗りつぶし</string>
+    <string name="shape_fill_see_through">半透明の塗りつぶし</string>
+    <string name="fill_none">塗りつぶしなし</string>
+    <string name="fill_color_slot">塗りつぶしの色 %1$d</string>
+    <string name="slot_fill_title">塗りつぶしの色</string>
+    <string name="color_none">なし</string>
+    <string name="action_pick_screen_color">画面から色を取得</string>
+    <string name="pick_color_hint">使いたい色に触れて指を離してください</string>
     <string name="graph_axes">軸</string>
     <string name="graph_grid">グリッド</string>
     <string name="graph_numbers">数値</string>

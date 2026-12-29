@@ -794,6 +794,15 @@
     <string name="lasso_free">자유형</string>
     <string name="lasso_box">사각형</string>
     <string name="option_shape_snap">다른 도형에 맞춤</string>
+    <string name="shape_outline">윤곽선</string>
+    <string name="shape_fill">채우기</string>
+    <string name="shape_fill_see_through">반투명 채우기</string>
+    <string name="fill_none">채우기 없음</string>
+    <string name="fill_color_slot">채우기 색상 %1$d</string>
+    <string name="slot_fill_title">채우기 색상</string>
+    <string name="color_none">없음</string>
+    <string name="action_pick_screen_color">화면에서 색상 선택</string>
+    <string name="pick_color_hint">원하는 색상을 누른 뒤 손을 떼세요</string>
     <string name="graph_axes">축</string>
     <string name="graph_grid">격자</string>
     <string name="graph_numbers">숫자</string>

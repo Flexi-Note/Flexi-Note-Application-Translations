@@ -836,6 +836,18 @@
     <string name="lasso_free">Loop</string>
     <string name="lasso_box">Box</string>
     <string name="option_shape_snap">Snap to other shapes</string>
+    <string name="shape_outline">Outline</string>
+    <string name="shape_fill">Fill</string>
+    <string name="shape_fill_see_through">See-through fill</string>
+    <string name="fill_none">No fill</string>
+    <!-- One of the fill colour slots of the shape tool; the number is which. -->
+    <string name="fill_color_slot">Fill colour %1$d</string>
+    <string name="slot_fill_title">Fill colour</string>
+    <!-- In the colour dialog, for a fill: no colour at all. -->
+    <string name="color_none">None</string>
+    <string name="action_pick_screen_color">Pick a colour from the screen</string>
+    <!-- Shown at the top of the screen while a colour is being picked from it. -->
+    <string name="pick_color_hint">Touch the colour you want and lift your finger</string>
     <string name="graph_axes">Axes</string>
     <string name="graph_grid">Grid</string>
     <string name="graph_numbers">Numbers</string>

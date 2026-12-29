@@ -757,6 +757,15 @@
     <string name="lasso_free">自由</string>
     <string name="lasso_box">矩形</string>
     <string name="option_shape_snap">吸附到其他形状</string>
+    <string name="shape_outline">轮廓</string>
+    <string name="shape_fill">填充</string>
+    <string name="shape_fill_see_through">半透明填充</string>
+    <string name="fill_none">无填充</string>
+    <string name="fill_color_slot">填充颜色 %1$d</string>
+    <string name="slot_fill_title">填充颜色</string>
+    <string name="color_none">无</string>
+    <string name="action_pick_screen_color">从屏幕取色</string>
+    <string name="pick_color_hint">点按想要的颜色，然后抬起手指</string>
     <string name="graph_axes">坐标轴</string>
     <string name="graph_grid">网格</string>
     <string name="graph_numbers">数字</string>

@@ -785,6 +785,15 @@
     <string name="lasso_free">Livre</string>
     <string name="lasso_box">Retângulo</string>
     <string name="option_shape_snap">Encaixar em outras formas</string>
+    <string name="shape_outline">Contorno</string>
+    <string name="shape_fill">Preenchimento</string>
+    <string name="shape_fill_see_through">Preenchimento translúcido</string>
+    <string name="fill_none">Sem preenchimento</string>
+    <string name="fill_color_slot">Cor de preenchimento %1$d</string>
+    <string name="slot_fill_title">Cor de preenchimento</string>
+    <string name="color_none">Nenhum</string>
+    <string name="action_pick_screen_color">Escolher uma cor da tela</string>
+    <string name="pick_color_hint">Toque na cor desejada e levante o dedo</string>
     <string name="graph_axes">Eixos</string>
     <string name="graph_grid">Grade</string>
     <string name="graph_numbers">Números</string>
