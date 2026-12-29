@@ -896,4 +896,33 @@
     <string name="tour_note_sync">Kết nối Google Drive trong Cài đặt để mang ghi chú qua lại giữa các thiết bị, hoặc giữ một tệp sao lưu của mọi thứ. Nhập PDF, tệp Samsung Notes và sổ Noteshelf cùng chữ viết tay; từ ứng dụng khác thì nhập PDF. Xuất ghi chú thành PDF hoặc hình ảnh để chia sẻ. Chuyến tham quan kết thúc ở đây. Ghi chú này là của bạn, giữ hay vứt tùy ý.</string>
     <string name="ondevice_ready">Sẵn sàng. Tóm tắt, sửa lỗi và viết lại văn bản đã chọn trên thiết bị này, ngoại tuyến.</string>
     <string name="meaning_ready">Cũng tìm được ghi chú diễn đạt bằng cách khác. Đã lập chỉ mục %1$d trang.</string>
+
+    <string name="textbooks">Sách giáo khoa</string>
+    <string name="textbooks_intro">Sách của các nhà xuất bản, mua một lần và đọc trong một ghi chú riêng. Chỉ mở được trong ứng dụng này, trên các thiết bị bạn mua, và không thể xuất hay sao chép.</string>
+    <string name="textbooks_none">Chưa có sách giáo khoa nào được bán.</string>
+    <string name="textbooks_unavailable">Không tải được sách giáo khoa. Hãy kiểm tra kết nối rồi thử lại.</string>
+    <plurals name="book_pages">
+        <item quantity="other">%1$d trang</item>
+    </plurals>
+    <string name="book_buy">Mua với giá %1$s</string>
+    <string name="book_download">Tải xuống</string>
+    <string name="book_downloading">Đang tải xuống… %1$d%%</string>
+    <string name="book_open">Mở</string>
+    <string name="book_bought">Đã mua. Tải xuống để đọc.</string>
+    <string name="book_licensing">Đang kiểm tra giao dịch mua…</string>
+    <string name="book_failed_download">Không tải được sách. Hãy thử lại.</string>
+    <string name="book_failed_license">Không xác nhận được giao dịch mua. Hãy thử lại sau.</string>
+    <string name="book_needs_online">Hãy kết nối Internet một lần để đọc tiếp.</string>
+    <string name="book_expired">Thời hạn đọc cuốn sách này đã hết.</string>
+    <string name="book_clock_back">Đồng hồ của thiết bị đã bị chỉnh lùi. Hãy chỉnh lại đúng để mở sách.</string>
+    <string name="book_device_refused">Thiết bị này không mở được sách được bảo vệ.</string>
+    <string name="book_file_broken">Tệp sách bị hỏng. Hãy tải xuống lại.</string>
+    <string name="book_devices">Thiết bị của tôi</string>
+    <string name="book_devices_intro">Các thiết bị đang đọc sách giáo khoa của bạn. Hãy xóa một thiết bị để đọc trên thiết bị khác.</string>
+    <string name="book_device_this">Thiết bị này</string>
+    <string name="book_device_other">Thiết bị %1$s</string>
+    <string name="book_device_since">Từ %1$s</string>
+    <string name="book_device_remove_ask">Xóa thiết bị này? Sách giáo khoa trên đó sẽ đóng khi hết thời gian dùng ngoại tuyến.</string>
+    <string name="book_devices_none">Chưa có thiết bị nào. Mua hoặc mở một cuốn sách giáo khoa sẽ đăng ký thiết bị này.</string>
+    <string name="book_export_blocked">Ghi chú này chứa sách giáo khoa được bảo vệ. Không thể xuất.</string>
 </resources>

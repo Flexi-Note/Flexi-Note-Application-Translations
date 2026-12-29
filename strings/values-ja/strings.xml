@@ -896,4 +896,33 @@
     <string name="tour_note_sync">設定で Google Drive を接続するとノートがデバイス間を行き来し、すべてをバックアップファイルにもできます。PDF、Samsung Notes のファイル、Noteshelf のノートブックは手書きのまま取り込み、ほかのアプリからは PDF で取り込みます。ノートは PDF や画像に書き出して共有できます。ツアーはここまでです。このノートは残しても捨ててもかまいません。</string>
     <string name="ondevice_ready">準備完了。選択した文章をこの端末でオフラインのまま要約、校正、書き直しします。</string>
     <string name="meaning_ready">別の言葉で書かれたノートも見つけます。%1$d ページを索引済み。</string>
+
+    <string name="textbooks">教材</string>
+    <string name="textbooks_intro">出版社の教材を購入して、専用のノートで読みます。このアプリでのみ、購入したアカウントの端末でのみ開け、エクスポートやコピーはできません。</string>
+    <string name="textbooks_none">販売中の教材はまだありません。</string>
+    <string name="textbooks_unavailable">教材の一覧を読み込めませんでした。接続を確認してもう一度お試しください。</string>
+    <plurals name="book_pages">
+        <item quantity="other">%1$dページ</item>
+    </plurals>
+    <string name="book_buy">%1$sで購入</string>
+    <string name="book_download">ダウンロード</string>
+    <string name="book_downloading">ダウンロード中… %1$d%%</string>
+    <string name="book_open">開く</string>
+    <string name="book_bought">購入済みです。ダウンロードすると読めます。</string>
+    <string name="book_licensing">購入を確認しています…</string>
+    <string name="book_failed_download">教材をダウンロードできませんでした。もう一度お試しください。</string>
+    <string name="book_failed_license">購入を確認できませんでした。後でもう一度お試しください。</string>
+    <string name="book_needs_online">読み続けるには、一度インターネットに接続してください。</string>
+    <string name="book_expired">この教材の利用期間は終了しました。</string>
+    <string name="book_clock_back">端末の時刻が戻されています。正しく合わせると開けます。</string>
+    <string name="book_device_refused">この端末では保護された教材を開けません。</string>
+    <string name="book_file_broken">教材のファイルが壊れています。もう一度ダウンロードしてください。</string>
+    <string name="book_devices">マイデバイス</string>
+    <string name="book_devices_intro">教材を読んでいる端末です。別の端末で読むには、いずれかを削除してください。</string>
+    <string name="book_device_this">この端末</string>
+    <string name="book_device_other">端末 %1$s</string>
+    <string name="book_device_since">%1$sから</string>
+    <string name="book_device_remove_ask">この端末を削除しますか？オフラインの利用期間が切れると、その端末では教材が閉じられます。</string>
+    <string name="book_devices_none">端末はまだありません。教材を購入するか開くと、この端末が登録されます。</string>
+    <string name="book_export_blocked">保護された教材を含むノートはエクスポートできません。</string>
 </resources>

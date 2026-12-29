@@ -896,4 +896,33 @@
     <string name="tour_note_sync">在設定中連接 Google 雲端硬碟,筆記可在裝置間同步,也可以把全部內容存成備份檔。可匯入 PDF、Samsung Notes 檔案和 Noteshelf 筆記本,手寫原樣保留;其他應用程式則匯入 PDF。筆記可匯出為 PDF 或圖片分享。導覽到此結束。這本筆記留著或丟掉都可以。</string>
     <string name="ondevice_ready">已就緒。在此裝置上離線摘要、校正和改寫所選文字。</string>
     <string name="meaning_ready">也能找到用其他說法寫的筆記。已建立 %1$d 頁索引。</string>
+
+    <string name="textbooks">教材</string>
+    <string name="textbooks_intro">購買出版社的教材，在專屬筆記中閱讀。只能在本應用程式中、在購買帳號的裝置上開啟，無法匯出或複製。</string>
+    <string name="textbooks_none">目前還沒有販售中的教材。</string>
+    <string name="textbooks_unavailable">無法載入教材清單。請檢查網路連線後再試一次。</string>
+    <plurals name="book_pages">
+        <item quantity="other">%1$d 頁</item>
+    </plurals>
+    <string name="book_buy">以 %1$s 購買</string>
+    <string name="book_download">下載</string>
+    <string name="book_downloading">正在下載… %1$d%%</string>
+    <string name="book_open">開啟</string>
+    <string name="book_bought">已購買。下載後即可閱讀。</string>
+    <string name="book_licensing">正在確認購買…</string>
+    <string name="book_failed_download">無法下載教材。請再試一次。</string>
+    <string name="book_failed_license">無法確認購買。請稍後再試。</string>
+    <string name="book_needs_online">請連線一次網際網路以繼續閱讀。</string>
+    <string name="book_expired">這本教材的使用期限已結束。</string>
+    <string name="book_clock_back">裝置時間被調回了。校正時間後即可開啟。</string>
+    <string name="book_device_refused">此裝置無法開啟受保護的教材。</string>
+    <string name="book_file_broken">教材檔案已損毀。請重新下載。</string>
+    <string name="book_devices">我的裝置</string>
+    <string name="book_devices_intro">閱讀教材的裝置。要在其他裝置上閱讀，請移除其中一台。</string>
+    <string name="book_device_this">此裝置</string>
+    <string name="book_device_other">裝置 %1$s</string>
+    <string name="book_device_since">自 %1$s</string>
+    <string name="book_device_remove_ask">要移除此裝置嗎？離線使用期限一到，該裝置上的教材將會關閉。</string>
+    <string name="book_devices_none">還沒有裝置。購買或開啟教材即可註冊此裝置。</string>
+    <string name="book_export_blocked">包含受保護教材的筆記無法匯出。</string>
 </resources>

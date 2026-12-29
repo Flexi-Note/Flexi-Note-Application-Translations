@@ -910,4 +910,34 @@
     <string name="tour_note_sync">सेटिंग में Google Drive जोड़ें तो नोट डिवाइसों के बीच आते-जाते हैं, या सब कुछ की बैकअप फ़ाइल रखें। PDF, Samsung Notes फ़ाइलें और Noteshelf नोटबुक उनके हस्तलेख सहित आयात करें; दूसरे ऐप से PDF आयात करें। नोट को PDF या चित्रों के रूप में निर्यात करके साझा करें। सैर यहीं पूरी हुई। यह नोट आपका है, रखें या फेंक दें।</string>
     <string name="ondevice_ready">तैयार। चुने हुए टेक्स्ट का सारांश, सुधार और पुनर्लेखन इसी डिवाइस पर ऑफ़लाइन करता है।</string>
     <string name="meaning_ready">दूसरे शब्दों में लिखे नोट भी खोजता है। %1$d पेज इंडेक्स किए गए।</string>
+
+    <string name="textbooks">पाठ्यपुस्तकें</string>
+    <string name="textbooks_intro">प्रकाशकों की किताबें, एक बार खरीदकर अपने अलग नोट में पढ़ी जाती हैं। ये सिर्फ़ इसी ऐप में, उन्हीं डिवाइस पर खुलती हैं जिन पर आप खरीदते हैं, और इन्हें एक्सपोर्ट या कॉपी नहीं किया जा सकता।</string>
+    <string name="textbooks_none">अभी कोई पाठ्यपुस्तक बिक्री पर नहीं है।</string>
+    <string name="textbooks_unavailable">पाठ्यपुस्तकें लोड नहीं हो सकीं। कनेक्शन जाँचकर फिर कोशिश करें।</string>
+    <plurals name="book_pages">
+        <item quantity="one">%1$d पेज</item>
+        <item quantity="other">%1$d पेज</item>
+    </plurals>
+    <string name="book_buy">%1$s में खरीदें</string>
+    <string name="book_download">डाउनलोड करें</string>
+    <string name="book_downloading">डाउनलोड हो रहा है… %1$d%%</string>
+    <string name="book_open">खोलें</string>
+    <string name="book_bought">खरीद ली गई। पढ़ने के लिए डाउनलोड करें।</string>
+    <string name="book_licensing">खरीद की जाँच हो रही है…</string>
+    <string name="book_failed_download">किताब डाउनलोड नहीं हो सकी। फिर कोशिश करें।</string>
+    <string name="book_failed_license">खरीद की पुष्टि नहीं हो सकी। बाद में फिर कोशिश करें।</string>
+    <string name="book_needs_online">पढ़ना जारी रखने के लिए एक बार इंटरनेट से जुड़ें।</string>
+    <string name="book_expired">इस किताब को पढ़ने की अवधि समाप्त हो गई है।</string>
+    <string name="book_clock_back">डिवाइस की घड़ी पीछे कर दी गई है। किताब खोलने के लिए उसे सही करें।</string>
+    <string name="book_device_refused">यह डिवाइस सुरक्षित किताबें नहीं खोल सकता।</string>
+    <string name="book_file_broken">किताब की फ़ाइल खराब है। इसे फिर से डाउनलोड करें।</string>
+    <string name="book_devices">मेरे डिवाइस</string>
+    <string name="book_devices_intro">वे डिवाइस जिन पर आपकी पाठ्यपुस्तकें पढ़ी जाती हैं। किसी दूसरे पर पढ़ने के लिए एक को हटाएँ।</string>
+    <string name="book_device_this">यह डिवाइस</string>
+    <string name="book_device_other">डिवाइस %1$s</string>
+    <string name="book_device_since">%1$s से</string>
+    <string name="book_device_remove_ask">इस डिवाइस को हटाएँ? ऑफ़लाइन समय खत्म होते ही उस पर पाठ्यपुस्तकें बंद हो जाएँगी।</string>
+    <string name="book_devices_none">अभी कोई डिवाइस नहीं। पाठ्यपुस्तक खरीदने या खोलने से यह डिवाइस दर्ज हो जाता है।</string>
+    <string name="book_export_blocked">इस नोट में सुरक्षित पाठ्यपुस्तक है। इसे एक्सपोर्ट नहीं किया जा सकता।</string>
 </resources>

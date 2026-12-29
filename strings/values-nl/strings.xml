@@ -910,4 +910,34 @@
     <string name="tour_note_sync">Verbind Google Drive in Instellingen om notities tussen apparaten mee te nemen, of bewaar een back-upbestand van alles. Importeer pdf\'s, Samsung Notes-bestanden en Noteshelf-notitieboeken met hun handschrift; uit andere apps importeer je een pdf. Exporteer een notitie als pdf of als afbeeldingen om te delen. Dat was de rondleiding. Deze notitie is van jou, om te houden of weg te gooien.</string>
     <string name="ondevice_ready">Gereed. Vat geselecteerde tekst samen, verbetert en herschrijft die op dit apparaat, offline.</string>
     <string name="meaning_ready">Vindt ook notities die het anders verwoorden. %1$d pagina\'s geïndexeerd.</string>
+
+    <string name="textbooks">Studieboeken</string>
+    <string name="textbooks_intro">Boeken van uitgevers, één keer gekocht en gelezen in een eigen notitie. Ze gaan alleen open in deze app, op de apparaten waarop je koopt, en kunnen niet worden geëxporteerd of gekopieerd.</string>
+    <string name="textbooks_none">Er zijn nog geen studieboeken te koop.</string>
+    <string name="textbooks_unavailable">De studieboeken konden niet worden geladen. Controleer de verbinding en probeer het opnieuw.</string>
+    <plurals name="book_pages">
+        <item quantity="one">%1$d pagina</item>
+        <item quantity="other">%1$d pagina\'s</item>
+    </plurals>
+    <string name="book_buy">Kopen voor %1$s</string>
+    <string name="book_download">Downloaden</string>
+    <string name="book_downloading">Downloaden… %1$d%%</string>
+    <string name="book_open">Openen</string>
+    <string name="book_bought">Gekocht. Download het om te lezen.</string>
+    <string name="book_licensing">Aankoop controleren…</string>
+    <string name="book_failed_download">Het boek kon niet worden gedownload. Probeer het opnieuw.</string>
+    <string name="book_failed_license">De aankoop kon niet worden bevestigd. Probeer het later opnieuw.</string>
+    <string name="book_needs_online">Maak één keer verbinding met internet om verder te lezen.</string>
+    <string name="book_expired">De tijd waarin dit boek gelezen kon worden is voorbij.</string>
+    <string name="book_clock_back">De klok van het apparaat is teruggezet. Zet hem goed om het boek te openen.</string>
+    <string name="book_device_refused">Dit apparaat kan geen beveiligde boeken openen.</string>
+    <string name="book_file_broken">Het bestand van het boek is beschadigd. Download het opnieuw.</string>
+    <string name="book_devices">Mijn apparaten</string>
+    <string name="book_devices_intro">De apparaten waarop je studieboeken worden gelezen. Verwijder er een om op een ander te lezen.</string>
+    <string name="book_device_this">Dit apparaat</string>
+    <string name="book_device_other">Apparaat %1$s</string>
+    <string name="book_device_since">Sinds %1$s</string>
+    <string name="book_device_remove_ask">Dit apparaat verwijderen? Zijn studieboeken sluiten zodra hun offlinetijd om is.</string>
+    <string name="book_devices_none">Nog geen apparaten. Een studieboek kopen of openen registreert dit apparaat.</string>
+    <string name="book_export_blocked">Deze notitie bevat een beveiligd studieboek. Ze kan niet worden geëxporteerd.</string>
 </resources>

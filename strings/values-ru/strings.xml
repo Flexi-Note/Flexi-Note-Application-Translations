@@ -938,4 +938,36 @@
     <string name="tour_note_sync">Подключите Google Диск в настройках, чтобы переносить заметки между устройствами, или храните файл резервной копии всего. Импортируйте PDF, файлы Samsung Notes и блокноты Noteshelf вместе с рукописным текстом; из других приложений импортируйте PDF. Экспортируйте заметку как PDF или картинки, чтобы поделиться. На этом экскурсия окончена. Эта заметка ваша: оставьте или выбросьте.</string>
     <string name="ondevice_ready">Готово. Кратко излагает, исправляет и переписывает выделенный текст на этом устройстве, офлайн.</string>
     <string name="meaning_ready">Находит и заметки, где то же сказано другими словами. Проиндексировано страниц: %1$d.</string>
+
+    <string name="textbooks">Учебники</string>
+    <string name="textbooks_intro">Книги издательств: покупаются один раз и читаются в отдельной заметке. Открываются только в этом приложении, на устройствах, где вы покупаете, и не могут быть экспортированы или скопированы.</string>
+    <string name="textbooks_none">Учебников в продаже пока нет.</string>
+    <string name="textbooks_unavailable">Не удалось загрузить учебники. Проверьте подключение и повторите попытку.</string>
+    <plurals name="book_pages">
+        <item quantity="one">%1$d страница</item>
+        <item quantity="few">%1$d страницы</item>
+        <item quantity="many">%1$d страниц</item>
+        <item quantity="other">%1$d страницы</item>
+    </plurals>
+    <string name="book_buy">Купить за %1$s</string>
+    <string name="book_download">Скачать</string>
+    <string name="book_downloading">Скачивание… %1$d%%</string>
+    <string name="book_open">Открыть</string>
+    <string name="book_bought">Куплено. Скачайте, чтобы читать.</string>
+    <string name="book_licensing">Проверка покупки…</string>
+    <string name="book_failed_download">Не удалось скачать книгу. Повторите попытку.</string>
+    <string name="book_failed_license">Не удалось подтвердить покупку. Повторите попытку позже.</string>
+    <string name="book_needs_online">Подключитесь к интернету один раз, чтобы продолжить чтение.</string>
+    <string name="book_expired">Срок, в течение которого можно было читать эту книгу, истёк.</string>
+    <string name="book_clock_back">Часы устройства переведены назад. Установите правильное время, чтобы открыть книгу.</string>
+    <string name="book_device_refused">Это устройство не может открывать защищённые книги.</string>
+    <string name="book_file_broken">Файл книги повреждён. Скачайте его заново.</string>
+    <string name="book_devices">Мои устройства</string>
+    <string name="book_devices_intro">Устройства, на которых читаются ваши учебники. Удалите одно, чтобы читать на другом.</string>
+    <string name="book_device_this">Это устройство</string>
+    <string name="book_device_other">Устройство %1$s</string>
+    <string name="book_device_since">С %1$s</string>
+    <string name="book_device_remove_ask">Удалить это устройство? Учебники на нём закроются, когда закончится их время офлайн.</string>
+    <string name="book_devices_none">Устройств пока нет. Покупка или открытие учебника регистрирует это устройство.</string>
+    <string name="book_export_blocked">В этой заметке защищённый учебник. Её нельзя экспортировать.</string>
 </resources>

@@ -910,4 +910,34 @@
     <string name="tour_note_sync">Notları cihazlar arasında taşımak için Ayarlar\'da Google Drive\'ı bağlayın ya da her şeyin bir yedek dosyasını tutun. PDF\'leri, Samsung Notes dosyalarını ve Noteshelf defterlerini el yazısıyla içe aktarın; diğer uygulamalardan PDF alın. Paylaşmak için bir notu PDF ya da resim olarak dışa aktarın. Tur burada bitiyor. Bu not sizin; saklayın ya da atın.</string>
     <string name="ondevice_ready">Hazır. Seçili metni bu cihazda, çevrimdışı olarak özetler, düzeltir ve yeniden yazar.</string>
     <string name="meaning_ready">Aynı şeyi başka sözcüklerle söyleyen notları da bulur. %1$d sayfa dizine eklendi.</string>
+
+    <string name="textbooks">Ders kitapları</string>
+    <string name="textbooks_intro">Yayınevlerinin kitapları, bir kez satın alınır ve kendi notunda okunur. Yalnızca bu uygulamada, satın aldığınız cihazlarda açılır; dışa aktarılamaz ve kopyalanamaz.</string>
+    <string name="textbooks_none">Henüz satışta ders kitabı yok.</string>
+    <string name="textbooks_unavailable">Ders kitapları yüklenemedi. Bağlantıyı kontrol edip yeniden deneyin.</string>
+    <plurals name="book_pages">
+        <item quantity="one">%1$d sayfa</item>
+        <item quantity="other">%1$d sayfa</item>
+    </plurals>
+    <string name="book_buy">%1$s karşılığında satın al</string>
+    <string name="book_download">İndir</string>
+    <string name="book_downloading">İndiriliyor… %1$d%%</string>
+    <string name="book_open">Aç</string>
+    <string name="book_bought">Satın alındı. Okumak için indirin.</string>
+    <string name="book_licensing">Satın alma denetleniyor…</string>
+    <string name="book_failed_download">Kitap indirilemedi. Yeniden deneyin.</string>
+    <string name="book_failed_license">Satın alma doğrulanamadı. Daha sonra yeniden deneyin.</string>
+    <string name="book_needs_online">Okumaya devam etmek için bir kez internete bağlanın.</string>
+    <string name="book_expired">Bu kitabın okunabileceği süre doldu.</string>
+    <string name="book_clock_back">Cihazın saati geri alınmış. Kitabı açmak için saati düzeltin.</string>
+    <string name="book_device_refused">Bu cihaz korumalı kitapları açamaz.</string>
+    <string name="book_file_broken">Kitabın dosyası bozuk. Yeniden indirin.</string>
+    <string name="book_devices">Cihazlarım</string>
+    <string name="book_devices_intro">Ders kitaplarınızın okunduğu cihazlar. Başka bir cihazda okumak için birini kaldırın.</string>
+    <string name="book_device_this">Bu cihaz</string>
+    <string name="book_device_other">Cihaz %1$s</string>
+    <string name="book_device_since">%1$s tarihinden beri</string>
+    <string name="book_device_remove_ask">Bu cihaz kaldırılsın mı? Çevrimdışı süresi dolunca üzerindeki ders kitapları kapanır.</string>
+    <string name="book_devices_none">Henüz cihaz yok. Bir ders kitabı satın almak veya açmak bu cihazı kaydeder.</string>
+    <string name="book_export_blocked">Bu notta korumalı bir ders kitabı var. Dışa aktarılamaz.</string>
 </resources>

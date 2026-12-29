@@ -924,4 +924,34 @@
     <string name="tour_note_sync">Collega Google Drive nelle Impostazioni per portare le note tra i dispositivi, o conserva un file di backup di tutto. Importa PDF, file di Samsung Notes e quaderni Noteshelf con la loro scrittura a mano; dalle altre app importa un PDF. Esporta una nota come PDF o come immagini per condividerla. Il tour finisce qui. Questa nota è tua, da tenere o da buttare.</string>
     <string name="ondevice_ready">Pronto. Riassume, corregge e riscrive il testo selezionato su questo dispositivo, offline.</string>
     <string name="meaning_ready">Trova anche le note che lo dicono con altre parole. %1$d pagine indicizzate.</string>
+
+    <string name="textbooks">Libri di testo</string>
+    <string name="textbooks_intro">Libri di editori, acquistati una volta e letti in una nota a sé. Si aprono solo in questa app, sui dispositivi su cui acquisti, e non possono essere esportati né copiati.</string>
+    <string name="textbooks_none">Non ci sono ancora libri di testo in vendita.</string>
+    <string name="textbooks_unavailable">Impossibile caricare i libri di testo. Controlla la connessione e riprova.</string>
+    <plurals name="book_pages">
+        <item quantity="one">%1$d pagina</item>
+        <item quantity="other">%1$d pagine</item>
+    </plurals>
+    <string name="book_buy">Acquista per %1$s</string>
+    <string name="book_download">Scarica</string>
+    <string name="book_downloading">Download in corso… %1$d%%</string>
+    <string name="book_open">Apri</string>
+    <string name="book_bought">Acquistato. Scaricalo per leggerlo.</string>
+    <string name="book_licensing">Verifica dell\'acquisto…</string>
+    <string name="book_failed_download">Impossibile scaricare il libro. Riprova.</string>
+    <string name="book_failed_license">Impossibile confermare l\'acquisto. Riprova più tardi.</string>
+    <string name="book_needs_online">Connettiti a Internet una volta per continuare a leggere.</string>
+    <string name="book_expired">Il periodo in cui questo libro poteva essere letto è terminato.</string>
+    <string name="book_clock_back">L\'orologio del dispositivo è stato spostato indietro. Rimettilo a posto per aprire il libro.</string>
+    <string name="book_device_refused">Questo dispositivo non può aprire libri protetti.</string>
+    <string name="book_file_broken">Il file del libro è danneggiato. Scaricalo di nuovo.</string>
+    <string name="book_devices">I miei dispositivi</string>
+    <string name="book_devices_intro">I dispositivi su cui si leggono i tuoi libri di testo. Rimuovine uno per leggere su un altro.</string>
+    <string name="book_device_this">Questo dispositivo</string>
+    <string name="book_device_other">Dispositivo %1$s</string>
+    <string name="book_device_since">Dal %1$s</string>
+    <string name="book_device_remove_ask">Rimuovere questo dispositivo? I suoi libri di testo si chiuderanno allo scadere del tempo offline.</string>
+    <string name="book_devices_none">Ancora nessun dispositivo. Acquistare o aprire un libro di testo registra questo dispositivo.</string>
+    <string name="book_export_blocked">Questa nota contiene un libro di testo protetto. Non può essere esportata.</string>
 </resources>

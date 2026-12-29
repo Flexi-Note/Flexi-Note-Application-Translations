@@ -896,4 +896,33 @@
     <string name="tour_note_sync">เชื่อมต่อ Google ไดรฟ์ในการตั้งค่าเพื่อพกโน้ตข้ามอุปกรณ์ หรือเก็บไฟล์สำรองของทุกอย่าง นำเข้า PDF ไฟล์ Samsung Notes และสมุด Noteshelf พร้อมลายมือ จากแอปอื่นนำเข้าเป็น PDF ส่งออกโน้ตเป็น PDF หรือรูปภาพเพื่อแชร์ ทัวร์จบเพียงเท่านี้ โน้ตนี้เป็นของคุณ จะเก็บหรือทิ้งก็ได้</string>
     <string name="ondevice_ready">พร้อมแล้ว สรุป แก้ไข และเขียนข้อความที่เลือกใหม่บนอุปกรณ์นี้แบบออฟไลน์</string>
     <string name="meaning_ready">ค้นหาโน้ตที่เขียนด้วยคำอื่นแต่ความหมายเดียวกันได้ด้วย จัดทำดัชนีแล้ว %1$d หน้า</string>
+
+    <string name="textbooks">หนังสือเรียน</string>
+    <string name="textbooks_intro">หนังสือจากสำนักพิมพ์ ซื้อครั้งเดียวและอ่านในโน้ตของตัวเอง เปิดได้เฉพาะในแอปนี้ บนอุปกรณ์ที่คุณซื้อ และไม่สามารถส่งออกหรือคัดลอกได้</string>
+    <string name="textbooks_none">ยังไม่มีหนังสือเรียนวางจำหน่าย</string>
+    <string name="textbooks_unavailable">โหลดหนังสือเรียนไม่ได้ โปรดตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง</string>
+    <plurals name="book_pages">
+        <item quantity="other">%1$d หน้า</item>
+    </plurals>
+    <string name="book_buy">ซื้อในราคา %1$s</string>
+    <string name="book_download">ดาวน์โหลด</string>
+    <string name="book_downloading">กำลังดาวน์โหลด… %1$d%%</string>
+    <string name="book_open">เปิด</string>
+    <string name="book_bought">ซื้อแล้ว ดาวน์โหลดเพื่ออ่าน</string>
+    <string name="book_licensing">กำลังตรวจสอบการซื้อ…</string>
+    <string name="book_failed_download">ดาวน์โหลดหนังสือไม่ได้ โปรดลองอีกครั้ง</string>
+    <string name="book_failed_license">ยืนยันการซื้อไม่ได้ โปรดลองอีกครั้งในภายหลัง</string>
+    <string name="book_needs_online">เชื่อมต่ออินเทอร์เน็ตหนึ่งครั้งเพื่ออ่านต่อ</string>
+    <string name="book_expired">ช่วงเวลาที่อ่านหนังสือเล่มนี้ได้สิ้นสุดแล้ว</string>
+    <string name="book_clock_back">นาฬิกาของอุปกรณ์ถูกตั้งย้อนหลัง ตั้งเวลาให้ถูกต้องเพื่อเปิดหนังสือ</string>
+    <string name="book_device_refused">อุปกรณ์นี้เปิดหนังสือที่มีการป้องกันไม่ได้</string>
+    <string name="book_file_broken">ไฟล์หนังสือเสียหาย โปรดดาวน์โหลดอีกครั้ง</string>
+    <string name="book_devices">อุปกรณ์ของฉัน</string>
+    <string name="book_devices_intro">อุปกรณ์ที่ใช้อ่านหนังสือเรียนของคุณ ลบเครื่องหนึ่งออกเพื่ออ่านบนเครื่องอื่น</string>
+    <string name="book_device_this">อุปกรณ์นี้</string>
+    <string name="book_device_other">อุปกรณ์ %1$s</string>
+    <string name="book_device_since">ตั้งแต่ %1$s</string>
+    <string name="book_device_remove_ask">ลบอุปกรณ์นี้หรือไม่ หนังสือเรียนบนเครื่องนั้นจะปิดเมื่อหมดเวลาใช้งานออฟไลน์</string>
+    <string name="book_devices_none">ยังไม่มีอุปกรณ์ การซื้อหรือเปิดหนังสือเรียนจะลงทะเบียนอุปกรณ์นี้</string>
+    <string name="book_export_blocked">โน้ตนี้มีหนังสือเรียนที่มีการป้องกัน จึงส่งออกไม่ได้</string>
 </resources>

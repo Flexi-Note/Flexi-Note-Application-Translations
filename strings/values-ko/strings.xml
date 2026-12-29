@@ -965,4 +965,33 @@
     <string name="ondevice_failed">기기 AI가 처리하지 못했습니다.</string>
     <string name="meaning_search">의미로 검색</string>
     <string name="meaning_ready">다른 말로 쓴 노트도 찾습니다. %1$d페이지 색인됨.</string>
+
+    <string name="textbooks">교재</string>
+    <string name="textbooks_intro">출판사 교재를 구매해 전용 노트에서 봅니다. 이 앱에서만, 구매한 계정의 기기에서만 열리며 내보내기나 복사는 할 수 없습니다.</string>
+    <string name="textbooks_none">아직 판매 중인 교재가 없습니다.</string>
+    <string name="textbooks_unavailable">교재 목록을 불러오지 못했습니다. 연결을 확인하고 다시 시도하세요.</string>
+    <plurals name="book_pages">
+        <item quantity="other">%1$d페이지</item>
+    </plurals>
+    <string name="book_buy">%1$s에 구매</string>
+    <string name="book_download">다운로드</string>
+    <string name="book_downloading">다운로드 중… %1$d%%</string>
+    <string name="book_open">열기</string>
+    <string name="book_bought">구매했습니다. 다운로드하면 볼 수 있습니다.</string>
+    <string name="book_licensing">구매 확인 중…</string>
+    <string name="book_failed_download">교재를 다운로드하지 못했습니다. 다시 시도하세요.</string>
+    <string name="book_failed_license">구매를 확인하지 못했습니다. 나중에 다시 시도하세요.</string>
+    <string name="book_needs_online">계속 보려면 인터넷에 한 번 연결하세요.</string>
+    <string name="book_expired">이 교재의 이용 기간이 끝났습니다.</string>
+    <string name="book_clock_back">기기 시간이 되돌려져 있습니다. 시간을 맞추면 열 수 있습니다.</string>
+    <string name="book_device_refused">이 기기에서는 보호된 교재를 열 수 없습니다.</string>
+    <string name="book_file_broken">교재 파일이 손상되었습니다. 다시 다운로드하세요.</string>
+    <string name="book_devices">내 기기</string>
+    <string name="book_devices_intro">교재를 보는 기기입니다. 다른 기기에서 보려면 하나를 삭제하세요.</string>
+    <string name="book_device_this">이 기기</string>
+    <string name="book_device_other">기기 %1$s</string>
+    <string name="book_device_since">%1$s부터</string>
+    <string name="book_device_remove_ask">이 기기를 삭제할까요? 오프라인 이용 기간이 끝나면 이 기기에서 교재가 닫힙니다.</string>
+    <string name="book_devices_none">아직 기기가 없습니다. 교재를 구매하거나 열면 이 기기가 등록됩니다.</string>
+    <string name="book_export_blocked">보호된 교재가 포함된 노트는 내보낼 수 없습니다.</string>
 </resources>

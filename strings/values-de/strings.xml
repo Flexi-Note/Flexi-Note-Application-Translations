@@ -910,4 +910,34 @@
     <string name="tour_note_sync">Verbinde Google Drive in den Einstellungen, um Notizen zwischen Geräten mitzunehmen, oder leg eine Sicherungsdatei von allem an. Importiere PDFs, Samsung-Notes-Dateien und Noteshelf-Notizbücher mit ihrer Handschrift; aus anderen Apps importierst du ein PDF. Exportiere eine Notiz als PDF oder als Bilder, um sie zu teilen. Das war der Rundgang. Diese Notiz darfst du behalten oder wegwerfen.</string>
     <string name="ondevice_ready">Bereit. Fasst ausgewählten Text auf diesem Gerät offline zusammen, korrigiert und formuliert ihn um.</string>
     <string name="meaning_ready">Findet auch Notizen, die es anders ausdrücken. %1$d Seiten indiziert.</string>
+
+    <string name="textbooks">Lehrbücher</string>
+    <string name="textbooks_intro">Bücher von Verlagen, einmal gekauft und in einer eigenen Notiz gelesen. Sie lassen sich nur in dieser App öffnen, auf den Geräten, auf denen du kaufst, und können weder exportiert noch kopiert werden.</string>
+    <string name="textbooks_none">Es sind noch keine Lehrbücher im Angebot.</string>
+    <string name="textbooks_unavailable">Die Lehrbücher konnten nicht geladen werden. Prüfe die Verbindung und versuche es noch einmal.</string>
+    <plurals name="book_pages">
+        <item quantity="one">%1$d Seite</item>
+        <item quantity="other">%1$d Seiten</item>
+    </plurals>
+    <string name="book_buy">Für %1$s kaufen</string>
+    <string name="book_download">Herunterladen</string>
+    <string name="book_downloading">Wird heruntergeladen… %1$d%%</string>
+    <string name="book_open">Öffnen</string>
+    <string name="book_bought">Gekauft. Zum Lesen herunterladen.</string>
+    <string name="book_licensing">Kauf wird geprüft…</string>
+    <string name="book_failed_download">Das Buch konnte nicht heruntergeladen werden. Versuche es noch einmal.</string>
+    <string name="book_failed_license">Der Kauf konnte nicht bestätigt werden. Versuche es später noch einmal.</string>
+    <string name="book_needs_online">Verbinde dich einmal mit dem Internet, um weiterzulesen.</string>
+    <string name="book_expired">Die Zeit, in der dieses Buch gelesen werden konnte, ist abgelaufen.</string>
+    <string name="book_clock_back">Die Uhr des Geräts wurde zurückgestellt. Stelle sie richtig, um das Buch zu öffnen.</string>
+    <string name="book_device_refused">Dieses Gerät kann geschützte Bücher nicht öffnen.</string>
+    <string name="book_file_broken">Die Datei des Buches ist beschädigt. Lade sie noch einmal herunter.</string>
+    <string name="book_devices">Meine Geräte</string>
+    <string name="book_devices_intro">Die Geräte, auf denen deine Lehrbücher gelesen werden. Entferne eines, um auf einem anderen zu lesen.</string>
+    <string name="book_device_this">Dieses Gerät</string>
+    <string name="book_device_other">Gerät %1$s</string>
+    <string name="book_device_since">Seit %1$s</string>
+    <string name="book_device_remove_ask">Dieses Gerät entfernen? Seine Lehrbücher schließen sich, sobald ihre Offline-Zeit abgelaufen ist.</string>
+    <string name="book_devices_none">Noch keine Geräte. Ein Lehrbuch zu kaufen oder zu öffnen registriert dieses Gerät.</string>
+    <string name="book_export_blocked">Diese Notiz enthält ein geschütztes Lehrbuch. Sie kann nicht exportiert werden.</string>
 </resources>

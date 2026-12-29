@@ -938,4 +938,36 @@
     <string name="tour_note_sync">Połącz Dysk Google w Ustawieniach, aby przenosić notatki między urządzeniami, albo trzymaj plik kopii zapasowej wszystkiego. Importuj pliki PDF, pliki Samsung Notes i notesy Noteshelf z ich pismem odręcznym; z innych aplikacji importuj PDF. Eksportuj notatkę jako PDF lub obrazy, aby ją udostępnić. To koniec przewodnika. Ta notatka jest twoja, do zachowania lub wyrzucenia.</string>
     <string name="ondevice_ready">Gotowe. Streszcza, poprawia i przeredagowuje zaznaczony tekst na tym urządzeniu, offline.</string>
     <string name="meaning_ready">Znajduje też notatki, które mówią to innymi słowami. Zindeksowane strony: %1$d.</string>
+
+    <string name="textbooks">Podręczniki</string>
+    <string name="textbooks_intro">Książki wydawców, kupowane raz i czytane we własnej notatce. Otwierają się tylko w tej aplikacji, na urządzeniach, na których kupujesz, i nie można ich eksportować ani kopiować.</string>
+    <string name="textbooks_none">Nie ma jeszcze podręczników w sprzedaży.</string>
+    <string name="textbooks_unavailable">Nie udało się wczytać podręczników. Sprawdź połączenie i spróbuj ponownie.</string>
+    <plurals name="book_pages">
+        <item quantity="one">%1$d strona</item>
+        <item quantity="few">%1$d strony</item>
+        <item quantity="many">%1$d stron</item>
+        <item quantity="other">%1$d strony</item>
+    </plurals>
+    <string name="book_buy">Kup za %1$s</string>
+    <string name="book_download">Pobierz</string>
+    <string name="book_downloading">Pobieranie… %1$d%%</string>
+    <string name="book_open">Otwórz</string>
+    <string name="book_bought">Kupiono. Pobierz, aby czytać.</string>
+    <string name="book_licensing">Sprawdzanie zakupu…</string>
+    <string name="book_failed_download">Nie udało się pobrać książki. Spróbuj ponownie.</string>
+    <string name="book_failed_license">Nie udało się potwierdzić zakupu. Spróbuj ponownie później.</string>
+    <string name="book_needs_online">Połącz się raz z internetem, aby czytać dalej.</string>
+    <string name="book_expired">Czas, przez który można było czytać tę książkę, minął.</string>
+    <string name="book_clock_back">Zegar urządzenia został cofnięty. Ustaw go poprawnie, aby otworzyć książkę.</string>
+    <string name="book_device_refused">To urządzenie nie może otwierać chronionych książek.</string>
+    <string name="book_file_broken">Plik książki jest uszkodzony. Pobierz go ponownie.</string>
+    <string name="book_devices">Moje urządzenia</string>
+    <string name="book_devices_intro">Urządzenia, na których czytane są Twoje podręczniki. Usuń jedno, aby czytać na innym.</string>
+    <string name="book_device_this">To urządzenie</string>
+    <string name="book_device_other">Urządzenie %1$s</string>
+    <string name="book_device_since">Od %1$s</string>
+    <string name="book_device_remove_ask">Usunąć to urządzenie? Jego podręczniki zamkną się, gdy skończy się ich czas offline.</string>
+    <string name="book_devices_none">Nie ma jeszcze urządzeń. Kupienie lub otwarcie podręcznika rejestruje to urządzenie.</string>
+    <string name="book_export_blocked">Ta notatka zawiera chroniony podręcznik. Nie można jej wyeksportować.</string>
 </resources>

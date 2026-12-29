@@ -924,4 +924,34 @@
     <string name="tour_note_sync">Connectez Google Drive dans les Paramètres pour emporter vos notes d\'un appareil à l\'autre, ou gardez un fichier de sauvegarde de tout. Importez des PDF, des fichiers Samsung Notes et des carnets Noteshelf avec leur écriture manuscrite ; des autres applis, importez un PDF. Exportez une note en PDF ou en images pour la partager. La visite est finie. Cette note est à vous, à garder ou à jeter.</string>
     <string name="ondevice_ready">Prêt. Résume, corrige et reformule le texte sélectionné sur cet appareil, hors ligne.</string>
     <string name="meaning_ready">Trouve aussi les notes qui le disent autrement. %1$d pages indexées.</string>
+
+    <string name="textbooks">Manuels</string>
+    <string name="textbooks_intro">Des livres d\'éditeurs, achetés une fois et lus dans une note à part. Ils ne s\'ouvrent que dans cette appli, sur les appareils où vous achetez, et ne peuvent être ni exportés ni copiés.</string>
+    <string name="textbooks_none">Aucun manuel n\'est encore en vente.</string>
+    <string name="textbooks_unavailable">Les manuels n\'ont pas pu être chargés. Vérifiez la connexion et réessayez.</string>
+    <plurals name="book_pages">
+        <item quantity="one">%1$d page</item>
+        <item quantity="other">%1$d pages</item>
+    </plurals>
+    <string name="book_buy">Acheter pour %1$s</string>
+    <string name="book_download">Télécharger</string>
+    <string name="book_downloading">Téléchargement… %1$d%%</string>
+    <string name="book_open">Ouvrir</string>
+    <string name="book_bought">Acheté. Téléchargez-le pour le lire.</string>
+    <string name="book_licensing">Vérification de l\'achat…</string>
+    <string name="book_failed_download">Le livre n\'a pas pu être téléchargé. Réessayez.</string>
+    <string name="book_failed_license">L\'achat n\'a pas pu être confirmé. Réessayez plus tard.</string>
+    <string name="book_needs_online">Connectez-vous une fois à Internet pour continuer à lire.</string>
+    <string name="book_expired">La période de lecture de ce livre est terminée.</string>
+    <string name="book_clock_back">L\'horloge de l\'appareil a été reculée. Remettez-la à l\'heure pour ouvrir le livre.</string>
+    <string name="book_device_refused">Cet appareil ne peut pas ouvrir de livres protégés.</string>
+    <string name="book_file_broken">Le fichier du livre est endommagé. Téléchargez-le à nouveau.</string>
+    <string name="book_devices">Mes appareils</string>
+    <string name="book_devices_intro">Les appareils sur lesquels vos manuels sont lus. Retirez-en un pour lire sur un autre.</string>
+    <string name="book_device_this">Cet appareil</string>
+    <string name="book_device_other">Appareil %1$s</string>
+    <string name="book_device_since">Depuis le %1$s</string>
+    <string name="book_device_remove_ask">Retirer cet appareil ? Ses manuels se fermeront une fois leur durée hors ligne écoulée.</string>
+    <string name="book_devices_none">Aucun appareil pour l\'instant. Acheter ou ouvrir un manuel enregistre cet appareil.</string>
+    <string name="book_export_blocked">Cette note contient un manuel protégé. Elle ne peut pas être exportée.</string>
 </resources>

@@ -1017,4 +1017,40 @@
     <string name="ondevice_failed">The AI on the device could not do it.</string>
     <string name="meaning_search">Search by meaning</string>
     <string name="meaning_ready">Also finds notes that say it in other words. %1$d pages indexed.</string>
+
+    <!-- The textbooks (docs/product-spec.md, section 7): books from publishers, bought in the store and read in a note of their own -->
+    <string name="textbooks">Textbooks</string>
+    <string name="textbooks_intro">Books from publishers, bought once and read in a note of their own. They open only in this app, on the devices you buy on, and cannot be exported or copied.</string>
+    <string name="textbooks_none">No textbooks are on sale yet.</string>
+    <string name="textbooks_unavailable">The textbooks could not be loaded. Check the connection and try again.</string>
+    <!-- %1$d is the number of pages of a book -->
+    <plurals name="book_pages">
+        <item quantity="one">%1$d page</item>
+        <item quantity="other">%1$d pages</item>
+    </plurals>
+    <!-- %1$s is the price, as the store shows it -->
+    <string name="book_buy">Buy for %1$s</string>
+    <string name="book_download">Download</string>
+    <!-- %1$d is how much of the book has arrived, in percent -->
+    <string name="book_downloading">Downloading… %1$d%%</string>
+    <string name="book_open">Open</string>
+    <string name="book_bought">Bought. Download it to read.</string>
+    <string name="book_licensing">Checking the purchase…</string>
+    <string name="book_failed_download">The book could not be downloaded. Try again.</string>
+    <string name="book_failed_license">The purchase could not be confirmed. Try again later.</string>
+    <string name="book_needs_online">Connect to the internet once to go on reading.</string>
+    <string name="book_expired">The time this book could be read for has ended.</string>
+    <string name="book_clock_back">The device clock has been set back. Set it right to open the book.</string>
+    <string name="book_device_refused">This device cannot open protected books.</string>
+    <string name="book_file_broken">The book file is damaged. Download it again.</string>
+    <string name="book_devices">My devices</string>
+    <string name="book_devices_intro">The devices your textbooks are read on. Remove one to read on another.</string>
+    <string name="book_device_this">This device</string>
+    <!-- %1$s is the first letters of the id of a device -->
+    <string name="book_device_other">Device %1$s</string>
+    <!-- %1$s is a date -->
+    <string name="book_device_since">Since %1$s</string>
+    <string name="book_device_remove_ask">Remove this device? Its textbooks close once their time offline is up.</string>
+    <string name="book_devices_none">No devices yet. Buying or opening a textbook registers this device.</string>
+    <string name="book_export_blocked">A protected textbook is in this note. It cannot be exported.</string>
 </resources>

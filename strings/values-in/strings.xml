@@ -896,4 +896,33 @@
     <string name="tour_note_sync">Hubungkan Google Drive di Setelan untuk membawa catatan antarperangkat, atau simpan berkas cadangan semuanya. Impor PDF, berkas Samsung Notes, dan buku catatan Noteshelf beserta tulisan tangannya; dari aplikasi lain, impor PDF. Ekspor catatan sebagai PDF atau gambar untuk dibagikan. Tur selesai sampai di sini. Catatan ini milikmu, simpan atau buang.</string>
     <string name="ondevice_ready">Siap. Meringkas, memperbaiki, dan menulis ulang teks yang dipilih di perangkat ini, secara offline.</string>
     <string name="meaning_ready">Juga menemukan catatan yang menyatakannya dengan kata lain. %1$d halaman diindeks.</string>
+
+    <string name="textbooks">Buku pelajaran</string>
+    <string name="textbooks_intro">Buku dari penerbit, dibeli sekali dan dibaca di catatan tersendiri. Hanya terbuka di aplikasi ini, di perangkat tempat Anda membeli, dan tidak dapat diekspor atau disalin.</string>
+    <string name="textbooks_none">Belum ada buku pelajaran yang dijual.</string>
+    <string name="textbooks_unavailable">Buku pelajaran tidak dapat dimuat. Periksa koneksi lalu coba lagi.</string>
+    <plurals name="book_pages">
+        <item quantity="other">%1$d halaman</item>
+    </plurals>
+    <string name="book_buy">Beli seharga %1$s</string>
+    <string name="book_download">Unduh</string>
+    <string name="book_downloading">Mengunduh… %1$d%%</string>
+    <string name="book_open">Buka</string>
+    <string name="book_bought">Sudah dibeli. Unduh untuk membaca.</string>
+    <string name="book_licensing">Memeriksa pembelian…</string>
+    <string name="book_failed_download">Buku tidak dapat diunduh. Coba lagi.</string>
+    <string name="book_failed_license">Pembelian tidak dapat dikonfirmasi. Coba lagi nanti.</string>
+    <string name="book_needs_online">Hubungkan ke internet sekali untuk melanjutkan membaca.</string>
+    <string name="book_expired">Masa baca buku ini telah berakhir.</string>
+    <string name="book_clock_back">Jam perangkat dimundurkan. Setel dengan benar untuk membuka buku.</string>
+    <string name="book_device_refused">Perangkat ini tidak dapat membuka buku yang dilindungi.</string>
+    <string name="book_file_broken">File buku rusak. Unduh lagi.</string>
+    <string name="book_devices">Perangkat saya</string>
+    <string name="book_devices_intro">Perangkat tempat buku pelajaran Anda dibaca. Hapus satu untuk membaca di perangkat lain.</string>
+    <string name="book_device_this">Perangkat ini</string>
+    <string name="book_device_other">Perangkat %1$s</string>
+    <string name="book_device_since">Sejak %1$s</string>
+    <string name="book_device_remove_ask">Hapus perangkat ini? Buku pelajarannya akan tertutup begitu masa offline-nya habis.</string>
+    <string name="book_devices_none">Belum ada perangkat. Membeli atau membuka buku pelajaran akan mendaftarkan perangkat ini.</string>
+    <string name="book_export_blocked">Catatan ini berisi buku pelajaran yang dilindungi. Tidak dapat diekspor.</string>
 </resources>
