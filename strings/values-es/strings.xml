@@ -673,6 +673,9 @@
     <string name="settings_custom_cursor_desc">Con el lápiz sobre la página sin tocarla, un anillo del ancho del trazo muestra dónde caerá, en lugar del puntero del sistema.</string>
     <string name="zoom_lock">Bloquear el zoom</string>
     <string name="zoom_unlock">Desbloquear el zoom</string>
+    <string name="action_zoom_in">Acercar</string>
+    <string name="action_zoom_out">Alejar</string>
+    <string name="action_zoom_reset">Tamaño real</string>
     <string name="move_pages_title">¿A qué nota mover?</string>
     <string name="move_pages_none">No hay otra nota.</string>
     <string name="pages_moved">Movidas al final de “%1$s”.</string>

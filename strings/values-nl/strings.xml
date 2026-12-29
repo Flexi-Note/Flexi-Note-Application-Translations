@@ -662,6 +662,9 @@
     <string name="settings_custom_cursor_desc">Zweeft de pen boven de pagina, dan toont een ring zo breed als de lijn waar hij zal landen, in plaats van de aanwijzer van het systeem.</string>
     <string name="zoom_lock">Zoom vergrendelen</string>
     <string name="zoom_unlock">Zoom ontgrendelen</string>
+    <string name="action_zoom_in">Inzoomen</string>
+    <string name="action_zoom_out">Uitzoomen</string>
+    <string name="action_zoom_reset">Ware grootte</string>
     <string name="move_pages_title">Naar welke notitie verplaatsen?</string>
     <string name="move_pages_none">Er is geen andere notitie.</string>
     <string name="pages_moved">Verplaatst naar het einde van “%1$s”.</string>

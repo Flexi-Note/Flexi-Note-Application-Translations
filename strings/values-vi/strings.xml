@@ -651,6 +651,9 @@
     <string name="settings_custom_cursor_desc">Khi bút lơ lửng trên trang, một vòng tròn rộng bằng nét vẽ cho biết nơi bút sẽ chạm, thay cho con trỏ của hệ thống.</string>
     <string name="zoom_lock">Khóa thu phóng</string>
     <string name="zoom_unlock">Mở khóa thu phóng</string>
+    <string name="action_zoom_in">Phóng to</string>
+    <string name="action_zoom_out">Thu nhỏ</string>
+    <string name="action_zoom_reset">Kích thước thực</string>
     <string name="move_pages_title">Chuyển sang ghi chú nào?</string>
     <string name="move_pages_none">Không có ghi chú nào khác.</string>
     <string name="pages_moved">Đã chuyển vào cuối “%1$s”.</string>

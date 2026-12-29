@@ -673,6 +673,9 @@
     <string name="settings_custom_cursor_desc">Le stylet tenu au-dessus de la page, un anneau de la largeur du trait montre où il se posera, à la place du pointeur du système.</string>
     <string name="zoom_lock">Verrouiller le zoom</string>
     <string name="zoom_unlock">Déverrouiller le zoom</string>
+    <string name="action_zoom_in">Zoom avant</string>
+    <string name="action_zoom_out">Zoom arrière</string>
+    <string name="action_zoom_reset">Taille réelle</string>
     <string name="move_pages_title">Déplacer vers quelle note ?</string>
     <string name="move_pages_none">Il n\'y a pas d\'autre note.</string>
     <string name="pages_moved">Déplacées à la fin de « %1$s ».</string>

@@ -662,6 +662,9 @@
     <string name="settings_custom_cursor_desc">Schwebt der Stift über der Seite, zeigt statt des Systemzeigers ein Ring in der Breite des Strichs, wo er aufsetzen wird.</string>
     <string name="zoom_lock">Zoom sperren</string>
     <string name="zoom_unlock">Zoom entsperren</string>
+    <string name="action_zoom_in">Vergrößern</string>
+    <string name="action_zoom_out">Verkleinern</string>
+    <string name="action_zoom_reset">Originalgröße</string>
     <string name="move_pages_title">In welche Notiz verschieben?</string>
     <string name="move_pages_none">Es gibt keine andere Notiz.</string>
     <string name="pages_moved">Ans Ende von „%1$s“ verschoben.</string>

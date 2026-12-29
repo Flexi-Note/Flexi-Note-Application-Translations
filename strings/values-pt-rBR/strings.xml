@@ -673,6 +673,9 @@
     <string name="settings_custom_cursor_desc">Com a caneta acima da página, sem tocar, um anel da largura do traço mostra onde ela vai pousar, no lugar do ponteiro do sistema.</string>
     <string name="zoom_lock">Bloquear o zoom</string>
     <string name="zoom_unlock">Desbloquear o zoom</string>
+    <string name="action_zoom_in">Ampliar</string>
+    <string name="action_zoom_out">Reduzir</string>
+    <string name="action_zoom_reset">Tamanho real</string>
     <string name="move_pages_title">Mover para qual nota?</string>
     <string name="move_pages_none">Não há outra nota.</string>
     <string name="pages_moved">Movidas para o fim de “%1$s”.</string>

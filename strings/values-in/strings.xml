@@ -651,6 +651,9 @@
     <string name="settings_custom_cursor_desc">Saat pena melayang di atas halaman, cincin selebar goresan menunjukkan tempat pena akan menyentuh, menggantikan penunjuk sistem.</string>
     <string name="zoom_lock">Kunci zoom</string>
     <string name="zoom_unlock">Buka kunci zoom</string>
+    <string name="action_zoom_in">Perbesar</string>
+    <string name="action_zoom_out">Perkecil</string>
+    <string name="action_zoom_reset">Ukuran sebenarnya</string>
     <string name="move_pages_title">Pindahkan ke catatan mana?</string>
     <string name="move_pages_none">Tidak ada catatan lain.</string>
     <string name="pages_moved">Dipindahkan ke akhir “%1$s”.</string>

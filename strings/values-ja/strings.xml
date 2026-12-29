@@ -651,6 +651,9 @@
     <string name="settings_custom_cursor_desc">ペンを画面の上に浮かせると、システムのポインターの代わりに線の太さの輪が触れる位置に表示されます。</string>
     <string name="zoom_lock">ズームをロック</string>
     <string name="zoom_unlock">ズームのロックを解除</string>
+    <string name="action_zoom_in">拡大</string>
+    <string name="action_zoom_out">縮小</string>
+    <string name="action_zoom_reset">実際のサイズ</string>
     <string name="move_pages_title">どのノートに移動しますか？</string>
     <string name="move_pages_none">他のノートがありません。</string>
     <string name="pages_moved">「%1$s」の末尾に移動しました。</string>

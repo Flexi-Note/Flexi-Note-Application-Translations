@@ -684,6 +684,9 @@
     <string name="settings_custom_cursor_desc">Gdy pióro unosi się nad stroną, pierścień o szerokości kreski pokazuje, gdzie dotknie, zamiast wskaźnika systemu.</string>
     <string name="zoom_lock">Zablokuj powiększenie</string>
     <string name="zoom_unlock">Odblokuj powiększenie</string>
+    <string name="action_zoom_in">Powiększ</string>
+    <string name="action_zoom_out">Pomniejsz</string>
+    <string name="action_zoom_reset">Rzeczywisty rozmiar</string>
     <string name="move_pages_title">Do której notatki przenieść?</string>
     <string name="move_pages_none">Nie ma innej notatki.</string>
     <string name="pages_moved">Przeniesiono na koniec notatki „%1$s”.</string>

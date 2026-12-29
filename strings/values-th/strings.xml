@@ -651,6 +651,9 @@
     <string name="settings_custom_cursor_desc">เมื่อยกปากกาลอยเหนือหน้ากระดาษ วงแหวนกว้างเท่าเส้นจะแสดงตำแหน่งที่จะแตะ แทนตัวชี้ของระบบ</string>
     <string name="zoom_lock">ล็อกการซูม</string>
     <string name="zoom_unlock">ปลดล็อกการซูม</string>
+    <string name="action_zoom_in">ซูมเข้า</string>
+    <string name="action_zoom_out">ซูมออก</string>
+    <string name="action_zoom_reset">ขนาดจริง</string>
     <string name="move_pages_title">ย้ายไปโน้ตใด</string>
     <string name="move_pages_none">ไม่มีโน้ตอื่น</string>
     <string name="pages_moved">ย้ายไปท้าย “%1$s” แล้ว</string>

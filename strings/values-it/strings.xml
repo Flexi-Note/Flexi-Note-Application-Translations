@@ -673,6 +673,9 @@
     <string name="settings_custom_cursor_desc">Con la penna sollevata sopra la pagina, un anello largo quanto il tratto mostra dove toccherà, al posto del puntatore del sistema.</string>
     <string name="zoom_lock">Blocca lo zoom</string>
     <string name="zoom_unlock">Sblocca lo zoom</string>
+    <string name="action_zoom_in">Ingrandisci</string>
+    <string name="action_zoom_out">Riduci</string>
+    <string name="action_zoom_reset">Dimensione reale</string>
     <string name="move_pages_title">In quale nota spostare?</string>
     <string name="move_pages_none">Non c\'è nessun\'altra nota.</string>
     <string name="pages_moved">Spostate alla fine di “%1$s”.</string>

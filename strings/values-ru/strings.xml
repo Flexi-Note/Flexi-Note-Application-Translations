@@ -684,6 +684,9 @@
     <string name="settings_custom_cursor_desc">Когда перо держат над страницей, вместо системного указателя кольцо шириной со штрих показывает, куда оно опустится.</string>
     <string name="zoom_lock">Заблокировать масштаб</string>
     <string name="zoom_unlock">Разблокировать масштаб</string>
+    <string name="action_zoom_in">Увеличить</string>
+    <string name="action_zoom_out">Уменьшить</string>
+    <string name="action_zoom_reset">Реальный размер</string>
     <string name="move_pages_title">В какую заметку переместить?</string>
     <string name="move_pages_none">Другой заметки нет.</string>
     <string name="pages_moved">Перемещено в конец заметки «%1$s».</string>

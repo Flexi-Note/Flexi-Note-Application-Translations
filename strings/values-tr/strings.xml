@@ -662,6 +662,9 @@
     <string name="settings_custom_cursor_desc">Kalem sayfanın üzerinde havadayken, sistem işaretçisi yerine çizgi genişliğinde bir halka nereye değeceğini gösterir.</string>
     <string name="zoom_lock">Yakınlaştırmayı kilitle</string>
     <string name="zoom_unlock">Yakınlaştırma kilidini aç</string>
+    <string name="action_zoom_in">Yakınlaştır</string>
+    <string name="action_zoom_out">Uzaklaştır</string>
+    <string name="action_zoom_reset">Gerçek boyut</string>
     <string name="move_pages_title">Hangi nota taşınsın?</string>
     <string name="move_pages_none">Başka not yok.</string>
     <string name="pages_moved">“%1$s” notunun sonuna taşındı.</string>
