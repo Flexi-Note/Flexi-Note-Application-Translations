@@ -1043,6 +1043,7 @@
     <string name="book_clock_back">The device clock has been set back. Set it right to open the book.</string>
     <string name="book_device_refused">This device cannot open protected books.</string>
     <string name="book_file_broken">The book file is damaged. Download it again.</string>
+    <string name="book_needs_update">Update the app to keep reading this book.</string>
     <string name="book_devices">My devices</string>
     <string name="book_devices_intro">The devices your textbooks are read on. Remove one to read on another.</string>
     <string name="book_device_this">This device</string>

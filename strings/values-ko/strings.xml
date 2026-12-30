@@ -986,6 +986,7 @@
     <string name="book_clock_back">기기 시간이 되돌려져 있습니다. 시간을 맞추면 열 수 있습니다.</string>
     <string name="book_device_refused">이 기기에서는 보호된 교재를 열 수 없습니다.</string>
     <string name="book_file_broken">교재 파일이 손상되었습니다. 다시 다운로드하세요.</string>
+    <string name="book_needs_update">이 교재를 계속 보려면 앱을 업데이트하세요.</string>
     <string name="book_devices">내 기기</string>
     <string name="book_devices_intro">교재를 보는 기기입니다. 다른 기기에서 보려면 하나를 삭제하세요.</string>
     <string name="book_device_this">이 기기</string>
