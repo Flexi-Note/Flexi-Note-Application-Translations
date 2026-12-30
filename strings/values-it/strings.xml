@@ -954,4 +954,25 @@
     <string name="book_device_remove_ask">Rimuovere questo dispositivo? I suoi libri di testo si chiuderanno allo scadere del tempo offline.</string>
     <string name="book_devices_none">Ancora nessun dispositivo. Acquistare o aprire un libro di testo registra questo dispositivo.</string>
     <string name="book_export_blocked">Questa nota contiene un libro di testo protetto. Non può essere esportata.</string>
+    <string name="lock_folder_title">Bloccare questa cartella?</string>
+    <string name="lock_folder_message">La cartella e tutte le note al suo interno si apriranno solo dopo il blocco schermo. Nella libreria la cartella mostra il nome, ma non il contenuto. Anche le note spostate al suo interno vengono bloccate.</string>
+    <string name="locked_folder_message">Questa cartella è bloccata. Supera il blocco schermo per aprirla.</string>
+    <string name="action_open_locked_folder">Apri cartella</string>
+    <string name="action_share_link">Condividi tramite link</string>
+    <string name="share_link_intro">Chiunque abbia il link può vedere le pagine di questa nota come immagini in un browser. Le pagine vengono cifrate su questo dispositivo prima dell’invio; il server non può leggerle.</string>
+    <string name="share_link_days">Il link funziona per</string>
+    <string name="share_days">%1$d giorni</string>
+    <string name="share_link_password">Password</string>
+    <string name="share_link_password_hint">Oltre al link, per aprirlo serve la password. Comunicala all’altra persona in un altro modo.</string>
+    <string name="share_link_make">Crea link</string>
+    <string name="share_link_preparing">Preparazione della pagina %1$d di %2$d…</string>
+    <string name="share_link_uploading">Caricamento…</string>
+    <string name="share_link_ready">Il link è pronto</string>
+    <string name="share_link_copied">Link copiato</string>
+    <string name="share_link_existing">Link creati</string>
+    <string name="share_link_until">Fino al %1$s</string>
+    <string name="share_link_with_password">Con password</string>
+    <string name="share_link_stop">Interrompi condivisione</string>
+    <string name="share_link_failed">Impossibile creare il link. Controlla la connessione e riprova.</string>
+    <string name="share_link_too_many_pages">Tramite link si possono condividere al massimo %1$d pagine.</string>
 </resources>

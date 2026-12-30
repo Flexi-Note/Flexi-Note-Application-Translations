@@ -925,4 +925,25 @@
     <string name="book_device_remove_ask">ลบอุปกรณ์นี้หรือไม่ หนังสือเรียนบนเครื่องนั้นจะปิดเมื่อหมดเวลาใช้งานออฟไลน์</string>
     <string name="book_devices_none">ยังไม่มีอุปกรณ์ การซื้อหรือเปิดหนังสือเรียนจะลงทะเบียนอุปกรณ์นี้</string>
     <string name="book_export_blocked">โน้ตนี้มีหนังสือเรียนที่มีการป้องกัน จึงส่งออกไม่ได้</string>
+    <string name="lock_folder_title">ล็อกโฟลเดอร์นี้ไหม</string>
+    <string name="lock_folder_message">โฟลเดอร์และโน้ตทั้งหมดในนั้นจะเปิดได้หลังผ่านการล็อกหน้าจอเท่านั้น ในคลังจะเห็นแค่ชื่อโฟลเดอร์ ไม่เห็นสิ่งที่อยู่ข้างใน โน้ตที่ย้ายเข้ามาจะถูกล็อกด้วย</string>
+    <string name="locked_folder_message">โฟลเดอร์นี้ถูกล็อก ผ่านการล็อกหน้าจอเพื่อเปิด</string>
+    <string name="action_open_locked_folder">เปิดโฟลเดอร์</string>
+    <string name="action_share_link">แชร์ด้วยลิงก์</string>
+    <string name="share_link_intro">ใครก็ตามที่มีลิงก์จะดูหน้าของโน้ตนี้เป็นรูปภาพในเบราว์เซอร์ได้ หน้าต่าง ๆ จะถูกเข้ารหัสบนอุปกรณ์นี้ก่อนส่ง เซิร์ฟเวอร์อ่านไม่ได้</string>
+    <string name="share_link_days">ลิงก์ใช้ได้นาน</string>
+    <string name="share_days">%1$d วัน</string>
+    <string name="share_link_password">รหัสผ่าน</string>
+    <string name="share_link_password_hint">นอกจากลิงก์แล้วต้องมีรหัสผ่านด้วยจึงจะเปิดได้ บอกรหัสผ่านให้อีกฝ่ายด้วยวิธีอื่น</string>
+    <string name="share_link_make">สร้างลิงก์</string>
+    <string name="share_link_preparing">กำลังเตรียมหน้า %1$d จาก %2$d…</string>
+    <string name="share_link_uploading">กำลังอัปโหลด…</string>
+    <string name="share_link_ready">ลิงก์พร้อมแล้ว</string>
+    <string name="share_link_copied">คัดลอกลิงก์แล้ว</string>
+    <string name="share_link_existing">ลิงก์ที่สร้างไว้</string>
+    <string name="share_link_until">ถึง %1$s</string>
+    <string name="share_link_with_password">มีรหัสผ่าน</string>
+    <string name="share_link_stop">หยุดแชร์</string>
+    <string name="share_link_failed">สร้างลิงก์ไม่ได้ ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง</string>
+    <string name="share_link_too_many_pages">แชร์ด้วยลิงก์ได้สูงสุด %1$d หน้า</string>
 </resources>

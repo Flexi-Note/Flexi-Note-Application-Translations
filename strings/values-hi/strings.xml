@@ -940,4 +940,25 @@
     <string name="book_device_remove_ask">इस डिवाइस को हटाएँ? ऑफ़लाइन समय खत्म होते ही उस पर पाठ्यपुस्तकें बंद हो जाएँगी।</string>
     <string name="book_devices_none">अभी कोई डिवाइस नहीं। पाठ्यपुस्तक खरीदने या खोलने से यह डिवाइस दर्ज हो जाता है।</string>
     <string name="book_export_blocked">इस नोट में सुरक्षित पाठ्यपुस्तक है। इसे एक्सपोर्ट नहीं किया जा सकता।</string>
+    <string name="lock_folder_title">इस फ़ोल्डर को लॉक करें?</string>
+    <string name="lock_folder_message">फ़ोल्डर और उसके सभी नोट केवल स्क्रीन लॉक के बाद ही खुलेंगे। लाइब्रेरी में फ़ोल्डर का नाम दिखता है, लेकिन उसके अंदर का सामान नहीं। इसमें ले जाए गए नोट भी लॉक हो जाते हैं।</string>
+    <string name="locked_folder_message">यह फ़ोल्डर लॉक है। खोलने के लिए स्क्रीन लॉक पास करें।</string>
+    <string name="action_open_locked_folder">फ़ोल्डर खोलें</string>
+    <string name="action_share_link">लिंक से साझा करें</string>
+    <string name="share_link_intro">लिंक वाला कोई भी व्यक्ति ब्राउज़र में इस नोट के पेज तस्वीरों के रूप में देख सकता है। पेज भेजने से पहले इसी डिवाइस पर एन्क्रिप्ट होते हैं; सर्वर उन्हें पढ़ नहीं सकता।</string>
+    <string name="share_link_days">लिंक कितने समय तक काम करे</string>
+    <string name="share_days">%1$d दिन</string>
+    <string name="share_link_password">पासवर्ड</string>
+    <string name="share_link_password_hint">खोलने के लिए लिंक के साथ पासवर्ड भी चाहिए। पासवर्ड दूसरे व्यक्ति को किसी और तरीके से बताएँ।</string>
+    <string name="share_link_make">लिंक बनाएँ</string>
+    <string name="share_link_preparing">%2$d में से पेज %1$d तैयार हो रहा है…</string>
+    <string name="share_link_uploading">अपलोड हो रहा है…</string>
+    <string name="share_link_ready">लिंक तैयार है</string>
+    <string name="share_link_copied">लिंक कॉपी हो गया</string>
+    <string name="share_link_existing">बनाए गए लिंक</string>
+    <string name="share_link_until">%1$s तक</string>
+    <string name="share_link_with_password">पासवर्ड के साथ</string>
+    <string name="share_link_stop">साझा करना बंद करें</string>
+    <string name="share_link_failed">लिंक नहीं बन सका। कनेक्शन जाँचें और फिर कोशिश करें।</string>
+    <string name="share_link_too_many_pages">लिंक से अधिकतम %1$d पेज साझा किए जा सकते हैं।</string>
 </resources>

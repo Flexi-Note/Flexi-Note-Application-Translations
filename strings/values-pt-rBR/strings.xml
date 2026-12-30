@@ -954,4 +954,25 @@
     <string name="book_device_remove_ask">Remover este dispositivo? Os livros nele se fecham quando o tempo offline acabar.</string>
     <string name="book_devices_none">Ainda não há dispositivos. Comprar ou abrir um livro didático registra este dispositivo.</string>
     <string name="book_export_blocked">Esta nota contém um livro didático protegido. Não pode ser exportada.</string>
+    <string name="lock_folder_title">Bloquear esta pasta?</string>
+    <string name="lock_folder_message">A pasta e todas as notas dentro dela só abrem após o bloqueio de tela. Na biblioteca, a pasta mostra o nome, mas não o conteúdo. Notas movidas para ela também ficam bloqueadas.</string>
+    <string name="locked_folder_message">Esta pasta está bloqueada. Passe pelo bloqueio de tela para abri-la.</string>
+    <string name="action_open_locked_folder">Abrir pasta</string>
+    <string name="action_share_link">Compartilhar por link</string>
+    <string name="share_link_intro">Qualquer pessoa com o link pode ver as páginas desta nota como imagens em um navegador. As páginas são criptografadas neste dispositivo antes do envio; o servidor não consegue lê-las.</string>
+    <string name="share_link_days">O link funciona por</string>
+    <string name="share_days">%1$d dias</string>
+    <string name="share_link_password">Senha</string>
+    <string name="share_link_password_hint">Além do link, é preciso a senha para abrir. Informe a senha à outra pessoa por outro meio.</string>
+    <string name="share_link_make">Criar link</string>
+    <string name="share_link_preparing">Preparando a página %1$d de %2$d…</string>
+    <string name="share_link_uploading">Enviando…</string>
+    <string name="share_link_ready">O link está pronto</string>
+    <string name="share_link_copied">Link copiado</string>
+    <string name="share_link_existing">Links criados</string>
+    <string name="share_link_until">Até %1$s</string>
+    <string name="share_link_with_password">Com senha</string>
+    <string name="share_link_stop">Parar de compartilhar</string>
+    <string name="share_link_failed">Não foi possível criar o link. Verifique a conexão e tente de novo.</string>
+    <string name="share_link_too_many_pages">Por link é possível compartilhar até %1$d páginas.</string>
 </resources>

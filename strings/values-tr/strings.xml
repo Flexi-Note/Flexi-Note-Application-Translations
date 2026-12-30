@@ -940,4 +940,25 @@
     <string name="book_device_remove_ask">Bu cihaz kaldırılsın mı? Çevrimdışı süresi dolunca üzerindeki ders kitapları kapanır.</string>
     <string name="book_devices_none">Henüz cihaz yok. Bir ders kitabı satın almak veya açmak bu cihazı kaydeder.</string>
     <string name="book_export_blocked">Bu notta korumalı bir ders kitabı var. Dışa aktarılamaz.</string>
+    <string name="lock_folder_title">Bu klasör kilitlensin mi?</string>
+    <string name="lock_folder_message">Klasör ve içindeki tüm notlar yalnızca ekran kilidinden sonra açılır. Kitaplıkta klasörün adı görünür, içindekiler görünmez. İçine taşınan notlar da kilitlenir.</string>
+    <string name="locked_folder_message">Bu klasör kilitli. Açmak için ekran kilidini geçin.</string>
+    <string name="action_open_locked_folder">Klasörü aç</string>
+    <string name="action_share_link">Bağlantıyla paylaş</string>
+    <string name="share_link_intro">Bağlantıya sahip olan herkes bu notun sayfalarını tarayıcıda resim olarak görebilir. Sayfalar gönderilmeden önce bu cihazda şifrelenir; sunucu okuyamaz.</string>
+    <string name="share_link_days">Bağlantının geçerlilik süresi</string>
+    <string name="share_days">%1$d gün</string>
+    <string name="share_link_password">Parola</string>
+    <string name="share_link_password_hint">Açmak için bağlantının yanında parola da gerekir. Parolayı karşı tarafa başka bir yolla iletin.</string>
+    <string name="share_link_make">Bağlantı oluştur</string>
+    <string name="share_link_preparing">%2$d sayfadan %1$d. sayfa hazırlanıyor…</string>
+    <string name="share_link_uploading">Yükleniyor…</string>
+    <string name="share_link_ready">Bağlantı hazır</string>
+    <string name="share_link_copied">Bağlantı kopyalandı</string>
+    <string name="share_link_existing">Oluşturulan bağlantılar</string>
+    <string name="share_link_until">%1$s tarihine kadar</string>
+    <string name="share_link_with_password">Parolalı</string>
+    <string name="share_link_stop">Paylaşımı durdur</string>
+    <string name="share_link_failed">Bağlantı oluşturulamadı. Bağlantınızı kontrol edip yeniden deneyin.</string>
+    <string name="share_link_too_many_pages">Bağlantıyla en fazla %1$d sayfa paylaşılabilir.</string>
 </resources>

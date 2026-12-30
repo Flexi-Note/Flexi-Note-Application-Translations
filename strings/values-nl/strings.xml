@@ -940,4 +940,25 @@
     <string name="book_device_remove_ask">Dit apparaat verwijderen? Zijn studieboeken sluiten zodra hun offlinetijd om is.</string>
     <string name="book_devices_none">Nog geen apparaten. Een studieboek kopen of openen registreert dit apparaat.</string>
     <string name="book_export_blocked">Deze notitie bevat een beveiligd studieboek. Ze kan niet worden geëxporteerd.</string>
+    <string name="lock_folder_title">Deze map vergrendelen?</string>
+    <string name="lock_folder_message">De map en alle notities erin openen alleen na je schermvergrendeling. In de bibliotheek is de naam van de map te zien, maar niet wat erin zit. Notities die erin worden verplaatst, worden ook vergrendeld.</string>
+    <string name="locked_folder_message">Deze map is vergrendeld. Doorloop je schermvergrendeling om hem te openen.</string>
+    <string name="action_open_locked_folder">Map openen</string>
+    <string name="action_share_link">Delen via link</string>
+    <string name="share_link_intro">Iedereen met de link kan de pagina’s van deze notitie als afbeeldingen in een browser bekijken. De pagina’s worden op dit apparaat versleuteld voordat ze worden verzonden; de server kan ze niet lezen.</string>
+    <string name="share_link_days">Link werkt gedurende</string>
+    <string name="share_days">%1$d dagen</string>
+    <string name="share_link_password">Wachtwoord</string>
+    <string name="share_link_password_hint">Naast de link is het wachtwoord nodig om hem te openen. Geef het wachtwoord op een andere manier door.</string>
+    <string name="share_link_make">Link maken</string>
+    <string name="share_link_preparing">Pagina %1$d van %2$d wordt voorbereid…</string>
+    <string name="share_link_uploading">Uploaden…</string>
+    <string name="share_link_ready">De link is klaar</string>
+    <string name="share_link_copied">Link gekopieerd</string>
+    <string name="share_link_existing">Gemaakte links</string>
+    <string name="share_link_until">Tot %1$s</string>
+    <string name="share_link_with_password">Met wachtwoord</string>
+    <string name="share_link_stop">Stoppen met delen</string>
+    <string name="share_link_failed">De link kon niet worden gemaakt. Controleer de verbinding en probeer het opnieuw.</string>
+    <string name="share_link_too_many_pages">Via een link kunnen maximaal %1$d pagina’s worden gedeeld.</string>
 </resources>

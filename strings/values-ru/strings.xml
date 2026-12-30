@@ -970,4 +970,25 @@
     <string name="book_device_remove_ask">Удалить это устройство? Учебники на нём закроются, когда закончится их время офлайн.</string>
     <string name="book_devices_none">Устройств пока нет. Покупка или открытие учебника регистрирует это устройство.</string>
     <string name="book_export_blocked">В этой заметке защищённый учебник. Её нельзя экспортировать.</string>
+    <string name="lock_folder_title">Заблокировать эту папку?</string>
+    <string name="lock_folder_message">Папка и все заметки в ней будут открываться только после блокировки экрана. В библиотеке видно название папки, но не её содержимое. Заметки, перемещённые в неё, тоже блокируются.</string>
+    <string name="locked_folder_message">Эта папка заблокирована. Пройдите блокировку экрана, чтобы открыть её.</string>
+    <string name="action_open_locked_folder">Открыть папку</string>
+    <string name="action_share_link">Поделиться ссылкой</string>
+    <string name="share_link_intro">Любой, у кого есть ссылка, может просматривать страницы этой заметки как картинки в браузере. Страницы шифруются на этом устройстве перед отправкой; сервер не может их прочитать.</string>
+    <string name="share_link_days">Ссылка действует</string>
+    <string name="share_days">%1$d дн.</string>
+    <string name="share_link_password">Пароль</string>
+    <string name="share_link_password_hint">Кроме ссылки, для открытия нужен пароль. Сообщите его другому человеку другим способом.</string>
+    <string name="share_link_make">Создать ссылку</string>
+    <string name="share_link_preparing">Подготовка страницы %1$d из %2$d…</string>
+    <string name="share_link_uploading">Отправка…</string>
+    <string name="share_link_ready">Ссылка готова</string>
+    <string name="share_link_copied">Ссылка скопирована</string>
+    <string name="share_link_existing">Созданные ссылки</string>
+    <string name="share_link_until">До %1$s</string>
+    <string name="share_link_with_password">С паролем</string>
+    <string name="share_link_stop">Прекратить доступ</string>
+    <string name="share_link_failed">Не удалось создать ссылку. Проверьте подключение и повторите попытку.</string>
+    <string name="share_link_too_many_pages">По ссылке можно поделиться не более чем %1$d страницами.</string>
 </resources>

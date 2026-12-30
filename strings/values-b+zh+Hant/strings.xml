@@ -925,4 +925,25 @@
     <string name="book_device_remove_ask">要移除此裝置嗎？離線使用期限一到，該裝置上的教材將會關閉。</string>
     <string name="book_devices_none">還沒有裝置。購買或開啟教材即可註冊此裝置。</string>
     <string name="book_export_blocked">包含受保護教材的筆記無法匯出。</string>
+    <string name="lock_folder_title">要鎖定此資料夾嗎？</string>
+    <string name="lock_folder_message">此資料夾和其中的所有筆記只有通過螢幕鎖定後才能開啟。資料庫中只顯示資料夾名稱，不顯示其中內容。移入其中的筆記也會被鎖定。</string>
+    <string name="locked_folder_message">此資料夾已鎖定。通過螢幕鎖定即可開啟。</string>
+    <string name="action_open_locked_folder">開啟資料夾</string>
+    <string name="action_share_link">透過連結分享</string>
+    <string name="share_link_intro">任何擁有連結的人都可以在瀏覽器中以圖片形式檢視此筆記的頁面。頁面在傳送前已在本裝置上加密，伺服器無法讀取。</string>
+    <string name="share_link_days">連結有效期</string>
+    <string name="share_days">%1$d 天</string>
+    <string name="share_link_password">密碼</string>
+    <string name="share_link_password_hint">除了連結，還需要密碼才能開啟。請透過其他方式把密碼告訴對方。</string>
+    <string name="share_link_make">建立連結</string>
+    <string name="share_link_preparing">正在準備第 %1$d 頁，共 %2$d 頁…</string>
+    <string name="share_link_uploading">正在上傳…</string>
+    <string name="share_link_ready">連結已就緒</string>
+    <string name="share_link_copied">已複製連結</string>
+    <string name="share_link_existing">已建立的連結</string>
+    <string name="share_link_until">有效期至 %1$s</string>
+    <string name="share_link_with_password">有密碼</string>
+    <string name="share_link_stop">停止分享</string>
+    <string name="share_link_failed">無法建立連結。請檢查網路連線後再試一次。</string>
+    <string name="share_link_too_many_pages">透過連結最多可分享 %1$d 頁。</string>
 </resources>

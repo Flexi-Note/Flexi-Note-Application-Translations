@@ -940,4 +940,25 @@
     <string name="book_device_remove_ask">Dieses Gerät entfernen? Seine Lehrbücher schließen sich, sobald ihre Offline-Zeit abgelaufen ist.</string>
     <string name="book_devices_none">Noch keine Geräte. Ein Lehrbuch zu kaufen oder zu öffnen registriert dieses Gerät.</string>
     <string name="book_export_blocked">Diese Notiz enthält ein geschütztes Lehrbuch. Sie kann nicht exportiert werden.</string>
+    <string name="lock_folder_title">Diesen Ordner sperren?</string>
+    <string name="lock_folder_message">Der Ordner und alle Notizen darin öffnen sich nur nach der Displaysperre. In der Bibliothek ist der Name des Ordners zu sehen, aber nicht sein Inhalt. Notizen, die hinein verschoben werden, werden ebenfalls gesperrt.</string>
+    <string name="locked_folder_message">Dieser Ordner ist gesperrt. Bestätige die Displaysperre, um ihn zu öffnen.</string>
+    <string name="action_open_locked_folder">Ordner öffnen</string>
+    <string name="action_share_link">Per Link teilen</string>
+    <string name="share_link_intro">Jeder mit dem Link kann die Seiten dieser Notiz als Bilder im Browser ansehen. Die Seiten werden vor dem Senden auf diesem Gerät verschlüsselt; der Server kann sie nicht lesen.</string>
+    <string name="share_link_days">Link gültig für</string>
+    <string name="share_days">%1$d Tage</string>
+    <string name="share_link_password">Passwort</string>
+    <string name="share_link_password_hint">Zum Öffnen ist neben dem Link das Passwort nötig. Teile es der anderen Person auf einem anderen Weg mit.</string>
+    <string name="share_link_make">Link erstellen</string>
+    <string name="share_link_preparing">Seite %1$d von %2$d wird vorbereitet…</string>
+    <string name="share_link_uploading">Wird hochgeladen…</string>
+    <string name="share_link_ready">Der Link ist fertig</string>
+    <string name="share_link_copied">Link kopiert</string>
+    <string name="share_link_existing">Bisher erstellte Links</string>
+    <string name="share_link_until">Bis %1$s</string>
+    <string name="share_link_with_password">Mit Passwort</string>
+    <string name="share_link_stop">Nicht mehr teilen</string>
+    <string name="share_link_failed">Der Link konnte nicht erstellt werden. Prüfe die Verbindung und versuche es erneut.</string>
+    <string name="share_link_too_many_pages">Per Link können bis zu %1$d Seiten geteilt werden.</string>
 </resources>

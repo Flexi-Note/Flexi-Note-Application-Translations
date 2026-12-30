@@ -970,4 +970,25 @@
     <string name="book_device_remove_ask">Usunąć to urządzenie? Jego podręczniki zamkną się, gdy skończy się ich czas offline.</string>
     <string name="book_devices_none">Nie ma jeszcze urządzeń. Kupienie lub otwarcie podręcznika rejestruje to urządzenie.</string>
     <string name="book_export_blocked">Ta notatka zawiera chroniony podręcznik. Nie można jej wyeksportować.</string>
+    <string name="lock_folder_title">Zablokować ten folder?</string>
+    <string name="lock_folder_message">Folder i wszystkie notatki w nim otworzą się dopiero po odblokowaniu ekranu. W bibliotece widać nazwę folderu, ale nie jego zawartość. Notatki przeniesione do niego też zostaną zablokowane.</string>
+    <string name="locked_folder_message">Ten folder jest zablokowany. Odblokuj ekran, aby go otworzyć.</string>
+    <string name="action_open_locked_folder">Otwórz folder</string>
+    <string name="action_share_link">Udostępnij linkiem</string>
+    <string name="share_link_intro">Każdy, kto ma link, może oglądać strony tej notatki jako obrazy w przeglądarce. Strony są szyfrowane na tym urządzeniu przed wysłaniem; serwer nie może ich odczytać.</string>
+    <string name="share_link_days">Link działa przez</string>
+    <string name="share_days">%1$d dni</string>
+    <string name="share_link_password">Hasło</string>
+    <string name="share_link_password_hint">Oprócz linku do otwarcia potrzebne jest hasło. Przekaż je drugiej osobie w inny sposób.</string>
+    <string name="share_link_make">Utwórz link</string>
+    <string name="share_link_preparing">Przygotowywanie strony %1$d z %2$d…</string>
+    <string name="share_link_uploading">Przesyłanie…</string>
+    <string name="share_link_ready">Link jest gotowy</string>
+    <string name="share_link_copied">Skopiowano link</string>
+    <string name="share_link_existing">Utworzone linki</string>
+    <string name="share_link_until">Do %1$s</string>
+    <string name="share_link_with_password">Z hasłem</string>
+    <string name="share_link_stop">Przestań udostępniać</string>
+    <string name="share_link_failed">Nie udało się utworzyć linku. Sprawdź połączenie i spróbuj ponownie.</string>
+    <string name="share_link_too_many_pages">Linkiem można udostępnić najwyżej %1$d stron.</string>
 </resources>

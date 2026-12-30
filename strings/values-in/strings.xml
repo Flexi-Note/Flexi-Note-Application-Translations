@@ -925,4 +925,25 @@
     <string name="book_device_remove_ask">Hapus perangkat ini? Buku pelajarannya akan tertutup begitu masa offline-nya habis.</string>
     <string name="book_devices_none">Belum ada perangkat. Membeli atau membuka buku pelajaran akan mendaftarkan perangkat ini.</string>
     <string name="book_export_blocked">Catatan ini berisi buku pelajaran yang dilindungi. Tidak dapat diekspor.</string>
+    <string name="lock_folder_title">Kunci folder ini?</string>
+    <string name="lock_folder_message">Folder dan semua catatan di dalamnya hanya terbuka setelah kunci layar. Di perpustakaan hanya nama folder yang tampak, bukan isinya. Catatan yang dipindahkan ke dalamnya juga ikut terkunci.</string>
+    <string name="locked_folder_message">Folder ini terkunci. Lewati kunci layar untuk membukanya.</string>
+    <string name="action_open_locked_folder">Buka folder</string>
+    <string name="action_share_link">Bagikan lewat tautan</string>
+    <string name="share_link_intro">Siapa pun yang punya tautan dapat melihat halaman catatan ini sebagai gambar di browser. Halaman dienkripsi di perangkat ini sebelum dikirim; server tidak dapat membacanya.</string>
+    <string name="share_link_days">Tautan berlaku selama</string>
+    <string name="share_days">%1$d hari</string>
+    <string name="share_link_password">Kata sandi</string>
+    <string name="share_link_password_hint">Selain tautan, kata sandi diperlukan untuk membukanya. Beri tahu kata sandi kepada orang itu lewat cara lain.</string>
+    <string name="share_link_make">Buat tautan</string>
+    <string name="share_link_preparing">Menyiapkan halaman %1$d dari %2$d…</string>
+    <string name="share_link_uploading">Mengunggah…</string>
+    <string name="share_link_ready">Tautan sudah siap</string>
+    <string name="share_link_copied">Tautan disalin</string>
+    <string name="share_link_existing">Tautan yang sudah dibuat</string>
+    <string name="share_link_until">Hingga %1$s</string>
+    <string name="share_link_with_password">Dengan kata sandi</string>
+    <string name="share_link_stop">Berhenti membagikan</string>
+    <string name="share_link_failed">Tautan tidak dapat dibuat. Periksa koneksi dan coba lagi.</string>
+    <string name="share_link_too_many_pages">Paling banyak %1$d halaman dapat dibagikan lewat tautan.</string>
 </resources>

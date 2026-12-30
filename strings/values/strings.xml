@@ -1053,4 +1053,25 @@
     <string name="book_device_remove_ask">Remove this device? Its textbooks close once their time offline is up.</string>
     <string name="book_devices_none">No devices yet. Buying or opening a textbook registers this device.</string>
     <string name="book_export_blocked">A protected textbook is in this note. It cannot be exported.</string>
+    <string name="lock_folder_title">Lock this folder?</string>
+    <string name="lock_folder_message">The folder and every note in it will open only after your screen lock. In the library the folder shows its name, but not what is inside. Notes moved into it are locked too.</string>
+    <string name="locked_folder_message">This folder is locked. Pass your screen lock to open it.</string>
+    <string name="action_open_locked_folder">Unlock</string>
+    <string name="action_share_link">Share by link</string>
+    <string name="share_link_intro">Anyone with the link can view the pages of this note as pictures in a browser. The pages are encrypted on this device before they are sent; the server cannot read them.</string>
+    <string name="share_link_days">Link works for</string>
+    <string name="share_days">%1$d days</string>
+    <string name="share_link_password">Password</string>
+    <string name="share_link_password_hint">Besides the link, the password is needed to open it. Tell it to the other person some other way.</string>
+    <string name="share_link_make">Make link</string>
+    <string name="share_link_preparing">Preparing page %1$d of %2$d…</string>
+    <string name="share_link_uploading">Uploading…</string>
+    <string name="share_link_ready">The link is ready</string>
+    <string name="share_link_copied">Link copied</string>
+    <string name="share_link_existing">Links made so far</string>
+    <string name="share_link_until">Until %1$s</string>
+    <string name="share_link_with_password">With password</string>
+    <string name="share_link_stop">Stop sharing</string>
+    <string name="share_link_failed">The link could not be made. Check the connection and try again.</string>
+    <string name="share_link_too_many_pages">Up to %1$d pages can be shared by link.</string>
 </resources>

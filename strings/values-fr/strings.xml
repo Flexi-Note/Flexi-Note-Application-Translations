@@ -954,4 +954,25 @@
     <string name="book_device_remove_ask">Retirer cet appareil ? Ses manuels se fermeront une fois leur durée hors ligne écoulée.</string>
     <string name="book_devices_none">Aucun appareil pour l\'instant. Acheter ou ouvrir un manuel enregistre cet appareil.</string>
     <string name="book_export_blocked">Cette note contient un manuel protégé. Elle ne peut pas être exportée.</string>
+    <string name="lock_folder_title">Verrouiller ce dossier ?</string>
+    <string name="lock_folder_message">Le dossier et toutes les notes qu’il contient ne s’ouvriront qu’après le verrouillage de l’écran. Dans la bibliothèque, le dossier montre son nom, mais pas son contenu. Les notes déplacées dedans sont verrouillées aussi.</string>
+    <string name="locked_folder_message">Ce dossier est verrouillé. Passez le verrouillage de l’écran pour l’ouvrir.</string>
+    <string name="action_open_locked_folder">Ouvrir le dossier</string>
+    <string name="action_share_link">Partager par lien</string>
+    <string name="share_link_intro">Toute personne ayant le lien peut voir les pages de cette note sous forme d’images dans un navigateur. Les pages sont chiffrées sur cet appareil avant l’envoi ; le serveur ne peut pas les lire.</string>
+    <string name="share_link_days">Le lien fonctionne pendant</string>
+    <string name="share_days">%1$d jours</string>
+    <string name="share_link_password">Mot de passe</string>
+    <string name="share_link_password_hint">En plus du lien, le mot de passe est nécessaire pour l’ouvrir. Communiquez-le à l’autre personne par un autre moyen.</string>
+    <string name="share_link_make">Créer le lien</string>
+    <string name="share_link_preparing">Préparation de la page %1$d sur %2$d…</string>
+    <string name="share_link_uploading">Envoi en cours…</string>
+    <string name="share_link_ready">Le lien est prêt</string>
+    <string name="share_link_copied">Lien copié</string>
+    <string name="share_link_existing">Liens déjà créés</string>
+    <string name="share_link_until">Jusqu’au %1$s</string>
+    <string name="share_link_with_password">Avec mot de passe</string>
+    <string name="share_link_stop">Arrêter le partage</string>
+    <string name="share_link_failed">Le lien n’a pas pu être créé. Vérifiez la connexion et réessayez.</string>
+    <string name="share_link_too_many_pages">Jusqu’à %1$d pages peuvent être partagées par lien.</string>
 </resources>

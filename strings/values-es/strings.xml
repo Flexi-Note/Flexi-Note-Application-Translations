@@ -954,4 +954,25 @@
     <string name="book_device_remove_ask">¿Quitar este dispositivo? Sus libros de texto se cerrarán cuando se agote su tiempo sin conexión.</string>
     <string name="book_devices_none">Aún no hay dispositivos. Comprar o abrir un libro de texto registra este dispositivo.</string>
     <string name="book_export_blocked">Esta nota contiene un libro de texto protegido. No se puede exportar.</string>
+    <string name="lock_folder_title">¿Bloquear esta carpeta?</string>
+    <string name="lock_folder_message">La carpeta y todas las notas que contiene solo se abrirán tras el bloqueo de pantalla. En la biblioteca se ve el nombre de la carpeta, pero no su contenido. Las notas que se muevan a ella también se bloquean.</string>
+    <string name="locked_folder_message">Esta carpeta está bloqueada. Supera el bloqueo de pantalla para abrirla.</string>
+    <string name="action_open_locked_folder">Abrir carpeta</string>
+    <string name="action_share_link">Compartir por enlace</string>
+    <string name="share_link_intro">Cualquiera con el enlace puede ver las páginas de esta nota como imágenes en un navegador. Las páginas se cifran en este dispositivo antes de enviarse; el servidor no puede leerlas.</string>
+    <string name="share_link_days">El enlace funciona durante</string>
+    <string name="share_days">%1$d días</string>
+    <string name="share_link_password">Contraseña</string>
+    <string name="share_link_password_hint">Además del enlace, hace falta la contraseña para abrirlo. Dísela a la otra persona por otro medio.</string>
+    <string name="share_link_make">Crear enlace</string>
+    <string name="share_link_preparing">Preparando la página %1$d de %2$d…</string>
+    <string name="share_link_uploading">Subiendo…</string>
+    <string name="share_link_ready">El enlace está listo</string>
+    <string name="share_link_copied">Enlace copiado</string>
+    <string name="share_link_existing">Enlaces creados</string>
+    <string name="share_link_until">Hasta el %1$s</string>
+    <string name="share_link_with_password">Con contraseña</string>
+    <string name="share_link_stop">Dejar de compartir</string>
+    <string name="share_link_failed">No se pudo crear el enlace. Comprueba la conexión e inténtalo de nuevo.</string>
+    <string name="share_link_too_many_pages">Por enlace se pueden compartir hasta %1$d páginas.</string>
 </resources>

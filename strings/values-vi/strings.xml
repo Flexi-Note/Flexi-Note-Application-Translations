@@ -925,4 +925,25 @@
     <string name="book_device_remove_ask">Xóa thiết bị này? Sách giáo khoa trên đó sẽ đóng khi hết thời gian dùng ngoại tuyến.</string>
     <string name="book_devices_none">Chưa có thiết bị nào. Mua hoặc mở một cuốn sách giáo khoa sẽ đăng ký thiết bị này.</string>
     <string name="book_export_blocked">Ghi chú này chứa sách giáo khoa được bảo vệ. Không thể xuất.</string>
+    <string name="lock_folder_title">Khóa thư mục này?</string>
+    <string name="lock_folder_message">Thư mục và mọi ghi chú trong đó chỉ mở sau khi qua khóa màn hình. Trong thư viện chỉ thấy tên thư mục, không thấy nội dung bên trong. Ghi chú chuyển vào đó cũng bị khóa.</string>
+    <string name="locked_folder_message">Thư mục này đã khóa. Qua khóa màn hình để mở.</string>
+    <string name="action_open_locked_folder">Mở thư mục</string>
+    <string name="action_share_link">Chia sẻ bằng liên kết</string>
+    <string name="share_link_intro">Bất kỳ ai có liên kết đều có thể xem các trang của ghi chú này dưới dạng hình ảnh trong trình duyệt. Các trang được mã hóa trên thiết bị này trước khi gửi; máy chủ không đọc được.</string>
+    <string name="share_link_days">Liên kết có hiệu lực trong</string>
+    <string name="share_days">%1$d ngày</string>
+    <string name="share_link_password">Mật khẩu</string>
+    <string name="share_link_password_hint">Ngoài liên kết, cần có mật khẩu để mở. Hãy báo mật khẩu cho người kia bằng cách khác.</string>
+    <string name="share_link_make">Tạo liên kết</string>
+    <string name="share_link_preparing">Đang chuẩn bị trang %1$d trên %2$d…</string>
+    <string name="share_link_uploading">Đang tải lên…</string>
+    <string name="share_link_ready">Liên kết đã sẵn sàng</string>
+    <string name="share_link_copied">Đã sao chép liên kết</string>
+    <string name="share_link_existing">Liên kết đã tạo</string>
+    <string name="share_link_until">Đến %1$s</string>
+    <string name="share_link_with_password">Có mật khẩu</string>
+    <string name="share_link_stop">Ngừng chia sẻ</string>
+    <string name="share_link_failed">Không tạo được liên kết. Hãy kiểm tra kết nối và thử lại.</string>
+    <string name="share_link_too_many_pages">Có thể chia sẻ tối đa %1$d trang bằng liên kết.</string>
 </resources>
