@@ -1021,4 +1021,27 @@
     <string name="ai_tool_note">Preparando el contenido para la nota…</string>
     <string name="text_note">Nota de texto</string>
     <string name="text_note_dated">Nota de texto %1$s</string>
+    <string name="write_together">Escribir juntos</string>
+    <string name="live_explain">Quien tenga el enlace escribe contigo en esta nota en directo. El enlace contiene la clave; el servidor no puede leer la nota.</string>
+    <string name="live_start">Empezar</string>
+    <string name="live_copy_link">Copiar enlace</string>
+    <string name="live_share">Compartir</string>
+    <string name="live_end">Terminar para todos</string>
+    <string name="live_leave">Salir</string>
+    <string name="live_members">%1$d personas</string>
+    <string name="live_host">(anfitrión)</string>
+    <string name="live_join_title">¿Unirse a esta nota?</string>
+    <string name="live_join_explain">Alguien está escribiendo en una nota y te envió el enlace. La nota se añade a tu biblioteca y se abre; lo que escribas llega a todos los que están en ella.</string>
+    <string name="live_join">Unirse</string>
+    <string name="live_connecting">Conectando…</string>
+    <string name="live_reconnecting">Reconectando…</string>
+    <string name="live_reconnect">Reconectar</string>
+    <string name="live_forget">Olvidar</string>
+    <string name="live_ended">El anfitrión lo terminó.</string>
+    <string name="live_gone">Este enlace ya no funciona.</string>
+    <string name="live_full">No hay sitio para más personas.</string>
+    <string name="live_close_first">Cierra la nota primero.</string>
+    <string name="live_failed">No se pudo conectar.</string>
+    <string name="live_left">Has salido.</string>
+    <string name="live_on_page">página %1$d</string>
 </resources>

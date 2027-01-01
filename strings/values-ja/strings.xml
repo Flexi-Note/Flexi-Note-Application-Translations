@@ -992,4 +992,27 @@
     <string name="ai_tool_note">ノートに入れる内容を準備しています…</string>
     <string name="text_note">テキストノート</string>
     <string name="text_note_dated">テキストノート %1$s</string>
+    <string name="write_together">一緒に書く</string>
+    <string name="live_explain">リンクを受け取った人がこのノートにリアルタイムで一緒に書きます。鍵はリンクに含まれ、サーバーはノートを読めません。</string>
+    <string name="live_start">開始</string>
+    <string name="live_copy_link">リンクをコピー</string>
+    <string name="live_share">共有</string>
+    <string name="live_end">全員で終了</string>
+    <string name="live_leave">退出</string>
+    <string name="live_members">%1$d人</string>
+    <string name="live_host">（主催者）</string>
+    <string name="live_join_title">このノートに参加しますか？</string>
+    <string name="live_join_explain">誰かがノートに書いていて、そのリンクが届きました。ノートはライブラリに追加されて開き、ここに書いた内容は参加者全員に届きます。</string>
+    <string name="live_join">参加</string>
+    <string name="live_connecting">接続中…</string>
+    <string name="live_reconnecting">再接続中…</string>
+    <string name="live_reconnect">再接続</string>
+    <string name="live_forget">削除</string>
+    <string name="live_ended">主催者が終了しました。</string>
+    <string name="live_gone">このリンクは使えなくなりました。</string>
+    <string name="live_full">これ以上参加できません。</string>
+    <string name="live_close_first">先にノートを閉じてください。</string>
+    <string name="live_failed">接続できませんでした。</string>
+    <string name="live_left">退出しました。</string>
+    <string name="live_on_page">%1$dページ</string>
 </resources>

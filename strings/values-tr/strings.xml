@@ -1007,4 +1007,27 @@
     <string name="ai_tool_note">Nota eklenecek içerik hazırlanıyor…</string>
     <string name="text_note">Metin notu</string>
     <string name="text_note_dated">Metin notu %1$s</string>
+    <string name="write_together">Birlikte yaz</string>
+    <string name="live_explain">Bağlantıya sahip herkes bu notta sizinle canlı yazar. Anahtar bağlantının içindedir; sunucu notu okuyamaz.</string>
+    <string name="live_start">Başlat</string>
+    <string name="live_copy_link">Bağlantıyı kopyala</string>
+    <string name="live_share">Paylaş</string>
+    <string name="live_end">Herkes için bitir</string>
+    <string name="live_leave">Ayrıl</string>
+    <string name="live_members">%1$d kişi</string>
+    <string name="live_host">(sahip)</string>
+    <string name="live_join_title">Bu nota katılınsın mı?</string>
+    <string name="live_join_explain">Biri bir notta yazıyor ve size bağlantıyı gönderdi. Not kitaplığınıza eklenir ve açılır; yazdıklarınız içindeki herkese gider.</string>
+    <string name="live_join">Katıl</string>
+    <string name="live_connecting">Bağlanıyor…</string>
+    <string name="live_reconnecting">Yeniden bağlanıyor…</string>
+    <string name="live_reconnect">Yeniden bağlan</string>
+    <string name="live_forget">Unut</string>
+    <string name="live_ended">Sahip sonlandırdı.</string>
+    <string name="live_gone">Bu bağlantı artık çalışmıyor.</string>
+    <string name="live_full">Daha fazla kişiye yer yok.</string>
+    <string name="live_close_first">Önce notu kapatın.</string>
+    <string name="live_failed">Bağlanılamadı.</string>
+    <string name="live_left">Ayrıldınız.</string>
+    <string name="live_on_page">sayfa %1$d</string>
 </resources>

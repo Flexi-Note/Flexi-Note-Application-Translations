@@ -1121,4 +1121,27 @@
     <string name="ai_tool_note">Preparing what goes into the note…</string>
     <string name="text_note">Text note</string>
     <string name="text_note_dated">Text note %1$s</string>
+    <string name="write_together">Write together</string>
+    <string name="live_explain">Everyone with the link writes in this note with you, live. The link holds the key; the server cannot read the note.</string>
+    <string name="live_start">Start</string>
+    <string name="live_copy_link">Copy link</string>
+    <string name="live_share">Share</string>
+    <string name="live_end">End for everyone</string>
+    <string name="live_leave">Leave</string>
+    <string name="live_members">%1$d people</string>
+    <string name="live_host">(host)</string>
+    <string name="live_join_title">Join this note?</string>
+    <string name="live_join_explain">Someone is writing in a note and sent you the link. The note is added to your library and opens; what you write goes to everyone in it.</string>
+    <string name="live_join">Join</string>
+    <string name="live_connecting">Connecting…</string>
+    <string name="live_reconnecting">Reconnecting…</string>
+    <string name="live_reconnect">Reconnect</string>
+    <string name="live_forget">Forget</string>
+    <string name="live_ended">The host ended it.</string>
+    <string name="live_gone">This link no longer works.</string>
+    <string name="live_full">No room for more people.</string>
+    <string name="live_close_first">Close the note first.</string>
+    <string name="live_failed">Could not connect.</string>
+    <string name="live_left">You left.</string>
+    <string name="live_on_page">page %1$d</string>
 </resources>

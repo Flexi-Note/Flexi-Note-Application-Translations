@@ -1021,4 +1021,27 @@
     <string name="ai_tool_note">Préparation du contenu pour la note…</string>
     <string name="text_note">Note texte</string>
     <string name="text_note_dated">Note texte %1$s</string>
+    <string name="write_together">Écrire ensemble</string>
+    <string name="live_explain">Toute personne ayant le lien écrit avec vous dans cette note, en direct. Le lien contient la clé ; le serveur ne peut pas lire la note.</string>
+    <string name="live_start">Commencer</string>
+    <string name="live_copy_link">Copier le lien</string>
+    <string name="live_share">Partager</string>
+    <string name="live_end">Terminer pour tous</string>
+    <string name="live_leave">Quitter</string>
+    <string name="live_members">%1$d personnes</string>
+    <string name="live_host">(hôte)</string>
+    <string name="live_join_title">Rejoindre cette note ?</string>
+    <string name="live_join_explain">Quelqu\'un écrit dans une note et vous a envoyé le lien. La note est ajoutée à votre bibliothèque et s\'ouvre ; ce que vous écrivez parvient à tous ceux qui y sont.</string>
+    <string name="live_join">Rejoindre</string>
+    <string name="live_connecting">Connexion…</string>
+    <string name="live_reconnecting">Reconnexion…</string>
+    <string name="live_reconnect">Reconnecter</string>
+    <string name="live_forget">Oublier</string>
+    <string name="live_ended">L\'hôte y a mis fin.</string>
+    <string name="live_gone">Ce lien ne fonctionne plus.</string>
+    <string name="live_full">Plus de place pour d\'autres personnes.</string>
+    <string name="live_close_first">Fermez d\'abord la note.</string>
+    <string name="live_failed">Connexion impossible.</string>
+    <string name="live_left">Vous avez quitté.</string>
+    <string name="live_on_page">page %1$d</string>
 </resources>

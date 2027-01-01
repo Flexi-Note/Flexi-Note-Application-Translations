@@ -1007,4 +1007,27 @@
     <string name="ai_tool_note">Bereitet den Inhalt für die Notiz vor …</string>
     <string name="text_note">Textnotiz</string>
     <string name="text_note_dated">Textnotiz %1$s</string>
+    <string name="write_together">Gemeinsam schreiben</string>
+    <string name="live_explain">Alle mit dem Link schreiben live mit dir in dieser Notiz. Der Schlüssel steckt im Link; der Server kann die Notiz nicht lesen.</string>
+    <string name="live_start">Starten</string>
+    <string name="live_copy_link">Link kopieren</string>
+    <string name="live_share">Teilen</string>
+    <string name="live_end">Für alle beenden</string>
+    <string name="live_leave">Verlassen</string>
+    <string name="live_members">%1$d Personen</string>
+    <string name="live_host">(Gastgeber)</string>
+    <string name="live_join_title">Dieser Notiz beitreten?</string>
+    <string name="live_join_explain">Jemand schreibt in einer Notiz und hat dir den Link geschickt. Die Notiz wird deiner Bibliothek hinzugefügt und geöffnet; was du schreibst, geht an alle darin.</string>
+    <string name="live_join">Beitreten</string>
+    <string name="live_connecting">Verbinden…</string>
+    <string name="live_reconnecting">Erneut verbinden…</string>
+    <string name="live_reconnect">Erneut verbinden</string>
+    <string name="live_forget">Vergessen</string>
+    <string name="live_ended">Der Gastgeber hat es beendet.</string>
+    <string name="live_gone">Dieser Link funktioniert nicht mehr.</string>
+    <string name="live_full">Kein Platz für weitere Personen.</string>
+    <string name="live_close_first">Schließe zuerst die Notiz.</string>
+    <string name="live_failed">Verbindung nicht möglich.</string>
+    <string name="live_left">Du hast die Notiz verlassen.</string>
+    <string name="live_on_page">Seite %1$d</string>
 </resources>

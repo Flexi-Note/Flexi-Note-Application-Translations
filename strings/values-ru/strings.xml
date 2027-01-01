@@ -1037,4 +1037,27 @@
     <string name="ai_tool_note">Готовит содержимое для заметки…</string>
     <string name="text_note">Текстовая заметка</string>
     <string name="text_note_dated">Текстовая заметка %1$s</string>
+    <string name="write_together">Писать вместе</string>
+    <string name="live_explain">Все, у кого есть ссылка, пишут в этой заметке вместе с вами в реальном времени. Ключ находится в ссылке; сервер не может прочитать заметку.</string>
+    <string name="live_start">Начать</string>
+    <string name="live_copy_link">Копировать ссылку</string>
+    <string name="live_share">Поделиться</string>
+    <string name="live_end">Завершить для всех</string>
+    <string name="live_leave">Выйти</string>
+    <string name="live_members">Участники: %1$d</string>
+    <string name="live_host">(организатор)</string>
+    <string name="live_join_title">Присоединиться к заметке?</string>
+    <string name="live_join_explain">Кто-то пишет в заметке и прислал вам ссылку. Заметка добавится в вашу библиотеку и откроется; написанное вами увидят все её участники.</string>
+    <string name="live_join">Присоединиться</string>
+    <string name="live_connecting">Подключение…</string>
+    <string name="live_reconnecting">Переподключение…</string>
+    <string name="live_reconnect">Переподключиться</string>
+    <string name="live_forget">Забыть</string>
+    <string name="live_ended">Организатор завершил сеанс.</string>
+    <string name="live_gone">Эта ссылка больше не работает.</string>
+    <string name="live_full">Больше участников не вместить.</string>
+    <string name="live_close_first">Сначала закройте заметку.</string>
+    <string name="live_failed">Не удалось подключиться.</string>
+    <string name="live_left">Вы вышли.</string>
+    <string name="live_on_page">стр. %1$d</string>
 </resources>

@@ -992,4 +992,27 @@
     <string name="ai_tool_note">กำลังเตรียมเนื้อหาสำหรับโน้ต…</string>
     <string name="text_note">โน้ตข้อความ</string>
     <string name="text_note_dated">โน้ตข้อความ %1$s</string>
+    <string name="write_together">เขียนด้วยกัน</string>
+    <string name="live_explain">ทุกคนที่มีลิงก์จะเขียนในโน้ตนี้ร่วมกับคุณแบบเรียลไทม์ กุญแจอยู่ในลิงก์ เซิร์ฟเวอร์อ่านโน้ตไม่ได้</string>
+    <string name="live_start">เริ่ม</string>
+    <string name="live_copy_link">คัดลอกลิงก์</string>
+    <string name="live_share">แชร์</string>
+    <string name="live_end">จบสำหรับทุกคน</string>
+    <string name="live_leave">ออก</string>
+    <string name="live_members">%1$d คน</string>
+    <string name="live_host">(เจ้าของห้อง)</string>
+    <string name="live_join_title">เข้าร่วมโน้ตนี้ไหม</string>
+    <string name="live_join_explain">มีคนกำลังเขียนโน้ตและส่งลิงก์ให้คุณ โน้ตจะถูกเพิ่มในคลังของคุณและเปิดขึ้น สิ่งที่คุณเขียนจะส่งถึงทุกคนในนั้น</string>
+    <string name="live_join">เข้าร่วม</string>
+    <string name="live_connecting">กำลังเชื่อมต่อ…</string>
+    <string name="live_reconnecting">กำลังเชื่อมต่อใหม่…</string>
+    <string name="live_reconnect">เชื่อมต่อใหม่</string>
+    <string name="live_forget">ลืม</string>
+    <string name="live_ended">เจ้าของห้องจบแล้ว</string>
+    <string name="live_gone">ลิงก์นี้ใช้ไม่ได้แล้ว</string>
+    <string name="live_full">ไม่มีที่สำหรับคนเพิ่มแล้ว</string>
+    <string name="live_close_first">ปิดโน้ตก่อน</string>
+    <string name="live_failed">เชื่อมต่อไม่ได้</string>
+    <string name="live_left">คุณออกแล้ว</string>
+    <string name="live_on_page">หน้า %1$d</string>
 </resources>

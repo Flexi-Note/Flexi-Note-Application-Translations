@@ -992,4 +992,27 @@
     <string name="ai_tool_note">Menyiapkan isi untuk catatan…</string>
     <string name="text_note">Catatan teks</string>
     <string name="text_note_dated">Catatan teks %1$s</string>
+    <string name="write_together">Menulis bersama</string>
+    <string name="live_explain">Semua orang yang punya tautannya menulis di catatan ini bersama Anda secara langsung. Kuncinya ada di tautan; server tidak dapat membaca catatan.</string>
+    <string name="live_start">Mulai</string>
+    <string name="live_copy_link">Salin tautan</string>
+    <string name="live_share">Bagikan</string>
+    <string name="live_end">Akhiri untuk semua</string>
+    <string name="live_leave">Keluar</string>
+    <string name="live_members">%1$d orang</string>
+    <string name="live_host">(tuan rumah)</string>
+    <string name="live_join_title">Bergabung ke catatan ini?</string>
+    <string name="live_join_explain">Seseorang sedang menulis di catatan dan mengirimi Anda tautannya. Catatan itu ditambahkan ke pustaka Anda dan dibuka; yang Anda tulis sampai ke semua orang di dalamnya.</string>
+    <string name="live_join">Gabung</string>
+    <string name="live_connecting">Menghubungkan…</string>
+    <string name="live_reconnecting">Menghubungkan ulang…</string>
+    <string name="live_reconnect">Hubungkan ulang</string>
+    <string name="live_forget">Lupakan</string>
+    <string name="live_ended">Tuan rumah mengakhirinya.</string>
+    <string name="live_gone">Tautan ini tidak berlaku lagi.</string>
+    <string name="live_full">Tidak ada tempat untuk lebih banyak orang.</string>
+    <string name="live_close_first">Tutup catatan itu dulu.</string>
+    <string name="live_failed">Tidak dapat terhubung.</string>
+    <string name="live_left">Anda keluar.</string>
+    <string name="live_on_page">halaman %1$d</string>
 </resources>

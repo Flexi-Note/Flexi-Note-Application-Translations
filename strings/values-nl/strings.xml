@@ -1007,4 +1007,27 @@
     <string name="ai_tool_note">De inhoud voor de notitie wordt voorbereid…</string>
     <string name="text_note">Tekstnotitie</string>
     <string name="text_note_dated">Tekstnotitie %1$s</string>
+    <string name="write_together">Samen schrijven</string>
+    <string name="live_explain">Iedereen met de link schrijft live met je mee in deze notitie. De sleutel zit in de link; de server kan de notitie niet lezen.</string>
+    <string name="live_start">Starten</string>
+    <string name="live_copy_link">Link kopiëren</string>
+    <string name="live_share">Delen</string>
+    <string name="live_end">Beëindigen voor iedereen</string>
+    <string name="live_leave">Verlaten</string>
+    <string name="live_members">%1$d personen</string>
+    <string name="live_host">(host)</string>
+    <string name="live_join_title">Deelnemen aan deze notitie?</string>
+    <string name="live_join_explain">Iemand schrijft in een notitie en heeft je de link gestuurd. De notitie wordt aan je bibliotheek toegevoegd en geopend; wat je schrijft gaat naar iedereen erin.</string>
+    <string name="live_join">Deelnemen</string>
+    <string name="live_connecting">Verbinden…</string>
+    <string name="live_reconnecting">Opnieuw verbinden…</string>
+    <string name="live_reconnect">Opnieuw verbinden</string>
+    <string name="live_forget">Vergeten</string>
+    <string name="live_ended">De host heeft het beëindigd.</string>
+    <string name="live_gone">Deze link werkt niet meer.</string>
+    <string name="live_full">Geen plaats voor meer mensen.</string>
+    <string name="live_close_first">Sluit eerst de notitie.</string>
+    <string name="live_failed">Kon geen verbinding maken.</string>
+    <string name="live_left">Je hebt verlaten.</string>
+    <string name="live_on_page">pagina %1$d</string>
 </resources>

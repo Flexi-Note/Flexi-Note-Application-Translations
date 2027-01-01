@@ -992,4 +992,27 @@
     <string name="ai_tool_note">正在准备要放入笔记的内容…</string>
     <string name="text_note">文本笔记</string>
     <string name="text_note_dated">文本笔记 %1$s</string>
+    <string name="write_together">一起书写</string>
+    <string name="live_explain">拿到链接的人可以和你一起实时书写这篇笔记。密钥在链接里，服务器无法读取笔记。</string>
+    <string name="live_start">开始</string>
+    <string name="live_copy_link">复制链接</string>
+    <string name="live_share">分享</string>
+    <string name="live_end">为所有人结束</string>
+    <string name="live_leave">退出</string>
+    <string name="live_members">%1$d 人</string>
+    <string name="live_host">（发起人）</string>
+    <string name="live_join_title">加入这篇笔记？</string>
+    <string name="live_join_explain">有人正在书写一篇笔记并把链接发给了你。该笔记会添加到你的资料库并打开；你写的内容会发送给其中的每个人。</string>
+    <string name="live_join">加入</string>
+    <string name="live_connecting">正在连接…</string>
+    <string name="live_reconnecting">正在重新连接…</string>
+    <string name="live_reconnect">重新连接</string>
+    <string name="live_forget">忘记</string>
+    <string name="live_ended">发起人已结束。</string>
+    <string name="live_gone">此链接已失效。</string>
+    <string name="live_full">人数已满。</string>
+    <string name="live_close_first">请先关闭该笔记。</string>
+    <string name="live_failed">无法连接。</string>
+    <string name="live_left">你已退出。</string>
+    <string name="live_on_page">第 %1$d 页</string>
 </resources>

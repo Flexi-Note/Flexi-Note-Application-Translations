@@ -992,4 +992,27 @@
     <string name="ai_tool_note">Đang chuẩn bị nội dung cho ghi chú…</string>
     <string name="text_note">Ghi chú văn bản</string>
     <string name="text_note_dated">Ghi chú văn bản %1$s</string>
+    <string name="write_together">Cùng viết</string>
+    <string name="live_explain">Mọi người có liên kết sẽ cùng viết trực tiếp vào ghi chú này với bạn. Khóa nằm trong liên kết; máy chủ không đọc được ghi chú.</string>
+    <string name="live_start">Bắt đầu</string>
+    <string name="live_copy_link">Sao chép liên kết</string>
+    <string name="live_share">Chia sẻ</string>
+    <string name="live_end">Kết thúc cho mọi người</string>
+    <string name="live_leave">Rời khỏi</string>
+    <string name="live_members">%1$d người</string>
+    <string name="live_host">(chủ phòng)</string>
+    <string name="live_join_title">Tham gia ghi chú này?</string>
+    <string name="live_join_explain">Ai đó đang viết trong một ghi chú và gửi liên kết cho bạn. Ghi chú được thêm vào thư viện của bạn và mở ra; những gì bạn viết sẽ đến với mọi người trong đó.</string>
+    <string name="live_join">Tham gia</string>
+    <string name="live_connecting">Đang kết nối…</string>
+    <string name="live_reconnecting">Đang kết nối lại…</string>
+    <string name="live_reconnect">Kết nối lại</string>
+    <string name="live_forget">Quên</string>
+    <string name="live_ended">Chủ phòng đã kết thúc.</string>
+    <string name="live_gone">Liên kết này không còn dùng được.</string>
+    <string name="live_full">Không còn chỗ cho thêm người.</string>
+    <string name="live_close_first">Hãy đóng ghi chú trước.</string>
+    <string name="live_failed">Không thể kết nối.</string>
+    <string name="live_left">Bạn đã rời khỏi.</string>
+    <string name="live_on_page">trang %1$d</string>
 </resources>

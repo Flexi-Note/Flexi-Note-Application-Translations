@@ -1007,4 +1007,27 @@
     <string name="ai_tool_note">नोट में डालने की सामग्री तैयार कर रहा है…</string>
     <string name="text_note">टेक्स्ट नोट</string>
     <string name="text_note_dated">टेक्स्ट नोट %1$s</string>
+    <string name="write_together">साथ में लिखें</string>
+    <string name="live_explain">लिंक वाला हर व्यक्ति इस नोट में आपके साथ लाइव लिखता है। कुंजी लिंक में है; सर्वर नोट नहीं पढ़ सकता।</string>
+    <string name="live_start">शुरू करें</string>
+    <string name="live_copy_link">लिंक कॉपी करें</string>
+    <string name="live_share">शेयर करें</string>
+    <string name="live_end">सभी के लिए समाप्त करें</string>
+    <string name="live_leave">छोड़ें</string>
+    <string name="live_members">%1$d लोग</string>
+    <string name="live_host">(होस्ट)</string>
+    <string name="live_join_title">इस नोट में शामिल हों?</string>
+    <string name="live_join_explain">कोई एक नोट में लिख रहा है और आपको लिंक भेजा है। नोट आपकी लाइब्रेरी में जुड़कर खुलेगा; आप जो लिखेंगे वह उसमें मौजूद सभी तक जाएगा।</string>
+    <string name="live_join">शामिल हों</string>
+    <string name="live_connecting">कनेक्ट हो रहा है…</string>
+    <string name="live_reconnecting">फिर से कनेक्ट हो रहा है…</string>
+    <string name="live_reconnect">फिर से कनेक्ट करें</string>
+    <string name="live_forget">भूल जाएं</string>
+    <string name="live_ended">होस्ट ने इसे समाप्त कर दिया।</string>
+    <string name="live_gone">यह लिंक अब काम नहीं करता।</string>
+    <string name="live_full">और लोगों के लिए जगह नहीं है।</string>
+    <string name="live_close_first">पहले नोट बंद करें।</string>
+    <string name="live_failed">कनेक्ट नहीं हो सका।</string>
+    <string name="live_left">आपने छोड़ दिया।</string>
+    <string name="live_on_page">पृष्ठ %1$d</string>
 </resources>

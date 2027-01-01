@@ -1037,4 +1037,27 @@
     <string name="ai_tool_note">Przygotowuje treść do notatki…</string>
     <string name="text_note">Notatka tekstowa</string>
     <string name="text_note_dated">Notatka tekstowa %1$s</string>
+    <string name="write_together">Pisz wspólnie</string>
+    <string name="live_explain">Każdy z linkiem pisze z Tobą w tej notatce na żywo. Klucz jest w linku; serwer nie może odczytać notatki.</string>
+    <string name="live_start">Rozpocznij</string>
+    <string name="live_copy_link">Kopiuj link</string>
+    <string name="live_share">Udostępnij</string>
+    <string name="live_end">Zakończ dla wszystkich</string>
+    <string name="live_leave">Opuść</string>
+    <string name="live_members">Osoby: %1$d</string>
+    <string name="live_host">(gospodarz)</string>
+    <string name="live_join_title">Dołączyć do tej notatki?</string>
+    <string name="live_join_explain">Ktoś pisze w notatce i przesłał Ci link. Notatka zostanie dodana do Twojej biblioteki i otwarta; to, co napiszesz, trafi do wszystkich w niej.</string>
+    <string name="live_join">Dołącz</string>
+    <string name="live_connecting">Łączenie…</string>
+    <string name="live_reconnecting">Ponowne łączenie…</string>
+    <string name="live_reconnect">Połącz ponownie</string>
+    <string name="live_forget">Zapomnij</string>
+    <string name="live_ended">Gospodarz zakończył.</string>
+    <string name="live_gone">Ten link już nie działa.</string>
+    <string name="live_full">Brak miejsca dla kolejnych osób.</string>
+    <string name="live_close_first">Najpierw zamknij notatkę.</string>
+    <string name="live_failed">Nie udało się połączyć.</string>
+    <string name="live_left">Opuszczono.</string>
+    <string name="live_on_page">strona %1$d</string>
 </resources>
