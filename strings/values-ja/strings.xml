@@ -982,4 +982,14 @@
     <string name="restore_password_title">このバックアップはロックされています</string>
     <string name="restore_password_text">保存したときのパスワードを入力してください。</string>
     <string name="restore_wrong_password">パスワードが違います。</string>
+    <string name="sync_network_error">ネットワークエラーのため同期できませんでした</string>
+    <string name="ai_thinking">考えています…</string>
+    <string name="ai_writing">回答を書いています…</string>
+    <string name="ai_tool_create_note">ノートを作成しています…</string>
+    <string name="ai_tool_find_notes">ノートを探しています…</string>
+    <string name="ai_tool_add_text">ノートに書き込んでいます…</string>
+    <string name="ai_tool_open_note">ノートを開いています…</string>
+    <string name="ai_tool_note">ノートに入れる内容を準備しています…</string>
+    <string name="text_note">テキストノート</string>
+    <string name="text_note_dated">テキストノート %1$s</string>
 </resources>

@@ -982,4 +982,14 @@
     <string name="restore_password_title">Bản sao lưu này đã được khóa</string>
     <string name="restore_password_text">Nhập mật khẩu đã dùng khi lưu.</string>
     <string name="restore_wrong_password">Mật khẩu sai.</string>
+    <string name="sync_network_error">Lỗi mạng khi đồng bộ</string>
+    <string name="ai_thinking">Đang suy nghĩ…</string>
+    <string name="ai_writing">Đang viết câu trả lời…</string>
+    <string name="ai_tool_create_note">Đang tạo ghi chú…</string>
+    <string name="ai_tool_find_notes">Đang tìm ghi chú…</string>
+    <string name="ai_tool_add_text">Đang viết vào ghi chú…</string>
+    <string name="ai_tool_open_note">Đang mở ghi chú…</string>
+    <string name="ai_tool_note">Đang chuẩn bị nội dung cho ghi chú…</string>
+    <string name="text_note">Ghi chú văn bản</string>
+    <string name="text_note_dated">Ghi chú văn bản %1$s</string>
 </resources>

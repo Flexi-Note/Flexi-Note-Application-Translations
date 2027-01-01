@@ -1111,4 +1111,14 @@
     <string name="restore_password_title">This backup is locked</string>
     <string name="restore_password_text">Enter the password it was saved with.</string>
     <string name="restore_wrong_password">The password is wrong.</string>
+    <string name="sync_network_error">Network error while syncing</string>
+    <string name="ai_thinking">Thinking…</string>
+    <string name="ai_writing">Writing the answer…</string>
+    <string name="ai_tool_create_note">Making a note…</string>
+    <string name="ai_tool_find_notes">Looking through your notes…</string>
+    <string name="ai_tool_add_text">Writing in the note…</string>
+    <string name="ai_tool_open_note">Opening the note…</string>
+    <string name="ai_tool_note">Preparing what goes into the note…</string>
+    <string name="text_note">Text note</string>
+    <string name="text_note_dated">Text note %1$s</string>
 </resources>

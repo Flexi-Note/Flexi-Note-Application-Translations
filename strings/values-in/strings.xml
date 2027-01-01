@@ -982,4 +982,14 @@
     <string name="restore_password_title">Cadangan ini terkunci</string>
     <string name="restore_password_text">Masukkan kata sandi yang dipakai saat menyimpannya.</string>
     <string name="restore_wrong_password">Kata sandi salah.</string>
+    <string name="sync_network_error">Kesalahan jaringan saat menyinkronkan</string>
+    <string name="ai_thinking">Sedang berpikir…</string>
+    <string name="ai_writing">Menulis jawaban…</string>
+    <string name="ai_tool_create_note">Membuat catatan…</string>
+    <string name="ai_tool_find_notes">Mencari catatan…</string>
+    <string name="ai_tool_add_text">Menulis di catatan…</string>
+    <string name="ai_tool_open_note">Membuka catatan…</string>
+    <string name="ai_tool_note">Menyiapkan isi untuk catatan…</string>
+    <string name="text_note">Catatan teks</string>
+    <string name="text_note_dated">Catatan teks %1$s</string>
 </resources>

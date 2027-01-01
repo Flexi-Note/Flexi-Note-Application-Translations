@@ -1052,4 +1052,14 @@
     <string name="restore_password_title">비밀번호가 걸린 백업입니다</string>
     <string name="restore_password_text">저장할 때 정한 비밀번호를 입력하세요.</string>
     <string name="restore_wrong_password">비밀번호가 틀렸습니다.</string>
+    <string name="sync_network_error">네트워크 오류로 동기화하지 못했습니다</string>
+    <string name="ai_thinking">생각하는 중…</string>
+    <string name="ai_writing">답변을 쓰는 중…</string>
+    <string name="ai_tool_create_note">노트를 만드는 중…</string>
+    <string name="ai_tool_find_notes">노트를 찾는 중…</string>
+    <string name="ai_tool_add_text">노트에 쓰는 중…</string>
+    <string name="ai_tool_open_note">노트를 여는 중…</string>
+    <string name="ai_tool_note">노트에 넣을 내용을 준비하는 중…</string>
+    <string name="text_note">텍스트 노트</string>
+    <string name="text_note_dated">텍스트 노트 %1$s</string>
 </resources>

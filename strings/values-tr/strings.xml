@@ -997,4 +997,14 @@
     <string name="restore_password_title">Bu yedek kilitli</string>
     <string name="restore_password_text">Kaydedilirken kullanılan parolayı girin.</string>
     <string name="restore_wrong_password">Parola yanlış.</string>
+    <string name="sync_network_error">Eşitleme sırasında ağ hatası</string>
+    <string name="ai_thinking">Düşünüyor…</string>
+    <string name="ai_writing">Yanıt yazılıyor…</string>
+    <string name="ai_tool_create_note">Not oluşturuluyor…</string>
+    <string name="ai_tool_find_notes">Notlar aranıyor…</string>
+    <string name="ai_tool_add_text">Nota yazılıyor…</string>
+    <string name="ai_tool_open_note">Not açılıyor…</string>
+    <string name="ai_tool_note">Nota eklenecek içerik hazırlanıyor…</string>
+    <string name="text_note">Metin notu</string>
+    <string name="text_note_dated">Metin notu %1$s</string>
 </resources>

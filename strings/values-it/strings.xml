@@ -1011,4 +1011,14 @@
     <string name="restore_password_title">Questo backup è protetto</string>
     <string name="restore_password_text">Inserisci la password con cui è stato salvato.</string>
     <string name="restore_wrong_password">La password è sbagliata.</string>
+    <string name="sync_network_error">Errore di rete durante la sincronizzazione</string>
+    <string name="ai_thinking">Sta pensando…</string>
+    <string name="ai_writing">Sta scrivendo la risposta…</string>
+    <string name="ai_tool_create_note">Sta creando una nota…</string>
+    <string name="ai_tool_find_notes">Sta cercando tra le note…</string>
+    <string name="ai_tool_add_text">Sta scrivendo nella nota…</string>
+    <string name="ai_tool_open_note">Sta aprendo la nota…</string>
+    <string name="ai_tool_note">Sta preparando il contenuto per la nota…</string>
+    <string name="text_note">Nota di testo</string>
+    <string name="text_note_dated">Nota di testo %1$s</string>
 </resources>

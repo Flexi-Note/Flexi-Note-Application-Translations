@@ -982,4 +982,14 @@
     <string name="restore_password_title">ไฟล์สำรองนี้ถูกล็อก</string>
     <string name="restore_password_text">ใส่รหัสผ่านที่ใช้ตอนบันทึก</string>
     <string name="restore_wrong_password">รหัสผ่านไม่ถูกต้อง</string>
+    <string name="sync_network_error">เกิดข้อผิดพลาดของเครือข่ายขณะซิงค์</string>
+    <string name="ai_thinking">กำลังคิด…</string>
+    <string name="ai_writing">กำลังเขียนคำตอบ…</string>
+    <string name="ai_tool_create_note">กำลังสร้างโน้ต…</string>
+    <string name="ai_tool_find_notes">กำลังค้นหาโน้ต…</string>
+    <string name="ai_tool_add_text">กำลังเขียนลงในโน้ต…</string>
+    <string name="ai_tool_open_note">กำลังเปิดโน้ต…</string>
+    <string name="ai_tool_note">กำลังเตรียมเนื้อหาสำหรับโน้ต…</string>
+    <string name="text_note">โน้ตข้อความ</string>
+    <string name="text_note_dated">โน้ตข้อความ %1$s</string>
 </resources>

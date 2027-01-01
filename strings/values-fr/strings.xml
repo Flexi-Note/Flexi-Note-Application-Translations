@@ -1011,4 +1011,14 @@
     <string name="restore_password_title">Cette sauvegarde est protégée</string>
     <string name="restore_password_text">Saisissez le mot de passe utilisé lors de l’enregistrement.</string>
     <string name="restore_wrong_password">Le mot de passe est incorrect.</string>
+    <string name="sync_network_error">Erreur réseau lors de la synchronisation</string>
+    <string name="ai_thinking">Réflexion…</string>
+    <string name="ai_writing">Rédaction de la réponse…</string>
+    <string name="ai_tool_create_note">Création d’une note…</string>
+    <string name="ai_tool_find_notes">Recherche dans les notes…</string>
+    <string name="ai_tool_add_text">Écriture dans la note…</string>
+    <string name="ai_tool_open_note">Ouverture de la note…</string>
+    <string name="ai_tool_note">Préparation du contenu pour la note…</string>
+    <string name="text_note">Note texte</string>
+    <string name="text_note_dated">Note texte %1$s</string>
 </resources>

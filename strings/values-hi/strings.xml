@@ -997,4 +997,14 @@
     <string name="restore_password_title">यह बैकअप लॉक है</string>
     <string name="restore_password_text">वह पासवर्ड डालें जिसके साथ इसे सहेजा गया था।</string>
     <string name="restore_wrong_password">पासवर्ड गलत है।</string>
+    <string name="sync_network_error">सिंक करते समय नेटवर्क त्रुटि</string>
+    <string name="ai_thinking">सोच रहा है…</string>
+    <string name="ai_writing">उत्तर लिख रहा है…</string>
+    <string name="ai_tool_create_note">नोट बना रहा है…</string>
+    <string name="ai_tool_find_notes">नोट खोज रहा है…</string>
+    <string name="ai_tool_add_text">नोट में लिख रहा है…</string>
+    <string name="ai_tool_open_note">नोट खोल रहा है…</string>
+    <string name="ai_tool_note">नोट में डालने की सामग्री तैयार कर रहा है…</string>
+    <string name="text_note">टेक्स्ट नोट</string>
+    <string name="text_note_dated">टेक्स्ट नोट %1$s</string>
 </resources>

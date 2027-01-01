@@ -1011,4 +1011,14 @@
     <string name="restore_password_title">Esta copia está protegida</string>
     <string name="restore_password_text">Introduce la contraseña con la que se guardó.</string>
     <string name="restore_wrong_password">La contraseña no es correcta.</string>
+    <string name="sync_network_error">Error de red al sincronizar</string>
+    <string name="ai_thinking">Pensando…</string>
+    <string name="ai_writing">Escribiendo la respuesta…</string>
+    <string name="ai_tool_create_note">Creando una nota…</string>
+    <string name="ai_tool_find_notes">Buscando en las notas…</string>
+    <string name="ai_tool_add_text">Escribiendo en la nota…</string>
+    <string name="ai_tool_open_note">Abriendo la nota…</string>
+    <string name="ai_tool_note">Preparando el contenido para la nota…</string>
+    <string name="text_note">Nota de texto</string>
+    <string name="text_note_dated">Nota de texto %1$s</string>
 </resources>

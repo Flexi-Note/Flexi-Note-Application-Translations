@@ -997,4 +997,14 @@
     <string name="restore_password_title">Diese Sicherung ist geschützt</string>
     <string name="restore_password_text">Gib das Passwort ein, mit dem sie gespeichert wurde.</string>
     <string name="restore_wrong_password">Das Passwort ist falsch.</string>
+    <string name="sync_network_error">Netzwerkfehler beim Synchronisieren</string>
+    <string name="ai_thinking">Denkt nach …</string>
+    <string name="ai_writing">Schreibt die Antwort …</string>
+    <string name="ai_tool_create_note">Erstellt eine Notiz …</string>
+    <string name="ai_tool_find_notes">Durchsucht die Notizen …</string>
+    <string name="ai_tool_add_text">Schreibt in die Notiz …</string>
+    <string name="ai_tool_open_note">Öffnet die Notiz …</string>
+    <string name="ai_tool_note">Bereitet den Inhalt für die Notiz vor …</string>
+    <string name="text_note">Textnotiz</string>
+    <string name="text_note_dated">Textnotiz %1$s</string>
 </resources>

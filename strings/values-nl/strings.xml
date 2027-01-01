@@ -997,4 +997,14 @@
     <string name="restore_password_title">Deze back-up is beveiligd</string>
     <string name="restore_password_text">Voer het wachtwoord in waarmee hij is opgeslagen.</string>
     <string name="restore_wrong_password">Het wachtwoord is onjuist.</string>
+    <string name="sync_network_error">Netwerkfout bij het synchroniseren</string>
+    <string name="ai_thinking">Aan het nadenken…</string>
+    <string name="ai_writing">Het antwoord wordt geschreven…</string>
+    <string name="ai_tool_create_note">Een notitie wordt gemaakt…</string>
+    <string name="ai_tool_find_notes">Notities worden doorzocht…</string>
+    <string name="ai_tool_add_text">In de notitie wordt geschreven…</string>
+    <string name="ai_tool_open_note">De notitie wordt geopend…</string>
+    <string name="ai_tool_note">De inhoud voor de notitie wordt voorbereid…</string>
+    <string name="text_note">Tekstnotitie</string>
+    <string name="text_note_dated">Tekstnotitie %1$s</string>
 </resources>

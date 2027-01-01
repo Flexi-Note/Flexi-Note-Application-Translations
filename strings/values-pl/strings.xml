@@ -1027,4 +1027,14 @@
     <string name="restore_password_title">Ta kopia jest zabezpieczona</string>
     <string name="restore_password_text">Wpisz hasło użyte przy zapisie.</string>
     <string name="restore_wrong_password">Hasło jest błędne.</string>
+    <string name="sync_network_error">Błąd sieci podczas synchronizacji</string>
+    <string name="ai_thinking">Myśli…</string>
+    <string name="ai_writing">Pisze odpowiedź…</string>
+    <string name="ai_tool_create_note">Tworzy notatkę…</string>
+    <string name="ai_tool_find_notes">Przeszukuje notatki…</string>
+    <string name="ai_tool_add_text">Pisze w notatce…</string>
+    <string name="ai_tool_open_note">Otwiera notatkę…</string>
+    <string name="ai_tool_note">Przygotowuje treść do notatki…</string>
+    <string name="text_note">Notatka tekstowa</string>
+    <string name="text_note_dated">Notatka tekstowa %1$s</string>
 </resources>

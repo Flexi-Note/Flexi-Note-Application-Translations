@@ -1027,4 +1027,14 @@
     <string name="restore_password_title">Эта резервная копия защищена</string>
     <string name="restore_password_text">Введите пароль, с которым она была сохранена.</string>
     <string name="restore_wrong_password">Неверный пароль.</string>
+    <string name="sync_network_error">Ошибка сети при синхронизации</string>
+    <string name="ai_thinking">Думает…</string>
+    <string name="ai_writing">Пишет ответ…</string>
+    <string name="ai_tool_create_note">Создаёт заметку…</string>
+    <string name="ai_tool_find_notes">Ищет в заметках…</string>
+    <string name="ai_tool_add_text">Пишет в заметке…</string>
+    <string name="ai_tool_open_note">Открывает заметку…</string>
+    <string name="ai_tool_note">Готовит содержимое для заметки…</string>
+    <string name="text_note">Текстовая заметка</string>
+    <string name="text_note_dated">Текстовая заметка %1$s</string>
 </resources>

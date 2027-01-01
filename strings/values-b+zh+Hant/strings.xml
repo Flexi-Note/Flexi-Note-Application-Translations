@@ -982,4 +982,14 @@
     <string name="restore_password_title">此備份已鎖定</string>
     <string name="restore_password_text">請輸入儲存時設定的密碼。</string>
     <string name="restore_wrong_password">密碼錯誤。</string>
+    <string name="sync_network_error">網路錯誤，無法同步</string>
+    <string name="ai_thinking">正在思考…</string>
+    <string name="ai_writing">正在撰寫回答…</string>
+    <string name="ai_tool_create_note">正在建立筆記…</string>
+    <string name="ai_tool_find_notes">正在尋找筆記…</string>
+    <string name="ai_tool_add_text">正在寫入筆記…</string>
+    <string name="ai_tool_open_note">正在開啟筆記…</string>
+    <string name="ai_tool_note">正在準備要放入筆記的內容…</string>
+    <string name="text_note">文字筆記</string>
+    <string name="text_note_dated">文字筆記 %1$s</string>
 </resources>
