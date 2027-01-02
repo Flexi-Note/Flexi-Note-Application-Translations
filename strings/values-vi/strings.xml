@@ -1042,4 +1042,10 @@
     <string name="subject_exam">Luyện thi</string>
     <string name="subject_general">Chung</string>
     <string name="book_isbn">ISBN</string>
+    <string name="graph_two_d">2D</string>
+    <string name="graph_three_d">3D</string>
+    <string name="graph_surface_hint">z = x^2 - y^2</string>
+    <string name="graph_surface_unread">Cần một công thức theo x và y, chẳng hạn x^2 - y^2, sin(x)cos(y) hoặc z = xy.</string>
+    <string name="graph_turn">Xoay</string>
+    <string name="graph_tilt">Nghiêng</string>
 </resources>

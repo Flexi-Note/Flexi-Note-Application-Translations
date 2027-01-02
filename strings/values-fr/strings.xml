@@ -1071,4 +1071,10 @@
     <string name="subject_exam">Préparation aux examens</string>
     <string name="subject_general">Général</string>
     <string name="book_isbn">ISBN</string>
+    <string name="graph_two_d">2D</string>
+    <string name="graph_three_d">3D</string>
+    <string name="graph_surface_hint">z = x^2 - y^2</string>
+    <string name="graph_surface_unread">Il faut une formule en x et y, comme x^2 - y^2, sin(x)cos(y) ou z = xy.</string>
+    <string name="graph_turn">Rotation</string>
+    <string name="graph_tilt">Inclinaison</string>
 </resources>

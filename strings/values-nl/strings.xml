@@ -1057,4 +1057,10 @@
     <string name="subject_exam">Examentraining</string>
     <string name="subject_general">Algemeen</string>
     <string name="book_isbn">ISBN</string>
+    <string name="graph_two_d">2D</string>
+    <string name="graph_three_d">3D</string>
+    <string name="graph_surface_hint">z = x^2 - y^2</string>
+    <string name="graph_surface_unread">Er is een formule in x en y nodig, zoals x^2 - y^2, sin(x)cos(y) of z = xy.</string>
+    <string name="graph_turn">Draaien</string>
+    <string name="graph_tilt">Kantelen</string>
 </resources>
