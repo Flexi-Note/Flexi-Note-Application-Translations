@@ -900,7 +900,7 @@
     <string name="tour_note_media_title">Images, vidéo et son</string>
     <string name="tour_note_media">Insérez une image de la galerie ou de l\'appareil photo, ou scannez une page avec l\'appareil : elle arrive redressée. Un GIF ou une vidéo se lit dans son cadre d\'un toucher du doigt. Enregistrez ce qui se dit pendant que vous écrivez : l\'enregistrement reste sur la page comme une petite carte et se réécoute plus tard. L\'écran lui-même peut aussi être enregistré, en vidéo de la note.</string>
     <string name="tour_note_memo_title">Post-it et ruban cache</string>
-    <string name="tour_note_memo">Couvrez une réponse d\'un post-it, ou posez du ruban sur un mot comme un surligneur : touchez pour voir, touchez pour recouvrir. Le ruban existe en six motifs. Essayez les questions ci-dessous ; les caches peuvent être déplacés ou retirés.</string>
+    <string name="tour_note_memo">Cache une réponse avec une note adhésive, ou pose du ruban sur un mot comme avec un surligneur. Touche le petit bouton au coin de la note pour la replier et regarder, puis encore pour la rouvrir ; le ruban se montre et se cache d\'un toucher. Le ruban existe en six motifs. Essaie les questions ci-dessous ; les caches se déplacent ou s\'enlèvent à volonté.</string>
     <string name="tour_note_memo_q1">La capitale de la France</string>
     <string name="tour_note_memo_a1">Paris</string>
     <string name="tour_note_memo_q2">7 × 8</string>

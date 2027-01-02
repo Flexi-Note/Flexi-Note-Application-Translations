@@ -872,7 +872,7 @@
     <string name="tour_note_media_title">图片、视频和声音</string>
     <string name="tour_note_media">从相册或相机放入图片,或用相机扫描一页,它会被校正后放入。GIF 和视频用手指点按即可在原位播放。书写时录下讲话,录音会以小卡片留在页面上,以后可以回放。屏幕本身也可以录制成笔记视频。</string>
     <string name="tour_note_memo_title">便利贴和遮挡胶带</string>
-    <string name="tour_note_memo">用便利贴盖住答案,或像用荧光笔一样把胶带贴在词上:点一下看,再点一下盖上。胶带有六种花纹。试试下面的题目;遮盖物可以移动或揭掉。</string>
+    <string name="tour_note_memo">用便签盖住答案，或像用荧光笔一样在词语上贴一条胶带。点一下便签角上的小按钮，便签就折起来露出下面的内容，再点一下又会展开；胶带点一下显示，再点一下遮住。胶带有六种花纹。试试下面的题目；便签和胶带可以随意移动或撕掉。</string>
     <string name="tour_note_memo_q1">法国的首都</string>
     <string name="tour_note_memo_a1">巴黎</string>
     <string name="tour_note_memo_q2">7 × 8</string>

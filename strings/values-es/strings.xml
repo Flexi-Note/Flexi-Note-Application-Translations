@@ -900,7 +900,7 @@
     <string name="tour_note_media_title">Imágenes, vídeo y sonido</string>
     <string name="tour_note_media">Inserta una imagen de la galería o de la cámara, o escanea una página con la cámara y entra enderezada. Un GIF o un vídeo se reproduce en su recuadro al tocarlo con el dedo. Graba lo que se dice mientras escribes: la grabación queda en la página como una tarjeta pequeña y se reproduce después. La pantalla misma también se puede grabar, como un vídeo de la nota.</string>
     <string name="tour_note_memo_title">Notas adhesivas y cinta para ocultar</string>
-    <string name="tour_note_memo">Tapa una respuesta con una nota adhesiva, o pon cinta sobre una palabra como harías con un marcador: toca para mirar, toca para volver a tapar. La cinta viene en seis estampados. Prueba con las preguntas de abajo; las tapas se pueden mover o quitar.</string>
+    <string name="tour_note_memo">Tapa una respuesta con una nota adhesiva, o pon cinta sobre una palabra como harías con un marcador. Toca el botoncito de la esquina de la nota para plegarla y mirar, y otra vez para abrirla; la cinta muestra y oculta con un toque. La cinta viene en seis estampados. Prueba con las preguntas de abajo; las tapas se pueden mover o quitar.</string>
     <string name="tour_note_memo_q1">La capital de Francia</string>
     <string name="tour_note_memo_a1">París</string>
     <string name="tour_note_memo_q2">7 × 8</string>

@@ -900,7 +900,7 @@
     <string name="tour_note_media_title">Imagens, vídeo e som</string>
     <string name="tour_note_media">Insira uma imagem da galeria ou da câmera, ou escaneie uma página com a câmera: ela entra endireitada. Um GIF ou vídeo toca no próprio quadro ao ser tocado com o dedo. Grave o que está sendo dito enquanto escreve: a gravação fica na página como um cartão pequeno e pode ser ouvida depois. A própria tela também pode ser gravada, como um vídeo da nota.</string>
     <string name="tour_note_memo_title">Notas adesivas e fita de cobrir</string>
-    <string name="tour_note_memo">Cubra uma resposta com uma nota adesiva, ou passe fita sobre uma palavra como faria com um marca-texto: toque para ver, toque para cobrir de novo. A fita vem em seis estampas. Experimente as perguntas abaixo; as coberturas podem ser movidas ou tiradas.</string>
+    <string name="tour_note_memo">Cubra uma resposta com uma nota adesiva, ou coloque fita sobre uma palavra como faria com um marca-texto. Toque no botãozinho no canto da nota para dobrá-la e olhar, e de novo para abri-la; a fita mostra e esconde com um toque. A fita vem em seis estampas. Experimente as perguntas abaixo; as coberturas podem ser movidas ou tiradas.</string>
     <string name="tour_note_memo_q1">A capital da França</string>
     <string name="tour_note_memo_a1">Paris</string>
     <string name="tour_note_memo_q2">7 × 8</string>

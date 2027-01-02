@@ -900,7 +900,7 @@
     <string name="tour_note_media_title">Immagini, video e audio</string>
     <string name="tour_note_media">Inserisci un\'immagine dalla galleria o dalla fotocamera, oppure scansiona una pagina con la fotocamera: arriva raddrizzata. Una GIF o un video si riproduce nel suo riquadro toccandolo con un dito. Registra ciò che viene detto mentre scrivi: la registrazione resta sulla pagina come una piccola scheda e si riascolta dopo. Anche lo schermo si può registrare, come video della nota.</string>
     <string name="tour_note_memo_title">Post-it e nastro copritutto</string>
-    <string name="tour_note_memo">Copri una risposta con un post-it, o stendi del nastro su una parola come faresti con l\'evidenziatore: tocca per guardare, tocca per coprire di nuovo. Il nastro ha sei fantasie. Prova le domande qui sotto; le coperture si possono spostare o togliere.</string>
+    <string name="tour_note_memo">Copri una risposta con un foglietto adesivo, o metti del nastro su una parola come faresti con un evidenziatore. Tocca il piccolo pulsante all\'angolo del foglietto per ripiegarlo e guardare, e di nuovo per riaprirlo; il nastro si mostra e si nasconde con un tocco. Il nastro esiste in sei fantasie. Prova le domande qui sotto; le coperture si possono spostare o togliere.</string>
     <string name="tour_note_memo_q1">La capitale della Francia</string>
     <string name="tour_note_memo_a1">Parigi</string>
     <string name="tour_note_memo_q2">7 × 8</string>

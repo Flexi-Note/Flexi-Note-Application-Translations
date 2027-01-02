@@ -886,7 +886,7 @@
     <string name="tour_note_media_title">Resimler, video ve ses</string>
     <string name="tour_note_media">Galeriden ya da kameradan bir resim ekleyin veya kamerayla bir sayfayı tarayın; düzeltilmiş olarak gelir. GIF ya da video, parmakla dokununca kendi çerçevesinde oynar. Yazarken konuşulanları kaydedin: kayıt sayfada küçük bir kart olarak kalır ve sonra dinlenir. Ekranın kendisi de notun videosu olarak kaydedilebilir.</string>
     <string name="tour_note_memo_title">Yapışkan notlar ve gizleme bandı</string>
-    <string name="tour_note_memo">Bir cevabı yapışkan notla örtün ya da fosforlu kalem gibi bir kelimenin üstüne bant çekin: bakmak için dokunun, yeniden örtmek için dokunun. Bandın altı deseni var. Aşağıdaki soruları deneyin; örtüleri taşıyabilir ya da kaldırabilirsiniz.</string>
+    <string name="tour_note_memo">Bir cevabı yapışkan notla kapat ya da bir kelimenin üstüne fosforlu kalem gibi bant yapıştır. Notun köşesindeki küçük düğmeye dokununca not katlanır ve altı görünür, yeniden dokununca açılır; bant bir dokunuşla görünür ve gizlenir. Bandın altı deseni var. Aşağıdaki soruları dene; kapakları taşıyabilir ya da kaldırabilirsin.</string>
     <string name="tour_note_memo_q1">Fransa\'nın başkenti</string>
     <string name="tour_note_memo_a1">Paris</string>
     <string name="tour_note_memo_q2">7 × 8</string>

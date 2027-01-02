@@ -914,7 +914,7 @@
     <string name="tour_note_media_title">Obrazy, wideo i dźwięk</string>
     <string name="tour_note_media">Wstaw obraz z galerii lub z aparatu, albo zeskanuj stronę aparatem: trafi tu wyprostowana. GIF lub wideo odtwarza się w swojej ramce po stuknięciu palcem. Nagrywaj, co jest mówione, podczas pisania: nagranie zostaje na stronie jako mała karta i można je później odtworzyć. Sam ekran też można nagrać, jako wideo z notatki.</string>
     <string name="tour_note_memo_title">Karteczki i taśma zakrywająca</string>
-    <string name="tour_note_memo">Zakryj odpowiedź karteczką albo połóż taśmę na słowie jak zakreślaczem: stuknij, aby zobaczyć, stuknij, aby znów zakryć. Taśma ma sześć wzorów. Wypróbuj pytania poniżej; zakrycia można przesuwać lub zdejmować.</string>
+    <string name="tour_note_memo">Zakryj odpowiedź karteczką samoprzylepną albo naklej taśmę na słowo jak zakreślaczem. Stuknij mały przycisk w rogu karteczki, aby ją złożyć i zajrzeć, i jeszcze raz, aby ją rozłożyć; taśma pokazuje i zasłania po stuknięciu. Taśma ma sześć wzorów. Wypróbuj pytania poniżej; zasłony możesz przesuwać lub zdejmować.</string>
     <string name="tour_note_memo_q1">Stolica Francji</string>
     <string name="tour_note_memo_a1">Paryż</string>
     <string name="tour_note_memo_q2">7 × 8</string>

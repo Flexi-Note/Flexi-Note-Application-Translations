@@ -872,7 +872,7 @@
     <string name="tour_note_media_title">Hình ảnh, video và âm thanh</string>
     <string name="tour_note_media">Chèn hình từ thư viện hoặc máy ảnh, hoặc quét một trang bằng máy ảnh, trang sẽ được nắn thẳng. GIF hay video phát trong khung của nó khi chạm bằng ngón tay. Ghi âm lời nói trong lúc viết: bản ghi nằm trên trang như một thẻ nhỏ và phát lại sau. Chính màn hình cũng ghi được, thành video của ghi chú.</string>
     <string name="tour_note_memo_title">Giấy dán và băng che</string>
-    <string name="tour_note_memo">Che đáp án bằng giấy dán, hoặc dán băng lên một từ như dùng bút dạ quang: chạm để xem, chạm để che lại. Băng có sáu họa tiết. Hãy thử các câu hỏi bên dưới; tấm che có thể di chuyển hoặc gỡ ra.</string>
+    <string name="tour_note_memo">Che một câu trả lời bằng giấy ghi chú, hoặc dán băng keo lên một từ như dùng bút dạ quang. Chạm nút nhỏ ở góc ghi chú để gấp nó lại và xem, chạm lần nữa để mở ra; băng keo hiện và ẩn bằng một lần chạm. Băng keo có sáu họa tiết. Hãy thử các câu hỏi bên dưới; các tấm che có thể di chuyển hoặc gỡ ra.</string>
     <string name="tour_note_memo_q1">Thủ đô của Pháp</string>
     <string name="tour_note_memo_a1">Paris</string>
     <string name="tour_note_memo_q2">7 × 8</string>

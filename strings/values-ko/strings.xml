@@ -927,7 +927,7 @@
     <string name="tour_note_media_title">이미지, 동영상, 녹음</string>
     <string name="tour_note_media">갤러리나 카메라에서 이미지를 삽입할 수 있고, 카메라로 문서를 스캔하면 반듯하게 보정되어 들어옵니다. GIF와 동영상은 손가락으로 누르면 그 자리에서 재생됩니다. 필기하면서 음성을 녹음하면 작은 카드로 페이지에 남아 나중에 다시 들을 수 있습니다. 필기 화면을 동영상으로 녹화할 수도 있습니다.</string>
     <string name="tour_note_memo_title">스티커 메모와 테이프</string>
-    <string name="tour_note_memo">답을 스티커 메모로 덮거나, 형광펜을 긋듯이 단어 위에 테이프를 붙여 보세요. 누르면 내용이 보이고, 다시 누르면 가려집니다. 테이프 무늬는 여섯 가지입니다. 아래 문제로 연습해 보세요. 스티커 메모와 테이프는 옮기거나 떼어도 됩니다.</string>
+    <string name="tour_note_memo">답을 스티커 메모로 덮거나, 형광펜을 긋듯이 단어 위에 테이프를 붙여 보세요. 메모 모서리의 작은 버튼을 누르면 메모가 접혀 내용이 보이고, 다시 누르면 펼쳐집니다. 테이프는 누르면 보이고 다시 누르면 가려집니다. 테이프 무늬는 여섯 가지입니다. 아래 문제로 연습해 보세요. 스티커 메모와 테이프는 옮기거나 떼어도 됩니다.</string>
     <string name="tour_note_memo_q1">프랑스의 수도</string>
     <string name="tour_note_memo_a1">파리</string>
     <string name="tour_note_memo_q2">7 × 8</string>

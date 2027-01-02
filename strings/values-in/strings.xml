@@ -872,7 +872,7 @@
     <string name="tour_note_media_title">Gambar, video, dan suara</string>
     <string name="tour_note_media">Masukkan gambar dari galeri atau kamera, atau pindai halaman dengan kamera dan hasilnya masuk dalam keadaan lurus. GIF atau video diputar di kotaknya saat diketuk dengan jari. Rekam yang dibicarakan sambil menulis: rekaman tinggal di halaman sebagai kartu kecil dan bisa diputar nanti. Layar itu sendiri juga bisa direkam, sebagai video catatan.</string>
     <string name="tour_note_memo_title">Catatan tempel dan pita penutup</string>
-    <string name="tour_note_memo">Tutup jawaban dengan catatan tempel, atau pasang pita di atas kata seperti stabilo: ketuk untuk melihat, ketuk lagi untuk menutup. Pita ada enam motif. Coba pertanyaan di bawah; penutupnya boleh digeser atau dilepas.</string>
+    <string name="tour_note_memo">Tutup jawaban dengan catatan tempel, atau rekatkan selotip di atas sebuah kata seperti memakai stabilo. Ketuk tombol kecil di sudut catatan untuk melipatnya dan melihat, lalu ketuk lagi untuk membukanya; selotip tampil dan tersembunyi dengan satu ketukan. Selotip ada dalam enam motif. Coba pertanyaan di bawah; penutupnya boleh dipindah atau dilepas.</string>
     <string name="tour_note_memo_q1">Ibu kota Prancis</string>
     <string name="tour_note_memo_a1">Paris</string>
     <string name="tour_note_memo_q2">7 × 8</string>

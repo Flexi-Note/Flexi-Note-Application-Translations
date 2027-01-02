@@ -886,7 +886,7 @@
     <string name="tour_note_media_title">Bilder, Video und Ton</string>
     <string name="tour_note_media">Füge ein Bild aus der Galerie oder von der Kamera ein, oder scanne eine Seite mit der Kamera, sie kommt begradigt herein. Ein GIF oder ein Video spielt in seinem Rahmen, wenn du es mit dem Finger antippst. Nimm auf, was gesagt wird, während du schreibst: Die Aufnahme bleibt als kleine Karte auf der Seite und lässt sich später abspielen. Auch der Bildschirm selbst lässt sich aufnehmen, als Video der Notiz.</string>
     <string name="tour_note_memo_title">Haftnotizen und Abdeckband</string>
-    <string name="tour_note_memo">Deck eine Antwort mit einer Haftnotiz ab oder leg Band über ein Wort wie mit dem Textmarker: Antippen zeigt es, noch einmal Antippen deckt es wieder zu. Das Band gibt es in sechs Mustern. Probiere die Fragen unten; die Abdeckungen darfst du verschieben oder abnehmen.</string>
+    <string name="tour_note_memo">Decke eine Antwort mit einem Haftzettel ab oder lege Klebeband über ein Wort wie mit einem Textmarker. Tippe auf den kleinen Knopf an der Ecke des Zettels, um ihn zusammenzufalten und nachzusehen, und noch einmal, um ihn zu öffnen; Klebeband zeigt und verdeckt mit einem Tipp. Klebeband gibt es in sechs Mustern. Probiere die Fragen unten aus; die Abdeckungen kannst du verschieben oder abnehmen.</string>
     <string name="tour_note_memo_q1">Die Hauptstadt von Frankreich</string>
     <string name="tour_note_memo_a1">Paris</string>
     <string name="tour_note_memo_q2">7 × 8</string>

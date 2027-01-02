@@ -978,7 +978,7 @@
     <string name="tour_note_media_title">Pictures, video and sound</string>
     <string name="tour_note_media">Put in a picture from the gallery or the camera, or scan a page with the camera and it comes in straightened. A GIF or a video plays in its box when tapped with a finger. Record what is being said while you write: the recording stays on the page as a small card and plays back later. The screen itself can be recorded too, as a video of the note.</string>
     <string name="tour_note_memo_title">Sticky notes and hiding tape</string>
-    <string name="tour_note_memo">Cover an answer with a sticky note, or lay tape over a word as you would a highlighter: tap to look, tap to cover again. Tape comes in six prints. Try the questions below; the covers are yours to move or take off.</string>
+    <string name="tour_note_memo">Cover an answer with a sticky note, or lay tape over a word as you would a highlighter. Tap the small button at a note\'s corner to fold the note away and look, and again to open it; tape shows and hides with a tap. Tape comes in six prints. Try the questions below; the covers are yours to move or take off.</string>
     <string name="tour_note_memo_q1">The capital of France</string>
     <string name="tour_note_memo_a1">Paris</string>
     <string name="tour_note_memo_q2">7 × 8</string>

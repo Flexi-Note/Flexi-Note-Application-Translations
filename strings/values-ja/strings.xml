@@ -872,7 +872,7 @@
     <string name="tour_note_media_title">画像、動画、音声</string>
     <string name="tour_note_media">ギャラリーやカメラから画像を入れるか、カメラでページをスキャンするとまっすぐに取り込まれます。GIF と動画は指でタップするとその場で再生されます。書きながら話を録音しておくと、小さなカードとしてページに残り、あとで聞けます。画面そのものをノートの動画として録画することもできます。</string>
     <string name="tour_note_memo_title">付箋と隠しテープ</string>
-    <string name="tour_note_memo">答えを付箋で覆うか、蛍光ペンを引くように単語の上にテープを貼ります。タップすると見え、もう一度タップすると隠れます。テープの柄は 6 種類です。下の問題で試してください。覆いは動かしても剥がしてもかまいません。</string>
+    <string name="tour_note_memo">答えを付箋で隠したり、蛍光ペンのように単語の上にテープを貼ったりできます。付箋の角にある小さなボタンをタップすると付箋が折りたたまれて下が見え、もう一度タップすると開きます。テープはタップで見せたり隠したりします。テープの柄は6種類です。下の問題で試してみてください。付箋とテープは動かしたり外したりできます。</string>
     <string name="tour_note_memo_q1">フランスの首都</string>
     <string name="tour_note_memo_a1">パリ</string>
     <string name="tour_note_memo_q2">7 × 8</string>
