@@ -1063,4 +1063,16 @@
     <string name="graph_surface_unread">Es wird eine Formel in x und y gebraucht, etwa x^2 - y^2, sin(x)cos(y) oder z = xy.</string>
     <string name="graph_turn">Drehen</string>
     <string name="graph_tilt">Neigen</string>
+    <string name="md_underline">Unterstrichen</string>
+    <string name="md_highlight">Hervorheben</string>
+    <string name="md_align_left">Linksbündig</string>
+    <string name="md_align_center">Zentriert</string>
+    <string name="md_align_right">Rechtsbündig</string>
+    <string name="md_indent">Einzug vergrößern</string>
+    <string name="md_outdent">Einzug verkleinern</string>
+    <string name="text_paragraph_style">Absatzstil</string>
+    <string name="text_style_title">Titel</string>
+    <string name="text_style_heading1">Überschrift 1</string>
+    <string name="text_style_heading2">Überschrift 2</string>
+    <string name="text_style_body">Fließtext</string>
 </resources>

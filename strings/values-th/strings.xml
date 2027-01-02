@@ -1048,4 +1048,16 @@
     <string name="graph_surface_unread">ต้องใช้สูตรในรูป x และ y เช่น x^2 - y^2, sin(x)cos(y) หรือ z = xy</string>
     <string name="graph_turn">หมุน</string>
     <string name="graph_tilt">เอียง</string>
+    <string name="md_underline">ขีดเส้นใต้</string>
+    <string name="md_highlight">เน้นข้อความ</string>
+    <string name="md_align_left">จัดชิดซ้าย</string>
+    <string name="md_align_center">จัดกึ่งกลาง</string>
+    <string name="md_align_right">จัดชิดขวา</string>
+    <string name="md_indent">เพิ่มการเยื้อง</string>
+    <string name="md_outdent">ลดการเยื้อง</string>
+    <string name="text_paragraph_style">รูปแบบย่อหน้า</string>
+    <string name="text_style_title">ชื่อเรื่อง</string>
+    <string name="text_style_heading1">หัวเรื่อง 1</string>
+    <string name="text_style_heading2">หัวเรื่อง 2</string>
+    <string name="text_style_body">เนื้อหา</string>
 </resources>

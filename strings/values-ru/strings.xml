@@ -1093,4 +1093,16 @@
     <string name="graph_surface_unread">Нужна формула от x и y, например x^2 - y^2, sin(x)cos(y) или z = xy.</string>
     <string name="graph_turn">Поворот</string>
     <string name="graph_tilt">Наклон</string>
+    <string name="md_underline">Подчёркнутый</string>
+    <string name="md_highlight">Выделение</string>
+    <string name="md_align_left">По левому краю</string>
+    <string name="md_align_center">По центру</string>
+    <string name="md_align_right">По правому краю</string>
+    <string name="md_indent">Увеличить отступ</string>
+    <string name="md_outdent">Уменьшить отступ</string>
+    <string name="text_paragraph_style">Стиль абзаца</string>
+    <string name="text_style_title">Заголовок</string>
+    <string name="text_style_heading1">Подзаголовок 1</string>
+    <string name="text_style_heading2">Подзаголовок 2</string>
+    <string name="text_style_body">Основной текст</string>
 </resources>

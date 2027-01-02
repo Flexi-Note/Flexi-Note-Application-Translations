@@ -1048,4 +1048,16 @@
     <string name="graph_surface_unread">Cần một công thức theo x và y, chẳng hạn x^2 - y^2, sin(x)cos(y) hoặc z = xy.</string>
     <string name="graph_turn">Xoay</string>
     <string name="graph_tilt">Nghiêng</string>
+    <string name="md_underline">Gạch chân</string>
+    <string name="md_highlight">Tô sáng</string>
+    <string name="md_align_left">Căn trái</string>
+    <string name="md_align_center">Căn giữa</string>
+    <string name="md_align_right">Căn phải</string>
+    <string name="md_indent">Tăng thụt lề</string>
+    <string name="md_outdent">Giảm thụt lề</string>
+    <string name="text_paragraph_style">Kiểu đoạn văn</string>
+    <string name="text_style_title">Tiêu đề</string>
+    <string name="text_style_heading1">Đề mục 1</string>
+    <string name="text_style_heading2">Đề mục 2</string>
+    <string name="text_style_body">Nội dung</string>
 </resources>

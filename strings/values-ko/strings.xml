@@ -1118,4 +1118,16 @@
     <string name="graph_surface_unread">x와 y에 대한 수식을 입력해 주세요. 예: x^2 - y^2, sin(x)cos(y), z = xy</string>
     <string name="graph_turn">회전</string>
     <string name="graph_tilt">기울기</string>
+    <string name="md_underline">밑줄</string>
+    <string name="md_highlight">형광펜</string>
+    <string name="md_align_left">왼쪽 맞춤</string>
+    <string name="md_align_center">가운데 맞춤</string>
+    <string name="md_align_right">오른쪽 맞춤</string>
+    <string name="md_indent">들여쓰기</string>
+    <string name="md_outdent">내어쓰기</string>
+    <string name="text_paragraph_style">문단 스타일</string>
+    <string name="text_style_title">제목</string>
+    <string name="text_style_heading1">제목 1</string>
+    <string name="text_style_heading2">제목 2</string>
+    <string name="text_style_body">본문</string>
 </resources>

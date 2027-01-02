@@ -1048,4 +1048,16 @@
     <string name="graph_surface_unread">Diperlukan rumus dalam x dan y, seperti x^2 - y^2, sin(x)cos(y), atau z = xy.</string>
     <string name="graph_turn">Putar</string>
     <string name="graph_tilt">Miringkan</string>
+    <string name="md_underline">Garis bawah</string>
+    <string name="md_highlight">Sorot</string>
+    <string name="md_align_left">Rata kiri</string>
+    <string name="md_align_center">Rata tengah</string>
+    <string name="md_align_right">Rata kanan</string>
+    <string name="md_indent">Tambah indentasi</string>
+    <string name="md_outdent">Kurangi indentasi</string>
+    <string name="text_paragraph_style">Gaya paragraf</string>
+    <string name="text_style_title">Judul</string>
+    <string name="text_style_heading1">Tajuk 1</string>
+    <string name="text_style_heading2">Tajuk 2</string>
+    <string name="text_style_body">Isi</string>
 </resources>

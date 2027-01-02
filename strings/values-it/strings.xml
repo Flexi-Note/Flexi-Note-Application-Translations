@@ -1077,4 +1077,16 @@
     <string name="graph_surface_unread">Serve una formula in x e y, come x^2 - y^2, sin(x)cos(y) o z = xy.</string>
     <string name="graph_turn">Rotazione</string>
     <string name="graph_tilt">Inclinazione</string>
+    <string name="md_underline">Sottolineato</string>
+    <string name="md_highlight">Evidenzia</string>
+    <string name="md_align_left">Allinea a sinistra</string>
+    <string name="md_align_center">Allinea al centro</string>
+    <string name="md_align_right">Allinea a destra</string>
+    <string name="md_indent">Aumenta rientro</string>
+    <string name="md_outdent">Riduci rientro</string>
+    <string name="text_paragraph_style">Stile paragrafo</string>
+    <string name="text_style_title">Titolo</string>
+    <string name="text_style_heading1">Intestazione 1</string>
+    <string name="text_style_heading2">Intestazione 2</string>
+    <string name="text_style_body">Corpo</string>
 </resources>

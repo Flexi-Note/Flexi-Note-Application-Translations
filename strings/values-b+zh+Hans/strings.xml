@@ -1048,4 +1048,16 @@
     <string name="graph_surface_unread">需要关于 x 和 y 的公式，例如 x^2 - y^2、sin(x)cos(y) 或 z = xy。</string>
     <string name="graph_turn">旋转</string>
     <string name="graph_tilt">倾斜</string>
+    <string name="md_underline">下划线</string>
+    <string name="md_highlight">荧光笔</string>
+    <string name="md_align_left">左对齐</string>
+    <string name="md_align_center">居中对齐</string>
+    <string name="md_align_right">右对齐</string>
+    <string name="md_indent">增加缩进</string>
+    <string name="md_outdent">减少缩进</string>
+    <string name="text_paragraph_style">段落样式</string>
+    <string name="text_style_title">标题</string>
+    <string name="text_style_heading1">标题 1</string>
+    <string name="text_style_heading2">标题 2</string>
+    <string name="text_style_body">正文</string>
 </resources>

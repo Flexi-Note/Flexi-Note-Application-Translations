@@ -1063,4 +1063,16 @@
     <string name="graph_surface_unread">x ve y cinsinden bir formül gerekir; örneğin x^2 - y^2, sin(x)cos(y) veya z = xy.</string>
     <string name="graph_turn">Döndür</string>
     <string name="graph_tilt">Eğim</string>
+    <string name="md_underline">Altı çizili</string>
+    <string name="md_highlight">Vurgula</string>
+    <string name="md_align_left">Sola hizala</string>
+    <string name="md_align_center">Ortala</string>
+    <string name="md_align_right">Sağa hizala</string>
+    <string name="md_indent">Girintiyi artır</string>
+    <string name="md_outdent">Girintiyi azalt</string>
+    <string name="text_paragraph_style">Paragraf stili</string>
+    <string name="text_style_title">Başlık</string>
+    <string name="text_style_heading1">Başlık 1</string>
+    <string name="text_style_heading2">Başlık 2</string>
+    <string name="text_style_body">Gövde</string>
 </resources>

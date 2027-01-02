@@ -1093,4 +1093,16 @@
     <string name="graph_surface_unread">Potrzebny jest wzór w x i y, na przykład x^2 - y^2, sin(x)cos(y) lub z = xy.</string>
     <string name="graph_turn">Obrót</string>
     <string name="graph_tilt">Nachylenie</string>
+    <string name="md_underline">Podkreślenie</string>
+    <string name="md_highlight">Wyróżnienie</string>
+    <string name="md_align_left">Wyrównaj do lewej</string>
+    <string name="md_align_center">Wyśrodkuj</string>
+    <string name="md_align_right">Wyrównaj do prawej</string>
+    <string name="md_indent">Zwiększ wcięcie</string>
+    <string name="md_outdent">Zmniejsz wcięcie</string>
+    <string name="text_paragraph_style">Styl akapitu</string>
+    <string name="text_style_title">Tytuł</string>
+    <string name="text_style_heading1">Nagłówek 1</string>
+    <string name="text_style_heading2">Nagłówek 2</string>
+    <string name="text_style_body">Tekst</string>
 </resources>

@@ -1048,4 +1048,16 @@
     <string name="graph_surface_unread">x と y の式を入力してください。例: x^2 - y^2、sin(x)cos(y)、z = xy</string>
     <string name="graph_turn">回転</string>
     <string name="graph_tilt">傾き</string>
+    <string name="md_underline">下線</string>
+    <string name="md_highlight">蛍光ペン</string>
+    <string name="md_align_left">左揃え</string>
+    <string name="md_align_center">中央揃え</string>
+    <string name="md_align_right">右揃え</string>
+    <string name="md_indent">インデントを増やす</string>
+    <string name="md_outdent">インデントを減らす</string>
+    <string name="text_paragraph_style">段落スタイル</string>
+    <string name="text_style_title">タイトル</string>
+    <string name="text_style_heading1">見出し 1</string>
+    <string name="text_style_heading2">見出し 2</string>
+    <string name="text_style_body">本文</string>
 </resources>

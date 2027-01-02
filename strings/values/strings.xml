@@ -1177,4 +1177,16 @@
     <string name="graph_surface_unread">A formula in x and y is needed, such as x^2 - y^2, sin(x)cos(y) or z = xy.</string>
     <string name="graph_turn">Turn</string>
     <string name="graph_tilt">Tilt</string>
+    <string name="md_underline">Underline</string>
+    <string name="md_highlight">Highlight</string>
+    <string name="md_align_left">Align left</string>
+    <string name="md_align_center">Align center</string>
+    <string name="md_align_right">Align right</string>
+    <string name="md_indent">Increase indent</string>
+    <string name="md_outdent">Decrease indent</string>
+    <string name="text_paragraph_style">Paragraph style</string>
+    <string name="text_style_title">Title</string>
+    <string name="text_style_heading1">Heading 1</string>
+    <string name="text_style_heading2">Heading 2</string>
+    <string name="text_style_body">Body</string>
 </resources>
