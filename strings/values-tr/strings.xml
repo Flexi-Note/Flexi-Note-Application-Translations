@@ -1081,4 +1081,13 @@
     <string name="font_not_readable">Bu bir yazı tipi dosyası değil. Bir TTF veya OTF dosyası seçin.</string>
     <string name="font_delete_title">Bu yazı tipi silinsin mi?</string>
     <string name="font_delete_desc">Bu yazı tipiyle yazılan metin varsayılan yazı tipiyle gösterilir.</string>
+    <string name="shape_rounded_rectangle">Yuvarlak köşeli dikdörtgen</string>
+    <string name="shape_stadium">Hap</string>
+    <string name="shape_parallelogram">Paralelkenar</string>
+    <string name="shape_hexagon">Altıgen</string>
+    <string name="shape_cylinder">Silindir</string>
+    <string name="shape_document">Belge</string>
+    <string name="shape_diagram">Diyagram şekilleri</string>
+    <string name="shape_label">Metin</string>
+    <string name="shape_label_title">Şekildeki metin</string>
 </resources>

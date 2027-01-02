@@ -1066,4 +1066,13 @@
     <string name="font_not_readable">Bukan file font. Pilih file TTF atau OTF.</string>
     <string name="font_delete_title">Hapus font ini?</string>
     <string name="font_delete_desc">Teks yang memakainya akan ditampilkan dengan font bawaan.</string>
+    <string name="shape_rounded_rectangle">Persegi panjang membulat</string>
+    <string name="shape_stadium">Pil</string>
+    <string name="shape_parallelogram">Jajar genjang</string>
+    <string name="shape_hexagon">Segi enam</string>
+    <string name="shape_cylinder">Silinder</string>
+    <string name="shape_document">Dokumen</string>
+    <string name="shape_diagram">Bentuk diagram</string>
+    <string name="shape_label">Teks</string>
+    <string name="shape_label_title">Teks dalam bentuk</string>
 </resources>

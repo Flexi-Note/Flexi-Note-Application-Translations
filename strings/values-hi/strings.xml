@@ -1081,4 +1081,13 @@
     <string name="font_not_readable">यह फ़ॉन्ट फ़ाइल नहीं है। TTF या OTF फ़ाइल चुनें।</string>
     <string name="font_delete_title">यह फ़ॉन्ट हटाएं?</string>
     <string name="font_delete_desc">इसमें लिखा टेक्स्ट डिफ़ॉल्ट फ़ॉन्ट में दिखेगा।</string>
+    <string name="shape_rounded_rectangle">गोल कोनों वाला आयत</string>
+    <string name="shape_stadium">गोली आकार</string>
+    <string name="shape_parallelogram">समांतर चतुर्भुज</string>
+    <string name="shape_hexagon">षट्भुज</string>
+    <string name="shape_cylinder">बेलन</string>
+    <string name="shape_document">दस्तावेज़</string>
+    <string name="shape_diagram">आरेख आकृतियाँ</string>
+    <string name="shape_label">टेक्स्ट</string>
+    <string name="shape_label_title">आकृति में टेक्स्ट</string>
 </resources>

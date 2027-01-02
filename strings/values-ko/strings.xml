@@ -1136,4 +1136,13 @@
     <string name="font_not_readable">글꼴 파일이 아닙니다. TTF나 OTF 파일을 선택하세요.</string>
     <string name="font_delete_title">이 글꼴을 삭제할까요?</string>
     <string name="font_delete_desc">이 글꼴로 쓴 글은 기본 글꼴로 보입니다.</string>
+    <string name="shape_rounded_rectangle">둥근 사각형</string>
+    <string name="shape_stadium">알약형</string>
+    <string name="shape_parallelogram">평행사변형</string>
+    <string name="shape_hexagon">육각형</string>
+    <string name="shape_cylinder">원기둥</string>
+    <string name="shape_document">문서</string>
+    <string name="shape_diagram">다이어그램 도형</string>
+    <string name="shape_label">글 넣기</string>
+    <string name="shape_label_title">도형의 글</string>
 </resources>

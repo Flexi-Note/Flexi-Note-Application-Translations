@@ -1066,4 +1066,13 @@
     <string name="font_not_readable">ไม่ใช่ไฟล์แบบอักษร เลือกไฟล์ TTF หรือ OTF</string>
     <string name="font_delete_title">ลบแบบอักษรนี้หรือไม่</string>
     <string name="font_delete_desc">ข้อความที่ใช้แบบอักษรนี้จะแสดงด้วยแบบอักษรเริ่มต้น</string>
+    <string name="shape_rounded_rectangle">สี่เหลี่ยมมุมมน</string>
+    <string name="shape_stadium">แคปซูล</string>
+    <string name="shape_parallelogram">สี่เหลี่ยมด้านขนาน</string>
+    <string name="shape_hexagon">หกเหลี่ยม</string>
+    <string name="shape_cylinder">ทรงกระบอก</string>
+    <string name="shape_document">เอกสาร</string>
+    <string name="shape_diagram">รูปร่างแผนภาพ</string>
+    <string name="shape_label">ข้อความ</string>
+    <string name="shape_label_title">ข้อความในรูปร่าง</string>
 </resources>

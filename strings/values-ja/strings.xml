@@ -1066,4 +1066,13 @@
     <string name="font_not_readable">フォントファイルではありません。TTF または OTF ファイルを選んでください。</string>
     <string name="font_delete_title">このフォントを削除しますか？</string>
     <string name="font_delete_desc">このフォントの文字は標準のフォントで表示されます。</string>
+    <string name="shape_rounded_rectangle">角丸四角形</string>
+    <string name="shape_stadium">カプセル形</string>
+    <string name="shape_parallelogram">平行四辺形</string>
+    <string name="shape_hexagon">六角形</string>
+    <string name="shape_cylinder">円柱</string>
+    <string name="shape_document">文書</string>
+    <string name="shape_diagram">図形（ダイアグラム）</string>
+    <string name="shape_label">テキスト</string>
+    <string name="shape_label_title">図形の中のテキスト</string>
 </resources>

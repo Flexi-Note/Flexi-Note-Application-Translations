@@ -1081,4 +1081,13 @@
     <string name="font_not_readable">Geen lettertypebestand. Kies een TTF- of OTF-bestand.</string>
     <string name="font_delete_title">Dit lettertype verwijderen?</string>
     <string name="font_delete_desc">Tekst in dit lettertype wordt in het standaardlettertype getoond.</string>
+    <string name="shape_rounded_rectangle">Afgeronde rechthoek</string>
+    <string name="shape_stadium">Pil</string>
+    <string name="shape_parallelogram">Parallellogram</string>
+    <string name="shape_hexagon">Zeshoek</string>
+    <string name="shape_cylinder">Cilinder</string>
+    <string name="shape_document">Document</string>
+    <string name="shape_diagram">Diagramvormen</string>
+    <string name="shape_label">Tekst</string>
+    <string name="shape_label_title">Tekst in de vorm</string>
 </resources>

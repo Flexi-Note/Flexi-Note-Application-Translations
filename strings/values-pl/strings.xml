@@ -1111,4 +1111,13 @@
     <string name="font_not_readable">To nie jest plik czcionki. Wybierz plik TTF lub OTF.</string>
     <string name="font_delete_title">Usunąć tę czcionkę?</string>
     <string name="font_delete_desc">Tekst w tej czcionce będzie wyświetlany czcionką domyślną.</string>
+    <string name="shape_rounded_rectangle">Zaokrąglony prostokąt</string>
+    <string name="shape_stadium">Pigułka</string>
+    <string name="shape_parallelogram">Równoległobok</string>
+    <string name="shape_hexagon">Sześciokąt</string>
+    <string name="shape_cylinder">Walec</string>
+    <string name="shape_document">Dokument</string>
+    <string name="shape_diagram">Kształty diagramów</string>
+    <string name="shape_label">Tekst</string>
+    <string name="shape_label_title">Tekst w kształcie</string>
 </resources>

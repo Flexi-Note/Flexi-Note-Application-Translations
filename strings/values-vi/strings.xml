@@ -1066,4 +1066,13 @@
     <string name="font_not_readable">Không phải tệp phông chữ. Hãy chọn tệp TTF hoặc OTF.</string>
     <string name="font_delete_title">Xóa phông chữ này?</string>
     <string name="font_delete_desc">Văn bản dùng phông này sẽ hiển thị bằng phông mặc định.</string>
+    <string name="shape_rounded_rectangle">Hình chữ nhật bo góc</string>
+    <string name="shape_stadium">Hình viên thuốc</string>
+    <string name="shape_parallelogram">Hình bình hành</string>
+    <string name="shape_hexagon">Hình lục giác</string>
+    <string name="shape_cylinder">Hình trụ</string>
+    <string name="shape_document">Tài liệu</string>
+    <string name="shape_diagram">Hình sơ đồ</string>
+    <string name="shape_label">Văn bản</string>
+    <string name="shape_label_title">Văn bản trong hình</string>
 </resources>

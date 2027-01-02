@@ -1195,4 +1195,13 @@
     <string name="font_not_readable">Not a font file. Choose a TTF or OTF file.</string>
     <string name="font_delete_title">Delete this font?</string>
     <string name="font_delete_desc">Text set in it is shown in the plain font.</string>
+    <string name="shape_rounded_rectangle">Rounded rectangle</string>
+    <string name="shape_stadium">Pill</string>
+    <string name="shape_parallelogram">Parallelogram</string>
+    <string name="shape_hexagon">Hexagon</string>
+    <string name="shape_cylinder">Cylinder</string>
+    <string name="shape_document">Document</string>
+    <string name="shape_diagram">Diagram shapes</string>
+    <string name="shape_label">Text</string>
+    <string name="shape_label_title">Text in the shape</string>
 </resources>

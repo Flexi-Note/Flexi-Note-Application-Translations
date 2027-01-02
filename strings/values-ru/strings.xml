@@ -1111,4 +1111,13 @@
     <string name="font_not_readable">Это не файл шрифта. Выберите файл TTF или OTF.</string>
     <string name="font_delete_title">Удалить этот шрифт?</string>
     <string name="font_delete_desc">Текст этим шрифтом будет показан стандартным шрифтом.</string>
+    <string name="shape_rounded_rectangle">Скруглённый прямоугольник</string>
+    <string name="shape_stadium">Капсула</string>
+    <string name="shape_parallelogram">Параллелограмм</string>
+    <string name="shape_hexagon">Шестиугольник</string>
+    <string name="shape_cylinder">Цилиндр</string>
+    <string name="shape_document">Документ</string>
+    <string name="shape_diagram">Фигуры диаграмм</string>
+    <string name="shape_label">Текст</string>
+    <string name="shape_label_title">Текст в фигуре</string>
 </resources>

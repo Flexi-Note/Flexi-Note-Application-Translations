@@ -1095,4 +1095,13 @@
     <string name="font_not_readable">Ce n\'est pas un fichier de police. Choisissez un fichier TTF ou OTF.</string>
     <string name="font_delete_title">Supprimer cette police ?</string>
     <string name="font_delete_desc">Le texte qui l\'utilise s\'affichera dans la police par défaut.</string>
+    <string name="shape_rounded_rectangle">Rectangle arrondi</string>
+    <string name="shape_stadium">Pilule</string>
+    <string name="shape_parallelogram">Parallélogramme</string>
+    <string name="shape_hexagon">Hexagone</string>
+    <string name="shape_cylinder">Cylindre</string>
+    <string name="shape_document">Document</string>
+    <string name="shape_diagram">Formes de diagramme</string>
+    <string name="shape_label">Texte</string>
+    <string name="shape_label_title">Texte dans la forme</string>
 </resources>

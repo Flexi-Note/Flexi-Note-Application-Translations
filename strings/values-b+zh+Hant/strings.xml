@@ -1066,4 +1066,13 @@
     <string name="font_not_readable">這不是字型檔案。請選擇 TTF 或 OTF 檔案。</string>
     <string name="font_delete_title">要刪除此字型嗎？</string>
     <string name="font_delete_desc">使用此字型的文字將以預設字型顯示。</string>
+    <string name="shape_rounded_rectangle">圓角矩形</string>
+    <string name="shape_stadium">膠囊形</string>
+    <string name="shape_parallelogram">平行四邊形</string>
+    <string name="shape_hexagon">六邊形</string>
+    <string name="shape_cylinder">圓柱</string>
+    <string name="shape_document">文件</string>
+    <string name="shape_diagram">圖表形狀</string>
+    <string name="shape_label">文字</string>
+    <string name="shape_label_title">形狀中的文字</string>
 </resources>

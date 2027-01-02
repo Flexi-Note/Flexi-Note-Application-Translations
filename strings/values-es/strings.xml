@@ -1095,4 +1095,13 @@
     <string name="font_not_readable">No es un archivo de fuente. Elige un archivo TTF u OTF.</string>
     <string name="font_delete_title">¿Eliminar esta fuente?</string>
     <string name="font_delete_desc">El texto escrito con ella se mostrará con la fuente predeterminada.</string>
+    <string name="shape_rounded_rectangle">Rectángulo redondeado</string>
+    <string name="shape_stadium">Píldora</string>
+    <string name="shape_parallelogram">Paralelogramo</string>
+    <string name="shape_hexagon">Hexágono</string>
+    <string name="shape_cylinder">Cilindro</string>
+    <string name="shape_document">Documento</string>
+    <string name="shape_diagram">Formas de diagrama</string>
+    <string name="shape_label">Texto</string>
+    <string name="shape_label_title">Texto en la forma</string>
 </resources>
