@@ -1120,4 +1120,5 @@
     <string name="shape_diagram">Фигуры диаграмм</string>
     <string name="shape_label">Текст</string>
     <string name="shape_label_title">Текст в фигуре</string>
+    <string name="book_add_shortcut">Добавить на главный экран</string>
 </resources>

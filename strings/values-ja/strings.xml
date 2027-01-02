@@ -1075,4 +1075,5 @@
     <string name="shape_diagram">図形（ダイアグラム）</string>
     <string name="shape_label">テキスト</string>
     <string name="shape_label_title">図形の中のテキスト</string>
+    <string name="book_add_shortcut">ホーム画面に追加</string>
 </resources>

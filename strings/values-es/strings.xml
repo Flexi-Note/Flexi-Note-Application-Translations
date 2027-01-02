@@ -1104,4 +1104,5 @@
     <string name="shape_diagram">Formas de diagrama</string>
     <string name="shape_label">Texto</string>
     <string name="shape_label_title">Texto en la forma</string>
+    <string name="book_add_shortcut">Añadir a la pantalla de inicio</string>
 </resources>
