@@ -1189,4 +1189,10 @@
     <string name="text_style_heading1">Heading 1</string>
     <string name="text_style_heading2">Heading 2</string>
     <string name="text_style_body">Body</string>
+    <string name="settings_fonts">My fonts</string>
+    <string name="fonts_none">No fonts yet. Add a TTF or OTF file.</string>
+    <string name="font_add">Add a font</string>
+    <string name="font_not_readable">Not a font file. Choose a TTF or OTF file.</string>
+    <string name="font_delete_title">Delete this font?</string>
+    <string name="font_delete_desc">Text set in it is shown in the plain font.</string>
 </resources>

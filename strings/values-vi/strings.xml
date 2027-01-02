@@ -1060,4 +1060,10 @@
     <string name="text_style_heading1">Đề mục 1</string>
     <string name="text_style_heading2">Đề mục 2</string>
     <string name="text_style_body">Nội dung</string>
+    <string name="settings_fonts">Phông chữ của tôi</string>
+    <string name="fonts_none">Chưa có phông chữ nào. Hãy thêm tệp TTF hoặc OTF.</string>
+    <string name="font_add">Thêm phông chữ</string>
+    <string name="font_not_readable">Không phải tệp phông chữ. Hãy chọn tệp TTF hoặc OTF.</string>
+    <string name="font_delete_title">Xóa phông chữ này?</string>
+    <string name="font_delete_desc">Văn bản dùng phông này sẽ hiển thị bằng phông mặc định.</string>
 </resources>

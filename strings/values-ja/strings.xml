@@ -1060,4 +1060,10 @@
     <string name="text_style_heading1">見出し 1</string>
     <string name="text_style_heading2">見出し 2</string>
     <string name="text_style_body">本文</string>
+    <string name="settings_fonts">マイフォント</string>
+    <string name="fonts_none">フォントはまだありません。TTF または OTF ファイルを追加してください。</string>
+    <string name="font_add">フォントを追加</string>
+    <string name="font_not_readable">フォントファイルではありません。TTF または OTF ファイルを選んでください。</string>
+    <string name="font_delete_title">このフォントを削除しますか？</string>
+    <string name="font_delete_desc">このフォントの文字は標準のフォントで表示されます。</string>
 </resources>

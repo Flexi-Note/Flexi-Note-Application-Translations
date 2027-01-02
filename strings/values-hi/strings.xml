@@ -1075,4 +1075,10 @@
     <string name="text_style_heading1">शीर्षक 1</string>
     <string name="text_style_heading2">शीर्षक 2</string>
     <string name="text_style_body">मुख्य पाठ</string>
+    <string name="settings_fonts">मेरे फ़ॉन्ट</string>
+    <string name="fonts_none">अभी कोई फ़ॉन्ट नहीं है। TTF या OTF फ़ाइल जोड़ें।</string>
+    <string name="font_add">फ़ॉन्ट जोड़ें</string>
+    <string name="font_not_readable">यह फ़ॉन्ट फ़ाइल नहीं है। TTF या OTF फ़ाइल चुनें।</string>
+    <string name="font_delete_title">यह फ़ॉन्ट हटाएं?</string>
+    <string name="font_delete_desc">इसमें लिखा टेक्स्ट डिफ़ॉल्ट फ़ॉन्ट में दिखेगा।</string>
 </resources>

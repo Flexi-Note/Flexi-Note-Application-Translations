@@ -1075,4 +1075,10 @@
     <string name="text_style_heading1">Überschrift 1</string>
     <string name="text_style_heading2">Überschrift 2</string>
     <string name="text_style_body">Fließtext</string>
+    <string name="settings_fonts">Meine Schriftarten</string>
+    <string name="fonts_none">Noch keine Schriftarten. Fügen Sie eine TTF- oder OTF-Datei hinzu.</string>
+    <string name="font_add">Schriftart hinzufügen</string>
+    <string name="font_not_readable">Keine Schriftdatei. Wählen Sie eine TTF- oder OTF-Datei.</string>
+    <string name="font_delete_title">Diese Schriftart löschen?</string>
+    <string name="font_delete_desc">Damit gesetzter Text wird in der Standardschrift angezeigt.</string>
 </resources>

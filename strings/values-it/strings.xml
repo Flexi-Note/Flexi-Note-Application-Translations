@@ -1089,4 +1089,10 @@
     <string name="text_style_heading1">Intestazione 1</string>
     <string name="text_style_heading2">Intestazione 2</string>
     <string name="text_style_body">Corpo</string>
+    <string name="settings_fonts">I miei caratteri</string>
+    <string name="fonts_none">Nessun carattere. Aggiungi un file TTF o OTF.</string>
+    <string name="font_add">Aggiungi carattere</string>
+    <string name="font_not_readable">Non è un file di carattere. Scegli un file TTF o OTF.</string>
+    <string name="font_delete_title">Eliminare questo carattere?</string>
+    <string name="font_delete_desc">Il testo che lo usa verrà mostrato nel carattere predefinito.</string>
 </resources>

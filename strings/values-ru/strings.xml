@@ -1105,4 +1105,10 @@
     <string name="text_style_heading1">Подзаголовок 1</string>
     <string name="text_style_heading2">Подзаголовок 2</string>
     <string name="text_style_body">Основной текст</string>
+    <string name="settings_fonts">Мои шрифты</string>
+    <string name="fonts_none">Шрифтов пока нет. Добавьте файл TTF или OTF.</string>
+    <string name="font_add">Добавить шрифт</string>
+    <string name="font_not_readable">Это не файл шрифта. Выберите файл TTF или OTF.</string>
+    <string name="font_delete_title">Удалить этот шрифт?</string>
+    <string name="font_delete_desc">Текст этим шрифтом будет показан стандартным шрифтом.</string>
 </resources>

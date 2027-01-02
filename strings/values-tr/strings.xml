@@ -1075,4 +1075,10 @@
     <string name="text_style_heading1">Başlık 1</string>
     <string name="text_style_heading2">Başlık 2</string>
     <string name="text_style_body">Gövde</string>
+    <string name="settings_fonts">Yazı tiplerim</string>
+    <string name="fonts_none">Henüz yazı tipi yok. Bir TTF veya OTF dosyası ekleyin.</string>
+    <string name="font_add">Yazı tipi ekle</string>
+    <string name="font_not_readable">Bu bir yazı tipi dosyası değil. Bir TTF veya OTF dosyası seçin.</string>
+    <string name="font_delete_title">Bu yazı tipi silinsin mi?</string>
+    <string name="font_delete_desc">Bu yazı tipiyle yazılan metin varsayılan yazı tipiyle gösterilir.</string>
 </resources>

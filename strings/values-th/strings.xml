@@ -1060,4 +1060,10 @@
     <string name="text_style_heading1">หัวเรื่อง 1</string>
     <string name="text_style_heading2">หัวเรื่อง 2</string>
     <string name="text_style_body">เนื้อหา</string>
+    <string name="settings_fonts">แบบอักษรของฉัน</string>
+    <string name="fonts_none">ยังไม่มีแบบอักษร เพิ่มไฟล์ TTF หรือ OTF</string>
+    <string name="font_add">เพิ่มแบบอักษร</string>
+    <string name="font_not_readable">ไม่ใช่ไฟล์แบบอักษร เลือกไฟล์ TTF หรือ OTF</string>
+    <string name="font_delete_title">ลบแบบอักษรนี้หรือไม่</string>
+    <string name="font_delete_desc">ข้อความที่ใช้แบบอักษรนี้จะแสดงด้วยแบบอักษรเริ่มต้น</string>
 </resources>

@@ -1105,4 +1105,10 @@
     <string name="text_style_heading1">Nagłówek 1</string>
     <string name="text_style_heading2">Nagłówek 2</string>
     <string name="text_style_body">Tekst</string>
+    <string name="settings_fonts">Moje czcionki</string>
+    <string name="fonts_none">Brak czcionek. Dodaj plik TTF lub OTF.</string>
+    <string name="font_add">Dodaj czcionkę</string>
+    <string name="font_not_readable">To nie jest plik czcionki. Wybierz plik TTF lub OTF.</string>
+    <string name="font_delete_title">Usunąć tę czcionkę?</string>
+    <string name="font_delete_desc">Tekst w tej czcionce będzie wyświetlany czcionką domyślną.</string>
 </resources>

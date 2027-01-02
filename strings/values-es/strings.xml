@@ -1089,4 +1089,10 @@
     <string name="text_style_heading1">Encabezado 1</string>
     <string name="text_style_heading2">Encabezado 2</string>
     <string name="text_style_body">Cuerpo</string>
+    <string name="settings_fonts">Mis fuentes</string>
+    <string name="fonts_none">Aún no hay fuentes. Añade un archivo TTF u OTF.</string>
+    <string name="font_add">Añadir fuente</string>
+    <string name="font_not_readable">No es un archivo de fuente. Elige un archivo TTF u OTF.</string>
+    <string name="font_delete_title">¿Eliminar esta fuente?</string>
+    <string name="font_delete_desc">El texto escrito con ella se mostrará con la fuente predeterminada.</string>
 </resources>

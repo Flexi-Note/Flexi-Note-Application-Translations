@@ -1075,4 +1075,10 @@
     <string name="text_style_heading1">Kop 1</string>
     <string name="text_style_heading2">Kop 2</string>
     <string name="text_style_body">Broodtekst</string>
+    <string name="settings_fonts">Mijn lettertypen</string>
+    <string name="fonts_none">Nog geen lettertypen. Voeg een TTF- of OTF-bestand toe.</string>
+    <string name="font_add">Lettertype toevoegen</string>
+    <string name="font_not_readable">Geen lettertypebestand. Kies een TTF- of OTF-bestand.</string>
+    <string name="font_delete_title">Dit lettertype verwijderen?</string>
+    <string name="font_delete_desc">Tekst in dit lettertype wordt in het standaardlettertype getoond.</string>
 </resources>

@@ -1060,4 +1060,10 @@
     <string name="text_style_heading1">標題 1</string>
     <string name="text_style_heading2">標題 2</string>
     <string name="text_style_body">內文</string>
+    <string name="settings_fonts">我的字型</string>
+    <string name="fonts_none">尚無字型。請新增 TTF 或 OTF 檔案。</string>
+    <string name="font_add">新增字型</string>
+    <string name="font_not_readable">這不是字型檔案。請選擇 TTF 或 OTF 檔案。</string>
+    <string name="font_delete_title">要刪除此字型嗎？</string>
+    <string name="font_delete_desc">使用此字型的文字將以預設字型顯示。</string>
 </resources>

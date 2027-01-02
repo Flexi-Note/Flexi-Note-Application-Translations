@@ -1130,4 +1130,10 @@
     <string name="text_style_heading1">제목 1</string>
     <string name="text_style_heading2">제목 2</string>
     <string name="text_style_body">본문</string>
+    <string name="settings_fonts">내 글꼴</string>
+    <string name="fonts_none">아직 글꼴이 없습니다. TTF나 OTF 파일을 추가하세요.</string>
+    <string name="font_add">글꼴 추가</string>
+    <string name="font_not_readable">글꼴 파일이 아닙니다. TTF나 OTF 파일을 선택하세요.</string>
+    <string name="font_delete_title">이 글꼴을 삭제할까요?</string>
+    <string name="font_delete_desc">이 글꼴로 쓴 글은 기본 글꼴로 보입니다.</string>
 </resources>

@@ -1089,4 +1089,10 @@
     <string name="text_style_heading1">En-tête 1</string>
     <string name="text_style_heading2">En-tête 2</string>
     <string name="text_style_body">Corps</string>
+    <string name="settings_fonts">Mes polices</string>
+    <string name="fonts_none">Aucune police pour l\'instant. Ajoutez un fichier TTF ou OTF.</string>
+    <string name="font_add">Ajouter une police</string>
+    <string name="font_not_readable">Ce n\'est pas un fichier de police. Choisissez un fichier TTF ou OTF.</string>
+    <string name="font_delete_title">Supprimer cette police ?</string>
+    <string name="font_delete_desc">Le texte qui l\'utilise s\'affichera dans la police par défaut.</string>
 </resources>

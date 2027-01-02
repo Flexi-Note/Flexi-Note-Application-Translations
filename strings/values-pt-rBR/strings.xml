@@ -1089,4 +1089,10 @@
     <string name="text_style_heading1">Título 1</string>
     <string name="text_style_heading2">Título 2</string>
     <string name="text_style_body">Corpo</string>
+    <string name="settings_fonts">Minhas fontes</string>
+    <string name="fonts_none">Nenhuma fonte ainda. Adicione um arquivo TTF ou OTF.</string>
+    <string name="font_add">Adicionar fonte</string>
+    <string name="font_not_readable">Não é um arquivo de fonte. Escolha um arquivo TTF ou OTF.</string>
+    <string name="font_delete_title">Excluir esta fonte?</string>
+    <string name="font_delete_desc">O texto com essa fonte será mostrado na fonte padrão.</string>
 </resources>
