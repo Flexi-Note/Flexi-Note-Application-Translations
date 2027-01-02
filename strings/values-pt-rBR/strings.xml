@@ -763,8 +763,9 @@
     <string name="sync_failed">Não foi possível sincronizar</string>
     <string name="sync_connect_failed">Não foi possível conectar</string>
     <string name="sync_copy_name">%s (cópia deste dispositivo)</string>
+    <string name="sync_drive_copy_name">%s (do drive)</string>
     <string name="sync_conflicts_title">Alteradas dos dois lados</string>
-    <string name="sync_conflicts_hint">Estas notas foram alteradas em dois dispositivos antes de sincronizar. Mantenha uma ou mescle as duas: o que só uma tem fica, o que as duas têm fica uma vez. O resto vai para a lixeira por 30 dias.</string>
+    <string name="sync_conflicts_hint">Estas notas foram alteradas em dois dispositivos antes de sincronizar. Nada é feito até você escolher: manter um lado, manter os dois ou mesclar (o que só um tem fica; o que os dois têm fica uma vez). O lado não mantido vai para a lixeira por 30 dias, com o nome de onde veio.</string>
     <string name="sync_conflicts_choose">Escolher qual manter</string>
     <string name="sync_conflict_here">Este dispositivo</string>
     <string name="sync_conflict_drive">Do drive</string>
@@ -773,8 +774,8 @@
     <string name="sync_conflict_keep_drive">Manter a do drive</string>
     <string name="sync_conflict_keep_both">Manter as duas</string>
     <string name="sync_conflict_merge">Mesclar</string>
-    <string name="sync_conflict_note_open">Feche a aba da nota primeiro e depois mescle.</string>
-    <string name="sync_conflict_badge">Cópia deste dispositivo, ainda não escolhida</string>
+    <string name="sync_conflict_note_open">Feche primeiro a aba da nota.</string>
+    <string name="sync_conflict_badge">Alterada aqui e no drive; ainda não escolhida</string>
     <string name="action_to_front">Trazer para a frente</string>
     <string name="action_to_back">Enviar para trás</string>
     <string name="action_share_picture">Compartilhar como imagem</string>

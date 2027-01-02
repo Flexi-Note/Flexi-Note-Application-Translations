@@ -749,8 +749,9 @@
     <string name="sync_failed">Synchronisierung fehlgeschlagen</string>
     <string name="sync_connect_failed">Verbindung fehlgeschlagen</string>
     <string name="sync_copy_name">%s (Kopie von diesem Gerät)</string>
+    <string name="sync_drive_copy_name">%s (vom Laufwerk)</string>
     <string name="sync_conflicts_title">Auf beiden Seiten geändert</string>
-    <string name="sync_conflicts_hint">Diese Notizen wurden vor dem Synchronisieren auf zwei Geräten geändert. Behalten Sie eine oder führen Sie sie zusammen: Was nur eine hat, bleibt; was beide haben, bleibt einmal. Der Rest kommt für 30 Tage in den Papierkorb.</string>
+    <string name="sync_conflicts_hint">Diese Notizen wurden vor dem Synchronisieren auf zwei Geräten geändert. Es geschieht nichts, bis Sie wählen: eine Seite behalten, beide behalten oder zusammenführen (was nur eine Seite hat, bleibt; was beide haben, bleibt einmal). Die nicht behaltene Seite kommt für 30 Tage in den Papierkorb, benannt nach ihrer Herkunft.</string>
     <string name="sync_conflicts_choose">Auswählen, welche bleibt</string>
     <string name="sync_conflict_here">Dieses Gerät</string>
     <string name="sync_conflict_drive">Aus dem Drive</string>
@@ -759,8 +760,8 @@
     <string name="sync_conflict_keep_drive">Die aus dem Drive behalten</string>
     <string name="sync_conflict_keep_both">Beide behalten</string>
     <string name="sync_conflict_merge">Zusammenführen</string>
-    <string name="sync_conflict_note_open">Schließe zuerst den Tab der Notiz, dann führe sie zusammen.</string>
-    <string name="sync_conflict_badge">Kopie von diesem Gerät, noch nicht gewählt</string>
+    <string name="sync_conflict_note_open">Schließen Sie zuerst den Tab der Notiz.</string>
+    <string name="sync_conflict_badge">Hier und auf dem Laufwerk geändert; noch nicht gewählt</string>
     <string name="action_to_front">In den Vordergrund</string>
     <string name="action_to_back">In den Hintergrund</string>
     <string name="action_share_picture">Als Bild teilen</string>

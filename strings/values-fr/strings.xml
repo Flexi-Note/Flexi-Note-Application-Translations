@@ -763,8 +763,9 @@
     <string name="sync_failed">Synchronisation impossible</string>
     <string name="sync_connect_failed">Connexion impossible</string>
     <string name="sync_copy_name">%s (copie de cet appareil)</string>
+    <string name="sync_drive_copy_name">%s (du disque)</string>
     <string name="sync_conflicts_title">Modifiées des deux côtés</string>
-    <string name="sync_conflicts_hint">Ces notes ont été modifiées sur deux appareils avant la synchronisation. Gardez-en une ou fusionnez-les : ce qu\'une seule a est gardé, ce que les deux ont est gardé une fois. Le reste va à la corbeille pour 30 jours.</string>
+    <string name="sync_conflicts_hint">Ces notes ont été modifiées sur deux appareils avant la synchronisation. Rien n’est fait tant que vous n’avez pas choisi : garder un côté, garder les deux ou les fusionner (ce qu’un seul côté a est gardé ; ce que les deux ont est gardé une fois). Le côté non gardé va à la corbeille pendant 30 jours, nommé d’après son origine.</string>
     <string name="sync_conflicts_choose">Choisir laquelle garder</string>
     <string name="sync_conflict_here">Cet appareil</string>
     <string name="sync_conflict_drive">Depuis le drive</string>
@@ -773,8 +774,8 @@
     <string name="sync_conflict_keep_drive">Garder celle du drive</string>
     <string name="sync_conflict_keep_both">Garder les deux</string>
     <string name="sync_conflict_merge">Fusionner</string>
-    <string name="sync_conflict_note_open">Fermez d’abord l’onglet de la note, puis fusionnez.</string>
-    <string name="sync_conflict_badge">Copie de cet appareil, pas encore choisie</string>
+    <string name="sync_conflict_note_open">Fermez d’abord l’onglet de la note.</string>
+    <string name="sync_conflict_badge">Modifiée ici et sur le disque ; pas encore choisi</string>
     <string name="action_to_front">Mettre au premier plan</string>
     <string name="action_to_back">Mettre en arrière-plan</string>
     <string name="action_share_picture">Partager en tant qu\'image</string>

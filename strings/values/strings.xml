@@ -814,8 +814,9 @@
     <string name="sync_failed">Could not sync</string>
     <string name="sync_connect_failed">Could not connect</string>
     <string name="sync_copy_name">%s (copy from this device)</string>
+    <string name="sync_drive_copy_name">%s (from the drive)</string>
     <string name="sync_conflicts_title">Changed on both sides</string>
-    <string name="sync_conflicts_hint">These notes were changed on two devices before syncing. Keep one, or merge them: what only one has is kept, what both have is kept once. The rest goes to the trash for 30 days.</string>
+    <string name="sync_conflicts_hint">These notes were changed on two devices before syncing. Nothing is done until you choose: keep one side, keep both, or merge them (what only one has is kept, what both have is kept once). The side not kept goes to the trash for 30 days, named for where it came from.</string>
     <string name="sync_conflicts_choose">Choose which to keep</string>
     <string name="sync_conflict_here">This device</string>
     <string name="sync_conflict_drive">From the drive</string>
@@ -824,8 +825,8 @@
     <string name="sync_conflict_keep_drive">Keep the drive’s</string>
     <string name="sync_conflict_keep_both">Keep both</string>
     <string name="sync_conflict_merge">Merge</string>
-    <string name="sync_conflict_note_open">Close the note’s tab first, then merge.</string>
-    <string name="sync_conflict_badge">Copy from this device, not chosen yet</string>
+    <string name="sync_conflict_note_open">Close the note’s tab first.</string>
+    <string name="sync_conflict_badge">Changed here and on the drive; not chosen yet</string>
     <string name="action_to_front">Bring to front</string>
     <string name="action_to_back">Send to back</string>
     <string name="action_share_picture">Share as picture</string>

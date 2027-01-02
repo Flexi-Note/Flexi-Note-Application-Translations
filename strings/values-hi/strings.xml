@@ -749,8 +749,9 @@
     <string name="sync_failed">सिंक नहीं हो सका</string>
     <string name="sync_connect_failed">कनेक्ट नहीं हो सका</string>
     <string name="sync_copy_name">%s (इस डिवाइस की कॉपी)</string>
+    <string name="sync_drive_copy_name">%s (ड्राइव से)</string>
     <string name="sync_conflicts_title">दोनों तरफ़ बदले गए नोट</string>
-    <string name="sync_conflicts_hint">ये नोट सिंक से पहले दो डिवाइस पर बदले गए। एक रखें या दोनों मिलाएँ: जो सिर्फ़ एक में है वह रहता है, जो दोनों में है वह एक बार रहता है। बाकी 30 दिन के लिए ट्रैश में जाता है।</string>
+    <string name="sync_conflicts_hint">ये नोट सिंक से पहले दो डिवाइस पर बदले गए थे। जब तक आप नहीं चुनते, कुछ नहीं होता: एक पक्ष रखें, दोनों रखें, या मिला दें (जो केवल एक के पास है वह रहता है; जो दोनों के पास है वह एक बार रहता है)। न रखा गया पक्ष 30 दिन के लिए ट्रैश में जाता है, नाम में लिखा होता है कि वह कहाँ से आया।</string>
     <string name="sync_conflicts_choose">कौन सा रखना है चुनें</string>
     <string name="sync_conflict_here">यह डिवाइस</string>
     <string name="sync_conflict_drive">ड्राइव से</string>
@@ -759,8 +760,8 @@
     <string name="sync_conflict_keep_drive">ड्राइव वाला रखें</string>
     <string name="sync_conflict_keep_both">दोनों रखें</string>
     <string name="sync_conflict_merge">मिलाएँ</string>
-    <string name="sync_conflict_note_open">पहले नोट का टैब बंद करें, फिर मिलाएँ।</string>
-    <string name="sync_conflict_badge">इस डिवाइस की प्रति, अभी चुना नहीं</string>
+    <string name="sync_conflict_note_open">पहले नोट का टैब बंद करें।</string>
+    <string name="sync_conflict_badge">यहाँ और ड्राइव दोनों पर बदला गया; अभी चुना नहीं</string>
     <string name="action_to_front">सबसे आगे लाएं</string>
     <string name="action_to_back">सबसे पीछे भेजें</string>
     <string name="action_share_picture">तस्वीर के रूप में शेयर करें</string>

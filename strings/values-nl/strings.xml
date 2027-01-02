@@ -749,8 +749,9 @@
     <string name="sync_failed">Synchroniseren is mislukt</string>
     <string name="sync_connect_failed">Verbinden is mislukt</string>
     <string name="sync_copy_name">%s (kopie van dit apparaat)</string>
+    <string name="sync_drive_copy_name">%s (van de drive)</string>
     <string name="sync_conflicts_title">Aan beide kanten gewijzigd</string>
-    <string name="sync_conflicts_hint">Deze notities zijn vóór het synchroniseren op twee apparaten gewijzigd. Houd er één of voeg ze samen: wat maar één kant heeft blijft, wat beide hebben blijft één keer. De rest gaat 30 dagen naar de prullenbak.</string>
+    <string name="sync_conflicts_hint">Deze notities zijn vóór het synchroniseren op twee apparaten gewijzigd. Er gebeurt niets tot u kiest: één kant houden, beide houden of samenvoegen (wat maar één kant heeft blijft; wat beide hebben blijft één keer). De niet gehouden kant gaat 30 dagen in de prullenbak, genoemd naar waar hij vandaan kwam.</string>
     <string name="sync_conflicts_choose">Kies welke blijft</string>
     <string name="sync_conflict_here">Dit apparaat</string>
     <string name="sync_conflict_drive">Uit de drive</string>
@@ -759,8 +760,8 @@
     <string name="sync_conflict_keep_drive">Die uit de drive houden</string>
     <string name="sync_conflict_keep_both">Beide houden</string>
     <string name="sync_conflict_merge">Samenvoegen</string>
-    <string name="sync_conflict_note_open">Sluit eerst het tabblad van de notitie en voeg dan samen.</string>
-    <string name="sync_conflict_badge">Kopie van dit apparaat, nog niet gekozen</string>
+    <string name="sync_conflict_note_open">Sluit eerst het tabblad van de notitie.</string>
+    <string name="sync_conflict_badge">Hier en op de drive gewijzigd; nog niet gekozen</string>
     <string name="action_to_front">Naar voorgrond</string>
     <string name="action_to_back">Naar achtergrond</string>
     <string name="action_share_picture">Delen als afbeelding</string>

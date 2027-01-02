@@ -763,8 +763,9 @@
     <string name="sync_failed">No se pudo sincronizar</string>
     <string name="sync_connect_failed">No se pudo conectar</string>
     <string name="sync_copy_name">%s (copia de este dispositivo)</string>
+    <string name="sync_drive_copy_name">%s (de la unidad)</string>
     <string name="sync_conflicts_title">Cambiadas en ambos lados</string>
-    <string name="sync_conflicts_hint">Estas notas se cambiaron en dos dispositivos antes de sincronizar. Conserve una o combínelas: lo que solo tiene una se conserva, lo que tienen ambas se conserva una vez. El resto va a la papelera durante 30 días.</string>
+    <string name="sync_conflicts_hint">Estas notas se cambiaron en dos dispositivos antes de sincronizar. No se hace nada hasta que elijas: conservar un lado, conservar ambos o combinarlos (lo que solo tiene uno se conserva; lo que tienen ambos, una vez). El lado no conservado va a la papelera 30 días, con el nombre de su origen.</string>
     <string name="sync_conflicts_choose">Elegir cuál conservar</string>
     <string name="sync_conflict_here">Este dispositivo</string>
     <string name="sync_conflict_drive">De la nube</string>
@@ -773,8 +774,8 @@
     <string name="sync_conflict_keep_drive">Conservar la de la nube</string>
     <string name="sync_conflict_keep_both">Conservar ambas</string>
     <string name="sync_conflict_merge">Combinar</string>
-    <string name="sync_conflict_note_open">Cierra primero la pestaña de la nota y luego combina.</string>
-    <string name="sync_conflict_badge">Copia de este dispositivo, aún sin elegir</string>
+    <string name="sync_conflict_note_open">Cierra primero la pestaña de la nota.</string>
+    <string name="sync_conflict_badge">Cambiada aquí y en la unidad; aún sin elegir</string>
     <string name="action_to_front">Traer al frente</string>
     <string name="action_to_back">Enviar al fondo</string>
     <string name="action_share_picture">Compartir como imagen</string>

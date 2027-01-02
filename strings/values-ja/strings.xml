@@ -735,8 +735,9 @@
     <string name="sync_failed">同期できませんでした</string>
     <string name="sync_connect_failed">接続できませんでした</string>
     <string name="sync_copy_name">%s (この端末のコピー)</string>
+    <string name="sync_drive_copy_name">%s（ドライブ版）</string>
     <string name="sync_conflicts_title">両方で変更されたノート</string>
-    <string name="sync_conflicts_hint">同期前に2台の端末で変更されたノートです。どちらかを残すか、統合します。統合すると片方にしかないものは残り、両方にあるものは1つだけ残ります。残さなかった方はごみ箱に30日間保管されます。</string>
+    <string name="sync_conflicts_hint">これらのノートは同期前に2台の端末でそれぞれ変更されました。選ぶまで何も行われません。片方を残す、両方を残す、または1つに結合します（片方にしかない内容は残り、両方にある内容は1つだけ残ります）。残さなかった側は、どこから来たかを名前に付けてゴミ箱に30日間保管されます。</string>
     <string name="sync_conflicts_choose">残す方を選ぶ</string>
     <string name="sync_conflict_here">この端末</string>
     <string name="sync_conflict_drive">ドライブから</string>
@@ -745,8 +746,8 @@
     <string name="sync_conflict_keep_drive">ドライブのものを残す</string>
     <string name="sync_conflict_keep_both">両方残す</string>
     <string name="sync_conflict_merge">統合する</string>
-    <string name="sync_conflict_note_open">先にノートのタブを閉じてから統合してください。</string>
-    <string name="sync_conflict_badge">この端末のコピー、未選択</string>
+    <string name="sync_conflict_note_open">先にノートのタブを閉じてください。</string>
+    <string name="sync_conflict_badge">この端末とドライブの両方で変更済み・まだ選択していません</string>
     <string name="action_to_front">最前面へ</string>
     <string name="action_to_back">最背面へ</string>
     <string name="action_share_picture">画像として共有</string>

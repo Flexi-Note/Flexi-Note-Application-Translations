@@ -749,8 +749,9 @@
     <string name="sync_failed">Senkronize edilemedi</string>
     <string name="sync_connect_failed">Bağlanılamadı</string>
     <string name="sync_copy_name">%s (bu cihazdan kopya)</string>
+    <string name="sync_drive_copy_name">%s (sürücüden)</string>
     <string name="sync_conflicts_title">İki tarafta da değiştirildi</string>
-    <string name="sync_conflicts_hint">Bu notlar eşitlenmeden önce iki cihazda değiştirildi. Birini tutun ya da birleştirin: yalnızca birinde olan kalır, ikisinde de olan bir kez kalır. Geri kalanı 30 gün çöp kutusunda durur.</string>
+    <string name="sync_conflicts_hint">Bu notlar eşitlemeden önce iki cihazda değiştirildi. Siz seçene kadar hiçbir şey yapılmaz: bir tarafı tutun, ikisini de tutun ya da birleştirin (yalnızca birinde olan kalır; ikisinde de olan bir kez kalır). Tutulmayan taraf, nereden geldiği adında yazılı olarak 30 gün çöp kutusunda kalır.</string>
     <string name="sync_conflicts_choose">Hangisi kalacak, seçin</string>
     <string name="sync_conflict_here">Bu cihaz</string>
     <string name="sync_conflict_drive">Drive\'dan</string>
@@ -759,8 +760,8 @@
     <string name="sync_conflict_keep_drive">Drive\'dakini tut</string>
     <string name="sync_conflict_keep_both">İkisini de tut</string>
     <string name="sync_conflict_merge">Birleştir</string>
-    <string name="sync_conflict_note_open">Önce notun sekmesini kapatın, sonra birleştirin.</string>
-    <string name="sync_conflict_badge">Bu cihazın kopyası, henüz seçilmedi</string>
+    <string name="sync_conflict_note_open">Önce notun sekmesini kapatın.</string>
+    <string name="sync_conflict_badge">Burada ve sürücüde değiştirildi; henüz seçilmedi</string>
     <string name="action_to_front">En öne getir</string>
     <string name="action_to_back">En arkaya gönder</string>
     <string name="action_share_picture">Resim olarak paylaş</string>

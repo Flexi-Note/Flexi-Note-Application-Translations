@@ -772,8 +772,9 @@
     <string name="sync_failed">동기화하지 못했습니다</string>
     <string name="sync_connect_failed">연결하지 못했습니다</string>
     <string name="sync_copy_name">%s (이 기기 사본)</string>
+    <string name="sync_drive_copy_name">%s (드라이브 버전)</string>
     <string name="sync_conflicts_title">양쪽에서 수정된 노트</string>
-    <string name="sync_conflicts_hint">동기화 전에 두 기기에서 각각 수정한 노트입니다. 한쪽을 남기거나 하나로 병합합니다. 병합하면 한쪽에만 있는 내용은 남고 양쪽에 같은 내용은 하나만 남습니다. 남기지 않은 쪽은 휴지통에 30일 보관됩니다.</string>
+    <string name="sync_conflicts_hint">동기화 전에 두 기기에서 각각 수정한 노트입니다. 선택하기 전에는 아무것도 바뀌지 않습니다. 한쪽을 남기거나, 둘 다 남기거나, 하나로 병합합니다(한쪽에만 있는 내용은 남고 양쪽에 같은 내용은 하나만 남습니다). 남기지 않은 쪽은 어디서 왔는지 이름에 적혀 휴지통에 30일 보관됩니다.</string>
     <string name="sync_conflicts_choose">유지할 버전 선택</string>
     <string name="sync_conflict_here">이 기기</string>
     <string name="sync_conflict_drive">드라이브</string>
@@ -782,8 +783,8 @@
     <string name="sync_conflict_keep_drive">드라이브 버전 유지</string>
     <string name="sync_conflict_keep_both">둘 다 유지</string>
     <string name="sync_conflict_merge">병합</string>
-    <string name="sync_conflict_note_open">먼저 노트 탭을 닫은 다음 병합해 주세요.</string>
-    <string name="sync_conflict_badge">이 기기 사본 · 아직 선택하지 않음</string>
+    <string name="sync_conflict_note_open">먼저 노트 탭을 닫아 주세요.</string>
+    <string name="sync_conflict_badge">이 기기와 드라이브 양쪽에서 수정됨 · 아직 선택하지 않음</string>
     <string name="action_to_front">맨 앞으로 가져오기</string>
     <string name="action_to_back">맨 뒤로 보내기</string>
     <string name="action_share_picture">이미지로 공유</string>

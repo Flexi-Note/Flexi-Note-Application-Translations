@@ -735,8 +735,9 @@
     <string name="sync_failed">無法同步</string>
     <string name="sync_connect_failed">無法連接</string>
     <string name="sync_copy_name">%s（這部裝置的副本）</string>
+    <string name="sync_drive_copy_name">%s（來自雲端硬碟）</string>
     <string name="sync_conflicts_title">兩邊都修改過的筆記</string>
-    <string name="sync_conflicts_hint">這些筆記在同步前於兩台裝置上都被修改過。保留其中一個，或合併兩者：只有一方有的內容會保留，雙方都有的只保留一份。其餘內容移至垃圾桶，保留 30 天。</string>
+    <string name="sync_conflicts_hint">這些筆記在同步前於兩台裝置上分別被修改。在您選擇之前不會有任何變更：保留一方、兩者都保留，或合併（僅一方有的內容保留，雙方都有的內容只保留一份）。未保留的一方會以註明來源的名稱放入垃圾桶，保留 30 天。</string>
     <string name="sync_conflicts_choose">選擇要保留的</string>
     <string name="sync_conflict_here">此裝置</string>
     <string name="sync_conflict_drive">來自雲端</string>
@@ -745,8 +746,8 @@
     <string name="sync_conflict_keep_drive">保留雲端的</string>
     <string name="sync_conflict_keep_both">兩個都保留</string>
     <string name="sync_conflict_merge">合併</string>
-    <string name="sync_conflict_note_open">請先關閉該筆記的分頁，再合併。</string>
-    <string name="sync_conflict_badge">此裝置的副本，尚未選擇</string>
+    <string name="sync_conflict_note_open">請先關閉該筆記的分頁。</string>
+    <string name="sync_conflict_badge">本裝置與雲端硬碟皆已修改；尚未選擇</string>
     <string name="action_to_front">移到最上層</string>
     <string name="action_to_back">移到最下層</string>
     <string name="action_share_picture">以圖片分享</string>

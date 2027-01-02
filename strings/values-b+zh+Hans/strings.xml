@@ -735,8 +735,9 @@
     <string name="sync_failed">无法同步</string>
     <string name="sync_connect_failed">无法连接</string>
     <string name="sync_copy_name">%s（来自此设备的副本）</string>
+    <string name="sync_drive_copy_name">%s（来自云盘）</string>
     <string name="sync_conflicts_title">两边都修改过的笔记</string>
-    <string name="sync_conflicts_hint">这些笔记在同步前于两台设备上都被修改过。保留其中一个，或合并两者：只有一方有的内容保留，双方都有的只保留一份。其余内容移至回收站，保留 30 天。</string>
+    <string name="sync_conflicts_hint">这些笔记在同步前于两台设备上分别被修改。在您选择之前不会有任何更改：保留一方、两者都保留，或合并（仅一方有的内容保留，双方都有的内容只保留一份）。未保留的一方会以注明来源的名称放入回收站，保留 30 天。</string>
     <string name="sync_conflicts_choose">选择要保留的</string>
     <string name="sync_conflict_here">本设备</string>
     <string name="sync_conflict_drive">来自云端</string>
@@ -745,8 +746,8 @@
     <string name="sync_conflict_keep_drive">保留云端的</string>
     <string name="sync_conflict_keep_both">两个都保留</string>
     <string name="sync_conflict_merge">合并</string>
-    <string name="sync_conflict_note_open">请先关闭该笔记的标签页，再合并。</string>
-    <string name="sync_conflict_badge">本设备的副本，尚未选择</string>
+    <string name="sync_conflict_note_open">请先关闭该笔记的标签页。</string>
+    <string name="sync_conflict_badge">本设备和云盘上都已修改；尚未选择</string>
     <string name="action_to_front">置于顶层</string>
     <string name="action_to_back">置于底层</string>
     <string name="action_share_picture">以图片形式分享</string>

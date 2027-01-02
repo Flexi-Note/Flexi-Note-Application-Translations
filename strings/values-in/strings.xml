@@ -735,8 +735,9 @@
     <string name="sync_failed">Tidak dapat menyinkronkan</string>
     <string name="sync_connect_failed">Tidak dapat terhubung</string>
     <string name="sync_copy_name">%s (salinan dari perangkat ini)</string>
+    <string name="sync_drive_copy_name">%s (dari drive)</string>
     <string name="sync_conflicts_title">Diubah di kedua sisi</string>
-    <string name="sync_conflicts_hint">Catatan ini diubah di dua perangkat sebelum disinkronkan. Simpan salah satu, atau gabungkan: yang hanya ada di satu sisi disimpan, yang ada di keduanya disimpan sekali. Sisanya masuk ke sampah selama 30 hari.</string>
+    <string name="sync_conflicts_hint">Catatan ini diubah di dua perangkat sebelum disinkronkan. Tidak ada yang dilakukan sampai Anda memilih: simpan satu sisi, simpan keduanya, atau gabungkan (yang hanya ada di satu sisi disimpan; yang ada di keduanya disimpan sekali). Sisi yang tidak disimpan masuk ke sampah selama 30 hari, dengan nama yang menunjukkan asalnya.</string>
     <string name="sync_conflicts_choose">Pilih yang disimpan</string>
     <string name="sync_conflict_here">Perangkat ini</string>
     <string name="sync_conflict_drive">Dari drive</string>
@@ -745,8 +746,8 @@
     <string name="sync_conflict_keep_drive">Simpan milik drive</string>
     <string name="sync_conflict_keep_both">Simpan keduanya</string>
     <string name="sync_conflict_merge">Gabungkan</string>
-    <string name="sync_conflict_note_open">Tutup tab catatan dulu, lalu gabungkan.</string>
-    <string name="sync_conflict_badge">Salinan dari perangkat ini, belum dipilih</string>
+    <string name="sync_conflict_note_open">Tutup tab catatan terlebih dahulu.</string>
+    <string name="sync_conflict_badge">Diubah di sini dan di drive; belum dipilih</string>
     <string name="action_to_front">Bawa ke depan</string>
     <string name="action_to_back">Kirim ke belakang</string>
     <string name="action_share_picture">Bagikan sebagai gambar</string>

@@ -777,8 +777,9 @@
     <string name="sync_failed">Не удалось синхронизировать</string>
     <string name="sync_connect_failed">Не удалось подключиться</string>
     <string name="sync_copy_name">%s (копия с этого устройства)</string>
+    <string name="sync_drive_copy_name">%s (с диска)</string>
     <string name="sync_conflicts_title">Изменены с обеих сторон</string>
-    <string name="sync_conflicts_hint">Эти заметки были изменены на двух устройствах до синхронизации. Оставьте одну или объедините их: то, что есть только в одной, остаётся, то, что есть в обеих, остаётся один раз. Остальное попадает в корзину на 30 дней.</string>
+    <string name="sync_conflicts_hint">Эти заметки были изменены на двух устройствах до синхронизации. Ничего не происходит, пока вы не выберете: оставить одну сторону, обе или объединить (что есть только у одной — остаётся, что есть у обеих — остаётся один раз). Неоставленная сторона попадает в корзину на 30 дней с именем, говорящим, откуда она.</string>
     <string name="sync_conflicts_choose">Выбрать, какую оставить</string>
     <string name="sync_conflict_here">Это устройство</string>
     <string name="sync_conflict_drive">С диска</string>
@@ -787,8 +788,8 @@
     <string name="sync_conflict_keep_drive">Оставить с диска</string>
     <string name="sync_conflict_keep_both">Оставить обе</string>
     <string name="sync_conflict_merge">Объединить</string>
-    <string name="sync_conflict_note_open">Сначала закройте вкладку заметки, затем объедините.</string>
-    <string name="sync_conflict_badge">Копия с этого устройства, ещё не выбрано</string>
+    <string name="sync_conflict_note_open">Сначала закройте вкладку заметки.</string>
+    <string name="sync_conflict_badge">Изменена здесь и на диске; выбор ещё не сделан</string>
     <string name="action_to_front">На передний план</string>
     <string name="action_to_back">На задний план</string>
     <string name="action_share_picture">Поделиться как изображением</string>

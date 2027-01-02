@@ -735,8 +735,9 @@
     <string name="sync_failed">Không đồng bộ hóa được</string>
     <string name="sync_connect_failed">Không kết nối được</string>
     <string name="sync_copy_name">%s (bản sao từ thiết bị này)</string>
+    <string name="sync_drive_copy_name">%s (từ ổ đĩa)</string>
     <string name="sync_conflicts_title">Đã sửa ở cả hai bên</string>
-    <string name="sync_conflicts_hint">Các ghi chú này đã được sửa trên hai thiết bị trước khi đồng bộ. Giữ một bản, hoặc gộp lại: thứ chỉ một bên có sẽ được giữ, thứ cả hai bên có chỉ giữ một lần. Phần còn lại vào thùng rác trong 30 ngày.</string>
+    <string name="sync_conflicts_hint">Các ghi chú này đã được thay đổi trên hai thiết bị trước khi đồng bộ. Không có gì xảy ra cho đến khi bạn chọn: giữ một bên, giữ cả hai hoặc gộp lại (phần chỉ một bên có sẽ được giữ; phần cả hai đều có chỉ giữ một lần). Bên không được giữ sẽ vào thùng rác 30 ngày, với tên cho biết nó đến từ đâu.</string>
     <string name="sync_conflicts_choose">Chọn bản muốn giữ</string>
     <string name="sync_conflict_here">Thiết bị này</string>
     <string name="sync_conflict_drive">Từ drive</string>
@@ -745,8 +746,8 @@
     <string name="sync_conflict_keep_drive">Giữ bản trên drive</string>
     <string name="sync_conflict_keep_both">Giữ cả hai</string>
     <string name="sync_conflict_merge">Gộp lại</string>
-    <string name="sync_conflict_note_open">Hãy đóng thẻ của ghi chú trước, rồi gộp.</string>
-    <string name="sync_conflict_badge">Bản sao từ thiết bị này, chưa chọn</string>
+    <string name="sync_conflict_note_open">Hãy đóng thẻ của ghi chú trước.</string>
+    <string name="sync_conflict_badge">Đã thay đổi ở đây và trên ổ đĩa; chưa chọn</string>
     <string name="action_to_front">Đưa lên trước</string>
     <string name="action_to_back">Đưa ra sau</string>
     <string name="action_share_picture">Chia sẻ dưới dạng ảnh</string>

@@ -763,8 +763,9 @@
     <string name="sync_failed">Impossibile sincronizzare</string>
     <string name="sync_connect_failed">Impossibile collegarsi</string>
     <string name="sync_copy_name">%s (copia da questo dispositivo)</string>
+    <string name="sync_drive_copy_name">%s (dal drive)</string>
     <string name="sync_conflicts_title">Modificate da entrambe le parti</string>
-    <string name="sync_conflicts_hint">Queste note sono state modificate su due dispositivi prima della sincronizzazione. Tenerne una o unirle: ciò che ha solo una resta, ciò che hanno entrambe resta una volta. Il resto va nel cestino per 30 giorni.</string>
+    <string name="sync_conflicts_hint">Queste note sono state modificate su due dispositivi prima della sincronizzazione. Non succede nulla finché non scegli: tenere un lato, tenerli entrambi o unirli (ciò che ha solo uno resta; ciò che hanno entrambi resta una volta). Il lato non tenuto va nel cestino per 30 giorni, con il nome della sua provenienza.</string>
     <string name="sync_conflicts_choose">Scegli quale tenere</string>
     <string name="sync_conflict_here">Questo dispositivo</string>
     <string name="sync_conflict_drive">Dal drive</string>
@@ -773,8 +774,8 @@
     <string name="sync_conflict_keep_drive">Tieni quella del drive</string>
     <string name="sync_conflict_keep_both">Tieni entrambe</string>
     <string name="sync_conflict_merge">Unisci</string>
-    <string name="sync_conflict_note_open">Chiudi prima la scheda della nota, poi unisci.</string>
-    <string name="sync_conflict_badge">Copia da questo dispositivo, non ancora scelta</string>
+    <string name="sync_conflict_note_open">Chiudi prima la scheda della nota.</string>
+    <string name="sync_conflict_badge">Modificata qui e sul drive; non ancora scelto</string>
     <string name="action_to_front">Porta in primo piano</string>
     <string name="action_to_back">Porta in secondo piano</string>
     <string name="action_share_picture">Condividi come immagine</string>

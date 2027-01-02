@@ -735,8 +735,9 @@
     <string name="sync_failed">ซิงค์ไม่ได้</string>
     <string name="sync_connect_failed">เชื่อมต่อไม่ได้</string>
     <string name="sync_copy_name">%s (สำเนาจากอุปกรณ์นี้)</string>
+    <string name="sync_drive_copy_name">%s (จากไดรฟ์)</string>
     <string name="sync_conflicts_title">แก้ไขทั้งสองฝั่ง</string>
-    <string name="sync_conflicts_hint">โน้ตเหล่านี้ถูกแก้ในสองอุปกรณ์ก่อนซิงค์ เก็บอันใดอันหนึ่ง หรือรวมกัน: สิ่งที่มีแค่ฝั่งเดียวจะเก็บไว้ สิ่งที่มีทั้งสองฝั่งจะเก็บไว้ครั้งเดียว ส่วนที่เหลือจะไปอยู่ในถังขยะ 30 วัน</string>
+    <string name="sync_conflicts_hint">โน้ตเหล่านี้ถูกแก้ไขบนอุปกรณ์สองเครื่องก่อนซิงค์ จะไม่มีอะไรเกิดขึ้นจนกว่าคุณจะเลือก: เก็บฝั่งเดียว เก็บทั้งสองฝั่ง หรือรวมกัน (สิ่งที่มีเพียงฝั่งเดียวจะถูกเก็บไว้ สิ่งที่ทั้งสองฝั่งมีจะเก็บไว้ครั้งเดียว) ฝั่งที่ไม่ได้เก็บจะไปอยู่ในถังขยะ 30 วัน โดยมีชื่อบอกว่ามาจากไหน</string>
     <string name="sync_conflicts_choose">เลือกอันที่จะเก็บ</string>
     <string name="sync_conflict_here">อุปกรณ์นี้</string>
     <string name="sync_conflict_drive">จากไดรฟ์</string>
@@ -745,8 +746,8 @@
     <string name="sync_conflict_keep_drive">เก็บของไดรฟ์</string>
     <string name="sync_conflict_keep_both">เก็บทั้งคู่</string>
     <string name="sync_conflict_merge">รวมกัน</string>
-    <string name="sync_conflict_note_open">ปิดแท็บของโน้ตก่อน แล้วค่อยรวม</string>
-    <string name="sync_conflict_badge">สำเนาจากอุปกรณ์นี้ ยังไม่ได้เลือก</string>
+    <string name="sync_conflict_note_open">ปิดแท็บของโน้ตก่อน</string>
+    <string name="sync_conflict_badge">แก้ไขทั้งที่นี่และบนไดรฟ์ ยังไม่ได้เลือก</string>
     <string name="action_to_front">ย้ายไปหน้าสุด</string>
     <string name="action_to_back">ย้ายไปหลังสุด</string>
     <string name="action_share_picture">แชร์เป็นรูปภาพ</string>
